@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút chọn kiểu chơi trong dialog tùy chọn: xanh lá khi được chọn, nền kem khi chưa chọn -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#6B8E3D"/>
+            <corners android:radius="24dp"/>
+            <stroke android:width="2dp" android:color="#4A2F1A"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFBF0"/>
+            <corners android:radius="24dp"/>
+            <stroke android:width="2dp" android:color="#8B5A2B"/>
+        </shape>
+    </item>
+</selector>

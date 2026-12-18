@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một dòng bảng kỷ lục ở trang cấp độ: hạng · kết quả · ngày giờ.
+     Mỗi cột là một ô riêng nên luôn thẳng hàng; số dùng chữ số đều bề rộng (tnum) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="7dp"
+    android:paddingBottom="7dp">
+
+    <TextView
+        android:id="@+id/tv_best_rank"
+        android:layout_width="28dp"
+        android:layout_height="wrap_content"
+        android:fontFeatureSettings="tnum"
+        android:textColor="#8B5A2B"
+        android:textSize="@dimen/level_best_text"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_best_result"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFeatureSettings="tnum"
+        android:textColor="#3A2410"
+        android:textSize="@dimen/level_best_text"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_best_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFeatureSettings="tnum"
+        android:textColor="#7A5A3A"
+        android:textSize="@dimen/level_best_text" />
+</LinearLayout>

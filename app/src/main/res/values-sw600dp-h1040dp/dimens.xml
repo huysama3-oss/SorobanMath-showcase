@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Máy bảng lớn màn dọc: phóng to nút để không bé giữa màn hình trống. Bản này cần cao từ 1040dp, máy bảng nhỏ dùng bộ của điện thoại -->
+<resources>
+    <dimen name="level_best_text">24sp</dimen>
+    <dimen name="level_side_button">100dp</dimen>
+    <dimen name="level_play_button">124dp</dimen>
+    <dimen name="level_bottom_padding">28dp</dimen>
+    <dimen name="soroban_height">520dp</dimen>
+    <dimen name="home_round_button">88dp</dimen>
+    <dimen name="home_title_text">96sp</dimen>
+    <dimen name="home_practice_width">380dp</dimen>
+    <dimen name="home_practice_height">104dp</dimen>
+    <dimen name="home_practice_text">42sp</dimen>
+    <dimen name="home_small_button_width">320dp</dimen>
+    <dimen name="home_small_button_height">80dp</dimen>
+    <dimen name="home_small_button_text">26sp</dimen>
+</resources>

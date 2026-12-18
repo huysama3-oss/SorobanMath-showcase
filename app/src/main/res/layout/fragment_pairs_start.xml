@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Cặp Bạn Thân (games/pairs/PairsStartFragment): bật Anh Bạn Nhỏ, Anh Bạn Lớn hoặc cả hai, xem kỷ lục
+     của lựa chọn đó, bấm Bắt đầu. Thẻ đang bật viền xanh, gán trong code -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1ECDF">
+
+    <include
+        layout="@layout/layout_sub_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_pairs_start"
+        app:layout_constraintTop_toBottomOf="@id/top_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                style="@style/SoiSectionLabel"
+                android:text="@string/pairs_pick_label" />
+
+            <LinearLayout
+                android:id="@+id/card_pairs_small"
+                style="@style/SoiModeCard">
+
+                <TextView
+                    style="@style/SoiModeIcon"
+                    android:fontFamily="serif"
+                    android:text="2 + 3"
+                    android:textColor="#8B5A2B"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/pairs_small" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/pairs_small_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_pairs_small"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_pairs_big"
+                style="@style/SoiModeCard">
+
+                <TextView
+                    style="@style/SoiModeIcon"
+                    android:fontFamily="serif"
+                    android:text="6 + 4"
+                    android:textColor="#8B5A2B"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/pairs_big" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/pairs_big_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_pairs_big"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_pairs_range"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textColor="#6E6550"
+                android:textSize="14sp"
+                tools:text="20 câu một ván" />
+
+            <!-- Kỷ lục của lựa chọn đang bật -->
+            <LinearLayout
+                android:id="@+id/layout_pairs_record"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_soi_note"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="10dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_trophy" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txt_pairs_record_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#6E6550"
+                        android:textSize="13sp"
+                        tools:text="Kỷ lục · Anh Bạn Nhỏ" />
+
+                    <TextView
+                        android:id="@+id/txt_pairs_record"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        tools:text="18/20 câu đúng · 0:38" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/btn_pairs_start"
+        style="@style/SoiBigButton"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_guide_btn_green"
+        android:text="@string/soi_start"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút "‹ Quay lại" trong bài Hướng dẫn: viên gỗ nâu, gờ tối phía dưới cho cảm giác nổi -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#5C3A1E" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+    <item android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#8A5A30"
+                android:startColor="#B5824F" />
+            <stroke
+                android:width="2dp"
+                android:color="#6B4423" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+</layer-list>

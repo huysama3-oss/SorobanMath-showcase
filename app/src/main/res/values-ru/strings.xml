@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Nga của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">ОК</string>
+    <string name="close">Закрыть</string>
+    <string name="save">Сохранить</string>
+    <string name="on">Вкл</string>
+    <string name="off">Выкл</string>
+    <string name="time">Время</string>
+    <string name="correct_answers">Верно</string>
+    <string name="question_count">Вопросы</string>
+
+    <plurals name="questions">
+        <item quantity="one">%d вопрос</item>
+        <item quantity="few">%d вопроса</item>
+        <item quantity="many">%d вопросов</item>
+        <item quantity="other">%d вопроса</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+        <item quantity="other">%d минуты</item>
+    </plurals>
+    <string name="chain_length">Чисел</string>
+    <plurals name="chain_numbers">
+        <item quantity="one">%d число</item>
+        <item quantity="few">%d числа</item>
+        <item quantity="many">%d чисел</item>
+        <item quantity="other">%d числа</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="one">%d цифра</item>
+        <item quantity="few">%d цифры</item>
+        <item quantity="many">%d цифр</item>
+        <item quantity="other">%d цифры</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">Смешанный</string>
+    <string name="op_add">Сложение</string>
+    <string name="op_sub">Вычитание</string>
+    <string name="op_mul">Умножение</string>
+    <string name="op_div">Деление</string>
+    <string name="op_mitori">Цепочка</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">Начальный</string>
+    <string name="level_elementary">Базовый</string>
+    <string name="level_intermediate">Средний</string>
+    <string name="level_advanced">Сложный</string>
+    <string name="level_difficulty">Сложность:</string>
+    <string name="level_abacus_on_hint">Выкл.: ответ с цифровой клавиатуры</string>
+    <string name="level_custom">Свой</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">Свой %1$d×%2$d</string>
+    <string name="level_custom_div_short">Свой %1$d:%2$d</string>
+    <string name="level_custom_chain">Свой, цифр: %1$d</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">Навык</string>
+    <string name="skill_all">Все навыки</string>
+    <string name="skill_direct">Прямой</string>
+    <string name="skill_small">Малые друзья</string>
+    <string name="skill_big">Большие друзья</string>
+    <string name="skill_combo">Большие + малые друзья</string>
+    <string name="skill_mul_1">Двузначные произведения</string>
+    <string name="skill_mul_2">С произведением 06</string>
+    <string name="skill_mul_3">Множитель с нулём</string>
+    <string name="skill_div_1">Частное подобрано сразу</string>
+    <string name="skill_div_2">Частное с нулём</string>
+    <string name="skill_div_3">Поправка частного на 1</string>
+    <string name="skill_div_4">Поправка частного на 2+</string>
+    <string name="level_div_3">Двузначный делитель</string>
+    <string name="level_div_4">Поправка частного</string>
+    <string name="mixed_ops_need_one">Выберите хотя бы одно действие</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>Двузначное произведение</item>
+        <item>Однозначное произведение (06)</item>
+        <item>Ноль в середине (пропуск спицы)</item>
+        <item>Частное подобрано сразу</item>
+        <item>Перенос остатка</item>
+        <item>Ноль в частном</item>
+        <item>Уменьшить частное</item>
+        <item>Увеличить частное</item>
+        <item>Поправка частного на 2+</item>
+        <item>Деление с остатком</item>
+        <item>Ноль в конце множителя</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">С остатком</string>
+    <string name="worksheet_answer_remainder">%1$s ост. %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">Скорость</string>
+    <string name="mode_time">Время</string>
+    <string name="mode_streak">Серия</string>
+    <string name="mode_custom">Свой</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="one">как быстро вы решите %d вопрос</item>
+        <item quantity="few">как быстро вы решите %d вопроса</item>
+        <item quantity="many">как быстро вы решите %d вопросов</item>
+        <item quantity="other">как быстро вы решите %d вопроса</item>
+    </plurals>
+    <string name="mode_desc_minutes">сколько вопросов вы решите за %d мин</string>
+    <string name="mode_desc_streak">сколько верных ответов подряд, таймер сбрасывается на каждом вопросе</string>
+    <string name="mode_desc_custom">сами выберите число вопросов или минут</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">Печать</string>
+    <string name="menu_guide">Справка</string>
+    <string name="menu_settings">Настройки</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">Выйти из приложения?</string>
+    <string name="exit_message">Вы точно хотите выйти?</string>
+    <string name="exit_stay">Остаться</string>
+    <string name="exit_confirm">Выйти</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">Первое число</string>
+    <string name="second_number">Второе число</string>
+    <string name="dividend">Делимое</string>
+    <string name="divisor">Делитель</string>
+    <string name="digit_count">Цифры</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">Печать задания</string>
+    <string name="print_operator">Действие</string>
+    <string name="print_level">Уровень</string>
+    <string name="print_writing">Запись примеров</string>
+    <string name="print_horizontal">В строку</string>
+    <string name="print_vertical">Столбиком</string>
+    <string name="print_layout">Ориентация</string>
+    <string name="print_portrait">Книжная</string>
+    <string name="print_landscape">Альбомная</string>
+    <string name="print_paper">Размер бумаги</string>
+    <string name="print_font_size">Размер шрифта</string>
+    <string name="print_with_answers">Добавить ответы</string>
+    <string name="print_preview">Просмотр</string>
+    <string name="print_export">Экспорт в PDF</string>
+    <string-array name="print_size_names">
+        <item>Мелкий</item>
+        <item>Средний</item>
+        <item>Крупный</item>
+        <item>Очень крупный</item>
+    </string-array>
+    <string name="print_saved">Задание сохранено</string>
+    <string name="print_save_failed">Не удалось сохранить PDF</string>
+    <string name="print_no_viewer">Нет приложения для открытия PDF</string>
+    <string name="print_file_name">Zadanie_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">Сведите пальцы или нажмите дважды для масштаба</string>
+    <string name="preview_regenerate">Другой набор</string>
+    <string name="preview_download">Скачать</string>
+    <string name="preview_failed">Не удалось создать просмотр</string>
+    <plurals name="preview_title_pages">
+        <item quantity="one">Просмотр (%d страница)</item>
+        <item quantity="few">Просмотр (%d страницы)</item>
+        <item quantity="many">Просмотр (%d страниц)</item>
+        <item quantity="other">Просмотр (%d страницы)</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">ЗАДАНИЯ ДЛЯ СОРОБАНА</string>
+    <string name="worksheet_info">Действие: %1$s   •   Уровень: %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">Свой (%1$d и %2$d цифр)</string>
+    <string name="worksheet_level_custom_div">Свой (делимое: цифр %1$d, делитель: цифр %2$d)</string>
+    <string name="worksheet_level_custom_chain">Свой (цифр в числе: %1$d)</string>
+    <string name="worksheet_name">Имя:</string>
+    <string name="worksheet_date">Дата:</string>
+    <string name="worksheet_time">Время:</string>
+    <string name="worksheet_score">Баллы:</string>
+    <string name="worksheet_answers">ОТВЕТЫ</string>
+    <string name="worksheet_page">Страница %1$d/%2$d</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">ВО ВРЕМЯ ИГРЫ</string>
+    <string name="settings_game_sound">Звуки игры</string>
+    <string name="settings_game_sound_desc">Верно/неверно, конец раунда и мини-игры</string>
+    <string name="settings_tap_sound">Звуки нажатий</string>
+    <string name="settings_tap_sound_desc">Кнопки и косточки соробана</string>
+    <string name="settings_vibrate">Вибрация клавиш</string>
+    <string name="settings_vibrate_desc">Лёгкая вибрация при каждом нажатии</string>
+    <string name="settings_screen_on">Не выключать экран</string>
+    <string name="settings_screen_on_desc">Экран не гаснет во время игры</string>
+    <string name="settings_section_language">ЯЗЫК</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_section_format">ФОРМАТ</string>
+    <string name="settings_format_hint">Нажмите на поле, чтобы изменить вид</string>
+    <string name="settings_version">Soroban Math · версия %s</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="settings_section_about">О ПРИЛОЖЕНИИ</string>
+    <string name="settings_author">Автор</string>
+    <string name="settings_designer">Дизайн</string>
+    <string name="settings_contact">Связаться</string>
+    <string name="feedback_subject">Отзыв о Soroban Math</string>
+    <string name="no_email_app">Почтовое приложение не найдено</string>
+    <string-array name="format_labels">
+        <item>Дробь</item>
+        <item>Дата</item>
+        <item>Время</item>
+        <item>Умножение</item>
+        <item>Деление</item>
+        <item>Верно / Неверно</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">Назад</string>
+    <string name="guide_next">Далее</string>
+    <string name="guide_done">Готово</string>
+    <string name="guide_show_me">Показать пример</string>
+    <string name="guide_try">Передвиньте косточки на счётах ↑</string>
+    <string name="guide_correct">✓ Верно! Нажмите › чтобы продолжить</string>
+    <string name="guide_basic_title">Основы</string>
+    <string name="guide_basic_desc">Части счётов и как набирать числа</string>
+    <string name="guide_add_desc">Напрямую, Маленький друг (до 5), Большой друг (до 10)</string>
+    <string name="guide_sub_desc">Убираем косточки — сложение наоборот</string>
+    <string name="guide_mul_desc">Умножаем по цифре и складываем в рамке из 2 клеток</string>
+    <string name="guide_div_desc">Делим конфеты по заклинанию Делим – Пишем – Умножаем – Вычитаем</string>
+    <string name="guide_mul2_title">Умножение на двузначное</string>
+    <string name="guide_mul2_desc">Каждый раунд — на 1 стержень вправо, произведения складываются</string>
+    <string name="guide_div2_title">Деление на двузначное</string>
+    <string name="guide_div2_desc">Конфеты по коробкам: на 3 стержня левее, первая цифра, вернуть частное</string>
+    <string name="guide_hand_thumb">Большой палец</string>
+    <string name="guide_hand_thumb_job">Поднимает нижние косточки</string>
+    <string name="guide_hand_index">Указательный палец</string>
+    <string name="guide_hand_index_job">Опускает нижние косточки\nДвигает верхнюю косточку</string>
+    <string name="guide_basics_1">Добро пожаловать в Соробан! Здесь мы вместе узнаем основы и названия всех частей счётов!</string>
+    <string name="guide_basics_2">Зачем учить названия у счётов? Это же просто деревянная рамка с косточками!</string>
+    <string name="guide_basics_3">Как раз потому, что они простые, у каждой части своя работа. Деревянный край вокруг — это <b>рамка</b>, она просто держит всё на месте.</string>
+    <string name="guide_basics_4">Деревянная перекладина посередине, которая делит счёты на два этажа, — это <b>планка</b>. Это самая важная часть!</string>
+    <string name="guide_basics_5">Золотое правило: <b>считаются только косточки, которые касаются планки</b>. Косточки вдали от планки отдыхают и ничего не стоят.</string>
+    <string name="guide_basics_6">Как в футболе? Играют только те, кто на поле, а не на скамейке запасных?</string>
+    <string name="guide_basics_7">Именно! Сейчас ни одна косточка не касается планки, поэтому на счётах 0.</string>
+    <string name="guide_basics_8">Каждая вертикальная палочка, по которой скользят косточки, — это <b>стержень</b>. На каждом стержне ровно одна цифра, от 0 до 9.</string>
+    <string name="guide_basics_9">Под планкой 4 косточки — это <b>нижние косточки</b>. Каждая нижняя косточка у планки стоит 1.</string>
+    <string name="guide_basics_11">Подними 3 нижние косточки к планке — получится число 3.</string>
+    <string name="guide_basics_12">Вернуть счёты к 0 — это <b>сбросить счёты</b>: просто отодвинь все косточки от планки.</string>
+    <string name="guide_basics_14">Над планкой всего 1 косточка — <b>верхняя косточка</b>. Одна она стоит 5.</string>
+    <string name="guide_basics_15">Одна косточка стоит столько же, сколько 5 нижних? Почему бы не нанизать на стержень 9 нижних косточек, их же проще считать?</string>
+    <string name="guide_basics_16">Потому что 9 косточек глазам пришлось бы пересчитывать по одной, а 1 верхнюю и несколько нижних видно с первого взгляда. Так каждому стержню хватает 5 косточек, и он всё равно показывает все числа от 0 до 9!</string>
+    <string name="guide_basics_17">Опусти верхнюю косточку к планке, чтобы набрать число 5.</string>
+    <string name="guide_basics_18">Вот и твоя пятёрка!</string>
+    <string name="guide_basics_19">Теперь подними ещё 2 нижние косточки, чтобы набрать число 7 (5 + 2).</string>
+    <string name="guide_basics_20">Теперь твоя очередь, сам!</string>
+    <string name="guide_basics_21">Сбрось счёты до 0, а потом набери число 8.</string>
+    <string name="guide_basics_22">Отлично! Теперь ты умеешь набирать на одном стержне любое число от 0 до 9!</string>
+    <string name="guide_basics_30">Но на одном стержне можно набрать только до 9. А если мне нужно 11, 51 или 151?</string>
+    <string name="guide_basics_31">Тогда берёшь соседние стержни!</string>
+    <string name="guide_basics_32">Крайний правый стержень хранит <b>разряд единиц</b>.</string>
+    <string name="guide_basics_33">Каждый стержень левее — разряд в 10 раз больше: десятки,</string>
+    <string name="guide_basics_34">сотни,</string>
+    <string name="guide_basics_35">тысячи.</string>
+    <string name="guide_basics_39">Ой, на планке какие-то чёрные точки. Зачем они?</string>
+    <string name="guide_basics_40">Это <b>точки единиц</b>. Точка на крайнем правом стержне отмечает разряд единиц. Через каждые 3 стержня стоит ещё точка: тысячи, миллионы…</string>
+    <string name="guide_basics_41">Как пробелы, когда пишешь 1 000 000: взглянул на точки — и сразу видно, где тысячи и миллионы, не нужно считать стержни по одному.</string>
+    <string name="guide_basics_42">Например, наберём число 14!</string>
+    <string name="guide_basics_43">Подними 1 нижнюю косточку на стержне десятков, потом 4 нижние косточки на стержне единиц.</string>
+    <string name="guide_basics_44">Последнее испытание! Набери число 258 слева направо:</string>
+    <string name="guide_basics_45">сначала стержень сотен, потом стержень десятков и последним — стержень единиц.</string>
+    <string name="guide_basics_46">Готово!</string>
+    <string name="guide_basics_47">Теперь ты знаешь части счётов, умеешь откидывать косточки, набирать числа и сбрасывать счёты. Переходи к уроку «Сложение», чтобы начать считать!</string>
+    <string name="guide_basic_14_via">(сбросьте до 0)</string>
+    <string name="guide_basic_14_target">(наберите 8)</string>
+    <string name="guide_note_bar">Планка</string>
+    <string name="guide_note_lower">Нижняя = 1</string>
+    <string name="guide_note_upper">Верхняя = 5</string>
+    <string name="guide_place_ones">Единицы</string>
+    <string name="guide_place_tens">Десятки</string>
+    <string name="guide_place_hundreds">Сотни</string>
+    <string name="guide_place_thousands">Тысячи</string>
+    <string name="guide_name_soc">Белка</string>
+    <string name="guide_name_nhim">Ёжик</string>
+    <string name="guide_add_1">Добро пожаловать в сложение! Давай вместе научимся складывать на счётах!</string>
+    <string name="guide_add_2">Сначала ставим на счёты первое число, затем прибавляем второе слева направо (сначала старшие разряды, потом единицы).</string>
+    <string name="guide_add_3">Чтобы было нагляднее, давай вместе разберём пример!</string>
+    <string name="guide_add_4">Посчитаем 21 + 13!</string>
+    <string name="guide_add_5">Сначала ставим число 21.</string>
+    <string name="guide_add_6">Затем прибавляем 13.</string>
+    <string name="guide_add_7">Первый шаг: придвинь ещё 1 нижнюю косточку на стержне десятков (+10).</string>
+    <string name="guide_add_8">Следующий шаг: придвинь ещё 3 нижние косточки на стержне единиц (+3).</string>
+    <string name="guide_add_9">Вот мы и получили результат: 34.</string>
+    <string name="guide_add_10">Вот оно что! Довольно просто!</string>
+    <string name="guide_add_try_1">Просто, правда? Теперь попробуй сам этот пример!</string>
+    <string name="guide_add_try_2">Посчитаем 32 + 11!</string>
+    <string name="guide_add_try_3">Сначала поставь число 32.</string>
+    <string name="guide_add_try_4">Затем прибавь 11: придвинь ещё 1 нижнюю косточку на стержне десятков (+10),</string>
+    <string name="guide_add_try_5">потом 1 нижнюю косточку на стержне единиц (+1).</string>
+    <string name="guide_add_try_6">Верно! Отлично получилось!</string>
+    <string name="guide_add_11">О! Я заметил, что в этом примере и у десятков (2 + 1), и у единиц (1 + 3) хватало свободных косточек, чтобы придвинуть.</string>
+    <string name="guide_add_12">А если на стержне кончились нижние косточки для прибавления, что тогда?</string>
+    <string name="guide_add_13">Хе-хе! Знал, что ты об этом спросишь, поэтому пример уже готов!</string>
+    <string name="guide_add_14">Сначала ставим на счёты 4.</string>
+    <string name="guide_add_15">Теперь нужно прибавить 3, но на стержне единиц больше нет нижних косточек, которые можно придвинуть.</string>
+    <string name="guide_add_16">Тут мы берём верхнюю косточку (5) — этот приём называют <b>Маленький друг (дополнение до 5)</b>:</string>
+    <string name="guide_add_little_1">В Соробане два числа, которые в сумме дают 5, — «<b>маленькие друзья</b>» друг для друга.</string>
+    <string name="guide_add_little_2">Пары маленьких друзей: (2 - 3) и (1 - 4).</string>
+    <string name="guide_add_little_3">Он нужен, когда на стержне хочется прибавить (число от 1 до 4), но <b>нижних косточек</b> (по 1) не хватает, чтобы придвинуть их напрямую, а <b>верхняя косточка</b> (5) ещё свободна.</string>
+    <string name="guide_add_little_4">Тогда опускаем <b>верхнюю косточку</b> (+5) и убираем из <b>нижних косточек</b> «<b>маленького друга</b>» прибавляемого числа.</string>
+    <string name="guide_add_little_5">Чтобы было понятнее, вернёмся к недавнему вопросу!</string>
+    <string name="guide_add_little_6">Сейчас на счётах придвинуты 4 нижние косточки, а нам нужно прибавить ещё 3. Нижних косточек не хватает, поэтому смотрим наверх: использована ли уже верхняя косточка?</string>
+    <string name="guide_add_17">Верхняя косточка ещё не использована, поэтому опускаем её (+5).</string>
+    <string name="guide_add_18">Затем убираем «<b>маленького друга</b>» прибавляемого числа. Маленький друг 3 — это 2, поэтому опускаем 2 нижние косточки (+3 = (+5) − 2).</string>
+    <string name="guide_add_19">Чтобы стало ещё понятнее, разберём ещё один пример: 3 + 4!</string>
+    <string name="guide_add_20">Сначала поставь первое число — 3.</string>
+    <string name="guide_add_21">Затем прибавляем 4. Но на стержне единиц осталась всего 1 нижняя косточка — не хватает, поэтому берём <b>верхнюю косточку</b> (5): опусти <b>верхнюю косточку</b>.</string>
+    <string name="guide_add_22">Отлично! Но помнишь: маленький друг 4 — это 1, поэтому теперь убираем 1 из нижних косточек (+4 = (+5) − 1).</string>
+    <string name="guide_add_23">Отодвинь 1 <b>нижнюю косточку</b> вниз (−1).</string>
+    <string name="guide_add_24">Превосходно! Теперь ты умеешь складывать, когда на стержне не хватает нижних косточек!</string>
+    <string name="guide_add_25">У меня уже голова немного кружится!</string>
+    <string name="guide_add_26">Но этот способ работает, только если результат меньше 10, да?</string>
+    <string name="guide_add_27">А если попадётся пример побольше, с которым один стержень не справится?</string>
+    <string name="guide_add_28">Тогда зовём на помощь стержень слева — у этого приёма есть имя потеплее: <b>Большой друг (дополнение до 10)</b>!</string>
+    <string name="guide_add_big_1">В Соробане два числа, которые в сумме дают 10, — «<b>большие друзья</b>» друг для друга.</string>
+    <string name="guide_add_big_2">Пары <b>больших друзей</b>: (1 - 9), (2 - 8), (3 - 7), (4 - 6) и (5 - 5).</string>
+    <string name="guide_add_big_3">Когда на текущем стержне не хватает косточек (при сложении сумма больше 9), приходится занимать 10 у стержня слева (соседнего старшего разряда).</string>
+    <string name="guide_add_big_4">При сложении: придвинь 1 косточку на стержне слева (+10), затем убери на текущем стержне «<b>большого друга</b>» прибавляемого числа.</string>
+    <string name="guide_add_29">Пример 9 + 6: на счётах 9. На стержне единиц нет места, чтобы прибавить 6,</string>
+    <string name="guide_add_30">поэтому придвигаем 1 нижнюю косточку на стержне слева (стержне десятков) (+10).</string>
+    <string name="guide_add_31"><b>Большой друг</b> 6 — это 4.</string>
+    <string name="guide_add_33">Затем убираем 4 косточки с текущего стержня (+6 = (+10) − 4).</string>
+    <string name="guide_add_34">А теперь ещё один пример!</string>
+    <string name="guide_add_35">На счётах 8. Прибавь 7 самостоятельно!</string>
+    <string name="guide_add_36">Готово! Ты освоил 3 основных способа сложения: напрямую, дополнение до 5 (Маленький друг) и дополнение до 10 (Большой друг).</string>
+    <string name="guide_sub_1">Добро пожаловать в вычитание! Давай вместе научимся вычитать на счётах!</string>
+    <string name="guide_sub_2">Вычитание — это сложение наоборот: чтобы отнять, косточки отодвигают от перекладины, и всё так же слева направо (сначала старшие разряды, потом единицы).</string>
+    <string name="guide_sub_3">Наоборот? Значит, нижние косточки опускаем, а верхнюю поднимаем, да?</string>
+    <string name="guide_sub_4">Верно! Быстро соображаешь! Чтобы было нагляднее, давай вместе разберём пример!</string>
+    <string name="guide_sub_5">Посчитаем 36 − 15!</string>
+    <string name="guide_sub_6">Сначала ставим число 36.</string>
+    <string name="guide_sub_7">Затем отнимаем 15.</string>
+    <string name="guide_sub_8">Первый шаг: опусти 1 нижнюю косточку на стержне десятков (−10).</string>
+    <string name="guide_sub_9">Следующий шаг: отними 5 на стержне единиц — подними верхнюю косточку (−5).</string>
+    <string name="guide_sub_10">Вот мы и получили результат: 21.</string>
+    <string name="guide_sub_11">Так вычитать так же просто, как складывать! На каждом стержне были косточки, которые можно убрать.</string>
+    <string name="guide_sub_12">А если на стержне не хватает нижних косточек, чтобы отнять?</string>
+    <string name="guide_sub_13">Хе-хе! Знал, что ты спросишь! Посмотрим пример 7 − 3!</string>
+    <string name="guide_sub_14">Сначала ставим на счёты 7.</string>
+    <string name="guide_sub_15">Теперь нужно отнять 3, но на стержне единиц всего 2 нижние косточки.</string>
+    <string name="guide_sub_16">И снова в дело вступает <b>Маленький друг (дополнение до 5)</b>! На самом деле в прошлом уроке я показал далеко не всю силу <b>Маленького друга</b>!</string>
+    <string name="guide_sub_little_1">Прежде чем объяснять, немного повторим прошлый урок!</string>
+    <string name="guide_sub_little_2">В Соробане два числа, которые в сумме дают 5, — «<b>маленькие друзья</b>» друг для друга.</string>
+    <string name="guide_sub_little_3">Пары маленьких друзей: (2 - 3) и (1 - 4).</string>
+    <string name="guide_sub_little_4">Когда на стержне нужно прибавить <b>или отнять</b> (число от 1 до 4), а <b>нижних косточек</b> не хватает, чтобы сдвинуть их напрямую, зовём на помощь <b>верхнюю косточку</b>: при сложении она должна быть свободна, при вычитании — использована (уже опущена к перекладине).</string>
+    <string name="guide_sub_little_5">При вычитании: подними <b>верхнюю косточку</b> (−5) и придвинь в <b>нижних косточках</b> «<b>маленького друга</b>» вычитаемого числа.</string>
+    <string name="guide_sub_little_6">Чтобы было понятнее, вернёмся к только что разобранному примеру!</string>
+    <string name="guide_sub_little_7">Сейчас на счётах 7 (1 верхняя и 2 нижние косточки). Нам нужно отнять 3, но нижних косточек всего 2 — не хватает. Поэтому смотрим наверх: использована ли верхняя косточка?</string>
+    <string name="guide_sub_17"><b>Верхняя косточка</b> использована (она опущена), поэтому поднимаем её (−5).</string>
+    <string name="guide_sub_18">Затем прибавляем «<b>маленького друга</b>» вычитаемого числа. Маленький друг 3 — это 2, поэтому придвигаем ещё 2 нижние косточки (−3 = (−5) + 2).</string>
+    <string name="guide_sub_19">Вот! Просто, правда?</string>
+    <string name="guide_sub_20">А! Точно как сложение, только знаки наоборот!</string>
+    <string name="guide_sub_21">Теперь твоя очередь: на счётах 6. Отними 2 самостоятельно!</string>
+    <string name="guide_sub_hint_5">Подсказка: −2 = −5 + 3</string>
+    <string name="guide_sub_22">Верно! Теперь ты умеешь вычитать, когда на стержне не хватает нижних косточек!</string>
+    <string name="guide_sub_23">А как же 157 − 71? На стержне десятков всего 5 — как отнять 7?</string>
+    <string name="guide_sub_24">Тогда зовём на помощь стержень слева — это <b>Большой друг (дополнение до 10)</b>!</string>
+    <string name="guide_sub_big_1">Как и у <b>Маленького друга</b>, настоящая сила <b>Большого друга</b> сейчас откроется!</string>
+    <string name="guide_sub_big_2">Заодно немного повторим и прошлый урок!</string>
+    <string name="guide_sub_big_3">В Соробане два числа, которые в сумме дают 10, — «<b>большие друзья</b>» друг для друга.</string>
+    <string name="guide_sub_big_4">Пары <b>больших друзей</b>: (1 - 9), (2 - 8), (3 - 7), (4 - 6) и (5 - 5).</string>
+    <string name="guide_sub_big_5">Когда на текущем стержне не хватает косточек (при сложении сумма больше 9 или при вычитании отнимать нечего), приходится занимать 10 у стержня слева (соседнего старшего разряда).</string>
+    <string name="guide_sub_big_6">При вычитании: убери 1 косточку на стержне слева, затем прибавь на текущем стержне «<b>большого друга</b>» вычитаемого числа.</string>
+    <string name="guide_sub_big_7">Сразу начнём с примера 157 − 71!</string>
+    <string name="guide_sub_big_8">У 71 нет цифры сотен (считаем её 0), поэтому на стержне сотен остаётся 1.</string>
+    <string name="guide_sub_big_9">Дальше стержень десятков: 5 − 7. Здесь на текущем стержне <b>не хватает косточек, чтобы отнять</b>. Пора звать <b>Большого друга</b>!</string>
+    <string name="guide_sub_25">Опускаем 1 нижнюю косточку на стержне сотен (−100),</string>
+    <string name="guide_sub_26">Большой друг 7 — это 3, поэтому прибавляем 3 на стержне десятков (+30).</string>
+    <string name="guide_sub_27">Наконец, стержень единиц: 7 − 1. Нижних косточек здесь хватает, так что просто опускаем 1 нижнюю косточку (−1). Готово!</string>
+    <string name="guide_sub_28">Ну как? Понятно?</string>
+    <string name="guide_sub_more">Давай разберём ещё один пример!</string>
+    <string name="guide_sub_29">На счётах 12. Отними 4 самостоятельно!</string>
+    <string name="guide_sub_hint_10">Подсказка: −4 = −10 + 6</string>
+    <string name="guide_sub_30">Понял! Вычитание — это просто сложение наоборот!</string>
+    <string name="guide_sub_yes">Именно так!</string>
+    <string name="guide_sub_31">Теперь ты освоил 3 основных способа вычитания: напрямую, дополнение до 5 (Маленький друг) и дополнение до 10 (Большой друг) — всё ровно наоборот по сравнению со сложением.</string>
+    <string name="guide_mul_1">Добро пожаловать в умножение! Давайте научимся умножать на счётах!</string>
+    <string name="guide_mul_2">Я! Я! Первый шаг как всегда: сначала набираем первое число, да?! Хе-хе, я так и знал!</string>
+    <string name="guide_mul_3">Хорошо повторил! Но сегодня всё немного иначе: при умножении счёты остаются пустыми, <b>условие не набираем</b>, а сразу <b>прибавляем каждое частичное произведение</b>.</string>
+    <string name="guide_mul_4">О, а на какой стержень набирать результат?</string>
+    <string name="guide_mul_5">Посмотрим на 34\u00A0×\u00A04! Сначала посчитайте цифры: у 34 их 2, у 4 — 1, всего 3.</string>
+    <string name="guide_mul_6">Значит, произведение начинается с <b>3-го стержня справа</b>.</string>
+    <string name="guide_mul_7">Каждый шаг даёт двузначное частичное произведение. Его ставим в эту <b>светящуюся рамку из 2 клеток</b>: десятки — в левую клетку, единицы — в правую.</string>
+    <string name="guide_mul_8">Умножаем слева направо: 3\u00A0×\u00A04\u00A0=\u00A012. Наберите 1 в левой клетке и 2 в правой.</string>
+    <string name="guide_mul_9">Первый шаг готов! Косточки оставляем как есть, а рамка сдвигается на один стержень вправо.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016: прибавьте 1 в левой клетке и 6 в правой.</string>
+    <string name="guide_mul_11">Верно! Отличная работа!</string>
+    <string name="guide_mul_12">Вот оно что! Умножаем по одной цифре и прибавляем в рамку!</string>
+    <string name="guide_mul_13">А если произведение однозначное, как 2\u00A0×\u00A04\u00A0=\u00A08, то в какую клетку его ставить?</string>
+    <string name="guide_mul_14">Хороший вопрос! Посмотрим на 23\u00A0×\u00A04!</string>
+    <string name="guide_mul_15">Произведение меньше 10 всегда считаем двузначным, с <b>нулём впереди</b>: 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">В левой клетке оставьте 0, а в правой наберите 8.</string>
+    <string name="guide_mul_17">Рамка сдвигается на один стержень вправо. 3\u00A0×\u00A04\u00A0=\u00A012: прибавьте 1 в левой клетке и 2 в правой.</string>
+    <string name="guide_mul_18">Замечательно! Благодаря нулю впереди 8 попала на своё место.</string>
+    <string name="guide_mul_19">А! С нулём впереди стержень уже не перепутаешь!</string>
+    <string name="guide_mul_20">Теперь ваша очередь: 42\u00A0×\u00A03! Всего 3 цифры, значит, рамка начинается с 3-го стержня. Посчитайте первый шаг (4\u00A0×\u00A03) и наберите его в рамке!</string>
+    <string name="guide_mul_hint_1">Подсказка: 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">Рамка сдвинулась на один стержень вправо. Посчитайте второй шаг (2\u00A0×\u00A03) и прибавьте его на счётах!</string>
+    <string name="guide_mul_hint_2">Подсказка: 2\u00A0×\u00A03\u00A0=\u00A006 (слева оставьте 0, справа наберите 6)</string>
+    <string name="guide_mul_22">Здорово у тебя получается! Умножение не такое уж сложное, как я думал!</string>
+    <string name="guide_mul_23">Готово! Вы знаете 3 шага умножения на однозначное число: найти начало по общему числу цифр, ставить 0 перед произведениями меньше 10 и сдвигать рамку вправо, прибавляя.</string>
+    <string name="guide_div_1">Добро пожаловать в деление! Это последнее из четырёх действий, давайте постараемся!</string>
+    <string name="guide_div_2">Я знаю! Как в умножении, счёты остаются пустыми, да?!</string>
+    <string name="guide_div_3">В этот раз наоборот! Деление — это как <b>делить конфеты</b>: сначала конфеты должны быть. Поэтому мы <b>набираем конфеты</b> (делимое) на правых стержнях, а левые стержни — для того, <b>сколько получит каждый друг</b> (частное).</string>
+    <string name="guide_div_4">В каждом раунде помните заклинание из 4 тактов: <b>Делим – Пишем – Умножаем – Вычитаем!</b></string>
+    <string name="guide_div_5">Начнём с простого: у Белки 8 конфет, их нужно поровну разделить на 4 друзей. Наберите 8 на самом правом стержне.</string>
+    <string name="guide_div_6">Каждому по 2! А на какой стержень записать 2?</string>
+    <string name="guide_div_7">Запомните <b>всего одно правило</b>: частное всегда ставим <b>на 2 стержня левее</b> последней цифры той части, которую делим. Красная стрелка (частное) всегда ровно в 2 стержнях от коричневой.</string>
+    <string name="guide_div_8"><b>Делим – Пишем</b>: 8\u00A0÷\u00A04\u00A0=\u00A02, наберите 2 на стержне с красной стрелкой.</string>
+    <string name="guide_div_9"><b>Умножаем – Вычитаем</b>: 4 друга получили по 2 конфеты, значит, раздали 2\u00A0×\u00A04\u00A0=\u00A08 конфет. Вычтите 8 на стержне с коричневой стрелкой.</string>
+    <string name="guide_div_10">Конфеты закончились! Читаем частное слева: каждому по 2.</string>
+    <string name="guide_div_11">Делим – Пишем – Умножаем – Вычитаем! Легко!</string>
+    <string name="guide_div_12">Теперь у Белки 84 конфеты, и снова на 4 друзей. Наберите 84 на 2 правых стержнях.</string>
+    <string name="guide_div_13">Сначала десятки. 8 уже хватает, чтобы разделить на 4, поэтому <b>на 2 стержня левее 8</b>.</string>
+    <string name="guide_div_15"><b>Умножаем – Вычитаем</b>: 2\u00A0×\u00A04\u00A0=\u00A08, вычтите 8 на стержне с коричневой стрелкой.</string>
+    <string name="guide_div_16">А 4 оставшиеся конфеты?</string>
+    <string name="guide_div_17">Так же! Делим 4, поэтому <b>на 2 стержня левее 4</b>.</string>
+    <string name="guide_div_18"><b>Делим – Пишем</b>: 4\u00A0÷\u00A04\u00A0=\u00A01, наберите 1 на стержне с красной стрелкой.</string>
+    <string name="guide_div_19"><b>Умножаем – Вычитаем</b>: 1\u00A0×\u00A04\u00A0=\u00A04, вычтите 4 на стержне с коричневой стрелкой.</string>
+    <string name="guide_div_20">Верно! Каждому по 21 конфете.</string>
+    <string name="guide_div_21">А если 156 конфет на 3 друзей, а первая цифра всего 1? Одну конфету на троих не разделишь!</string>
+    <string name="guide_div_22">Хороший вопрос! Сначала наберите 156 на 3 правых стержнях.</string>
+    <string name="guide_div_23">1 не хватает, чтобы разделить на 3, поэтому <b>берём и следующую цифру</b> — получается 15. Теперь последняя цифра делимой части — 5, поэтому <b>на 2 стержня левее 5</b>.</string>
+    <string name="guide_div_24"><b>Делим – Пишем</b>: 15\u00A0÷\u00A03\u00A0=\u00A05, наберите 5 на стержне с красной стрелкой.</string>
+    <string name="guide_div_25"><b>Умножаем – Вычитаем</b>: 5\u00A0×\u00A03\u00A0=\u00A015, вычтите 15.</string>
+    <string name="guide_div_26">Дай я! Осталась 6: 6 сразу делится на 3, значит, на 2 стержня левее 6!</string>
+    <string name="guide_div_27">Верно! <b>Делим – Пишем</b>: 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>Умножаем – Вычитаем</b>: 2\u00A0×\u00A03\u00A0=\u00A06, вычтите 6.</string>
+    <string name="guide_div_29">Замечательно! Каждому по 52 конфеты.</string>
+    <string name="guide_div_30">Маленький секрет: после каждого вычитания <b>остаток должен быть меньше делителя</b>. Если он ещё больше или равен, значит, частное мы взяли слишком маленьким!</string>
+    <string name="guide_div_31">Теперь ваша очередь: 741\u00A0÷\u00A03! Наберите 741 на 3 правых стержнях и сами следуйте заклинанию!</string>
+    <string name="guide_div_est" formatted="true"><b>Делим – Пишем</b>: %s</string>
+    <string name="guide_div_back" formatted="true"><b>Умножаем – Вычитаем</b>: %s</string>
+    <string name="guide_div_hint_1">Подсказка: 7 делится на 3, поэтому на 2 стержня левее 7; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">Подсказка: 2\u00A0×\u00A03\u00A0=\u00A06, вычтите 6 (осталась 1 — меньше 3, верно)</string>
+    <string name="guide_div_hint_3">Подсказка: 1 не хватает, берём и 4 — получается 14, на 2 стержня левее 4; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">Подсказка: 4\u00A0×\u00A03\u00A0=\u00A012, вычтите 12 из 14 (осталось 2)</string>
+    <string name="guide_div_hint_5">Подсказка: 2 не хватает, берём и 1 — получается 21, на 2 стержня левее 1; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">Подсказка: 7\u00A0×\u00A03\u00A0=\u00A021, вычтите 21</string>
+    <string name="guide_div_32">Здорово у тебя получается! Так делить конфеты я мог бы весь день!</string>
+    <string name="guide_div_33">Готово! Запомните: <b>Делим – Пишем – Умножаем – Вычитаем</b>, а частное всегда ставим <b>на 2 стержня левее</b> последней цифры делимой части.</string>
+    <string name="guide_mul2_1">С возвращением в умножение! Сегодня попробуем умножать на двузначное число!</string>
+    <string name="guide_mul2_2">Двузначное? Значит, частичных произведений будет больше, да?</string>
+    <string name="guide_mul2_3">Верно! Но всё делается как раньше: счёты остаются пустыми, перемножаем цифры по парам и <b>прибавляем их в рамке из 2 клеток</b>.</string>
+    <string name="guide_mul2_4">Посчитаем 23\u00A0×\u00A012! Посчитайте цифры: у 23 их 2, у 12 — 2, всего 4.</string>
+    <string name="guide_mul2_5">Значит, произведение начинается с <b>4-го стержня справа</b>.</string>
+    <string name="guide_mul2_6"><b>Раунд 1</b>: берём цифру 2 из 23 и по очереди умножаем на каждую цифру 12 (сначала 1, потом 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002: в левой клетке оставьте 0, в правой наберите 2.</string>
+    <string name="guide_mul2_8">Рамка сдвигается на один стержень вправо. 2\u00A0×\u00A02\u00A0=\u00A004: в левой клетке оставьте 0, в правой наберите 4.</string>
+    <string name="guide_mul2_9">А в раунде 2 с цифрой 3 куда ставить рамку? Обратно на 4-й стержень?</string>
+    <string name="guide_mul2_10">Нет! Цифра 3 стоит на один разряд правее 2, поэтому <b>раунд 2 начинается на один стержень правее</b>, чем раунд 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003: в левой клетке оставьте 0, в правую прибавьте 3 (4\u00A0+\u00A03: с Маленьким другом, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">Рамка сдвигается на один стержень вправо. 3\u00A0×\u00A02\u00A0=\u00A006: в левой клетке оставьте 0, в правой наберите 6.</string>
+    <string name="guide_mul2_13">Верно! Отличная работа!</string>
+    <string name="guide_mul2_14">Вот оно что! Каждый раунд сдвигается на стержень вправо, а частичные произведения сами складываются!</string>
+    <string name="guide_mul2_15">Теперь ваша очередь: 32\u00A0×\u00A013! Всего 4 цифры, значит, рамка начинается с 4-го стержня.</string>
+    <string name="guide_mul2_add" formatted="true">Посчитайте <b>%s</b> и прибавьте в рамке!</string>
+    <string name="guide_mul2_hint_1">Подсказка: 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">Подсказка: 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">Подсказка: 2\u00A0×\u00A01\u00A0=\u00A002 (в правой клетке 9, поэтому прибавить 2 поможет Большой друг)</string>
+    <string name="guide_mul2_hint_4">Подсказка: 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">Здорово у тебя получается! Умножать на двузначное не так уж сложно, как я думал!</string>
+    <string name="guide_mul2_17">Готово! Запомните: каждая пара цифр даёт частичное произведение, а при переходе к следующей цифре первого числа рамка сдвигается на один стержень вправо.</string>
+    <string name="guide_div2_1">С возвращением в деление! Сегодня попробуем делить на двузначное число!</string>
+    <string name="guide_div2_2">Двузначное? И всё равно Делим – Пишем – Умножаем – Вычитаем?</string>
+    <string name="guide_div2_3">То же заклинание! Есть всего <b>3 маленьких отличия</b>, разберём их по одному.</string>
+    <string name="guide_div2_4">Допустим, у Белки 768 конфет, и их нужно разложить по коробкам, в каждую по 32. Сколько получится коробок? Сначала наберите 768 на 3 правых стержнях.</string>
+    <string name="guide_div2_5">7 конфет не хватит на коробку из 32!</string>
+    <string name="guide_div2_6">Верно, поэтому берём и следующую цифру — получается 76.</string>
+    <string name="guide_div2_7">Вот и <b>отличие первое</b>: делитель двузначный, поэтому частное ставим <b>на 3 стержня левее</b> (а не на 2) последней цифры делимой части, то есть 6. Почему именно 3? Скоро вы увидите сами!</string>
+    <string name="guide_div2_8">76 на 32… от одной мысли голова кругом…!</string>
+    <string name="guide_div2_9"><b>Отличие второе</b>: делить всё число не нужно! Смотрим <b>только на первые цифры</b>: 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>Делим – Пишем</b>: наберите 2 на стержне с красной стрелкой.</string>
+    <string name="guide_div2_11">А Умножаем – Вычитаем? 2\u00A0×\u00A032 я в уме не посчитаю!</string>
+    <string name="guide_div2_12"><b>Отличие третье</b>: всё число считать не нужно! Умножаем на <b>каждую цифру</b> 32 по отдельности и вычитаем в <b>рамке из 2 клеток</b>, как в умножении. Рамка начинается сразу справа от частного.</string>
+    <string name="guide_div2_13"><b>Умножаем – Вычитаем</b>: 2\u00A0×\u00A03\u00A0=\u00A006, вычитаем в рамке: слева 0, справа 6.</string>
+    <string name="guide_div2_14"><b>Умножаем – Вычитаем</b>: рамка сдвигается на стержень вправо. 2\u00A0×\u00A02\u00A0=\u00A004, вычитаем 04.</string>
+    <string name="guide_div2_15">А! Я понял, почему на 3 стержня! Рамка делает 2 хода (потому что у 32 две цифры) и попадает ровно на 6!</string>
+    <string name="guide_div2_16">Верно! При делении на однозначное число рамка делает всего 1 ход, поэтому 2 стержня. На каждую лишнюю цифру делителя — ещё один стержень.</string>
+    <string name="guide_div2_17">От 76 осталось 12, это меньше 32 — значит, верно. Помните проверку из прошлого урока?</string>
+    <string name="guide_div2_18">Дай я! 12 — не целая коробка, берём и 8 — получается 128, на 3 стержня левее 8. По первым цифрам: 12\u00A0÷\u00A03\u00A0=\u00A04!</string>
+    <string name="guide_div2_19">Верно! <b>Делим – Пишем</b>: наберите 4 на стержне с красной стрелкой.</string>
+    <string name="guide_div2_20"><b>Умножаем – Вычитаем</b>: 4\u00A0×\u00A03\u00A0=\u00A012, вычитаем в рамке.</string>
+    <string name="guide_div2_21"><b>Умножаем – Вычитаем</b>: рамка сдвигается вправо. 4\u00A0×\u00A02\u00A0=\u00A008, вычитаем 08.</string>
+    <string name="guide_div2_22">Конфеты закончились! Читаем частное слева: 24 коробки.</string>
+    <string name="guide_div2_23">А если смотреть только на первую цифру, можно ошибиться?</string>
+    <string name="guide_div2_24">Можно, но <b>только в большую сторону, никогда в меньшую</b>. Посмотрим на 116\u00A0÷\u00A029. Наберите 116 на 3 правых стержнях.</string>
+    <string name="guide_div2_25">11 — не целая коробка из 29, берём 116, на 3 стержня левее 6. По первым цифрам: 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>Делим – Пишем</b>: наберите 5.</string>
+    <string name="guide_div2_27"><b>Умножаем – Вычитаем</b>: 5\u00A0×\u00A02\u00A0=\u00A010, вычитаем в рамке.</string>
+    <string name="guide_div2_28"><b>Умножаем – Вычитаем</b>: рамка сдвигается вправо. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">Ой! В рамке всего 16, 45 не вычесть!</string>
+    <string name="guide_div2_30">Не волнуйся! Это значит, что мы <b>прикинули слишком много</b>. Применим приём <b>«вернуть частное»</b>: уменьшим частное на 1 (5 станет 4)…</string>
+    <string name="guide_div2_31">…и вернём то, что вычли лишнего за эту коробку: 1\u00A0×\u00A02\u00A0=\u00A002, прибавим в первую рамку: справа +2.</string>
+    <string name="guide_div2_32"><b>Умножаем – Вычитаем</b>: теперь с новым частным: 4\u00A0×\u00A09\u00A0=\u00A036, вычитаем 36.</string>
+    <string name="guide_div2_33">Замечательно! 116\u00A0÷\u00A029\u00A0=\u00A04 коробки. Исправили прямо на косточках, не начиная заново!</string>
+    <string name="guide_div2_34">Маленький секрет: если делитель оканчивается на <b>7, 8 или 9</b> (как 29, 38), частное часто получается слишком большим — будьте внимательны!</string>
+    <string name="guide_div2_35">Теперь ваша очередь: 672\u00A0÷\u00A021! Наберите 672 на 3 правых стержнях.</string>
+    <string name="guide_div2_hint_1">Подсказка: 67 хватает, на 3 стержня левее 7; по первым цифрам: 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">Подсказка: 3\u00A0×\u00A02\u00A0=\u00A006, вычтите 06 в рамке сразу справа от частного</string>
+    <string name="guide_div2_hint_3">Подсказка: рамка сдвигается на стержень вправо; 3\u00A0×\u00A01\u00A0=\u00A003, вычтите 03 (осталось 42)</string>
+    <string name="guide_div2_hint_4">Подсказка: 4 не хватает, берём 42, на 3 стержня левее 2; по первым цифрам: 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">Подсказка: 2\u00A0×\u00A02\u00A0=\u00A004, вычтите 04 в рамке сразу справа от частного</string>
+    <string name="guide_div2_hint_6">Подсказка: рамка сдвигается вправо; 2\u00A0×\u00A01\u00A0=\u00A002, вычтите 02</string>
+    <string name="guide_div2_36">Здорово у тебя получается! Так раскладывать конфеты по коробкам и я смогу!</string>
+    <string name="guide_div2_37">Готово! Запомните 3 вещи: <b>на 3 стержня левее</b>; <b>прикидываем по первой цифре</b>; <b>не хватает для вычитания — возвращаем частное</b>.</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">Содержание</string>
+    <string name="guide_sec_add">Прямое сложение</string>
+    <string name="guide_sec_sub">Прямое вычитание</string>
+    <string name="guide_sec_little">Маленький друг (дополнение до 5)</string>
+    <string name="guide_sec_big">Большой друг (дополнение до 10)</string>
+    <string name="guide_sec_mul">Куда ставить произведение</string>
+    <string name="guide_sec_mul_zero">Частичные произведения меньше 10</string>
+    <string name="guide_sec_div">Делим – Пишем – Умножаем – Вычитаем</string>
+    <string name="guide_sec_div_more">Не хватает? Берём следующую цифру</string>
+    <string name="guide_sec_div2">На 3 стержня левее, смотрим на первую цифру</string>
+    <string name="guide_sec_div2_back">Прикинули много? Вернуть частное</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">Поделиться</string>
+    <string name="share_text">Тренируйте устный счёт с %s!</string>
+    <string name="answer_soroban">Соробан</string>
+    <string name="play">Играть</string>
+    <string name="chart">График</string>
+    <string name="no_results">Пока нет результатов</string>
+    <string name="best_scores_title">Ваши рекорды</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">Пока нет данных.</string>
+    <string name="chart_empty_line2">Сыграйте несколько игр!</string>
+    <string name="chart_best">Мой рекорд: %s</string>
+    <string name="chart_average">Среднее: %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">Практика</string>
+    <string name="write_answer">Написать ответ</string>
+    <string name="key_delete">Удал.</string>
+    <string name="question_no">№%d</string>
+    <string name="question_no_of">№%1$d/%2$d</string>
+    <string name="question_no_correct">№%1$d · Верно: %2$d</string>
+    <string name="time_up_toast">Время вышло!</string>
+    <string name="feedback_correct">Верно!</string>
+    <string name="feedback_wrong">Ой…</string>
+    <string name="feedback_answer_is">Ответ: %1$s</string>
+    <string name="feedback_retry">Ещё раз</string>
+    <string name="feedback_next">Дальше</string>
+    <string name="pause_title">Пауза</string>
+    <string name="pause_message">Вопрос скрыт, таймер остановлен.</string>
+    <string name="pause_resume">Продолжить</string>
+    <string name="pause_quit">Выйти</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">Готово!</string>
+    <string name="summary_result">Результаты</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">Свободные счёты</string>
+    <string name="home_games">Мини-игры</string>
+    <string name="home_achievements">Достижения</string>
+    <string name="coming_soon">Скоро!</string>
+    <string name="back">Назад</string>
+    <string name="abacus_menu">Параметры</string>
+    <string name="abacus_columns">Столбцы</string>
+    <string name="abacus_show_digits">Показывать числа</string>
+    <string name="abacus_clear">Сбросить</string>
+    <string name="practice_abacus_answer">Ответ на счётах</string>
+    <string name="practice_abacus_answer_hint">В поле ответа — число на счётах</string>
+    <string name="submit_answer">Отправить ответ</string>
+    <string name="abacus_not_supported">Счёты не поддерживаются</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">Детектив соробана</string>
+    <string name="game_soi_desc">Посмотрите на косточки и назовите число или найдите соробан с нужным числом. Отлично для начинающих.</string>
+    <string name="soi_new">НОВОЕ</string>
+    <string name="soi_mode_label">Режим игры</string>
+    <string name="soi_mode_read">Читать соробан</string>
+    <string name="soi_mode_read_desc">Посмотрите на косточки и выберите верное число.</string>
+    <string name="soi_mode_find">Найти соробан</string>
+    <string name="soi_mode_find_desc">Посмотрите на число и нажмите на соробан с этим числом.</string>
+    <string name="soi_mode_mixed">Смешанный</string>
+    <string name="soi_mode_mixed_desc">5 заданий на чтение и 5 на поиск вперемешку.</string>
+    <string name="soi_columns_label">Стержни</string>
+    <string name="soi_range">Числа от %1$s до %2$s · заданий: %3$d</string>
+    <string name="soi_record_label">Рекорд · %1$s · стержней: %2$d</string>
+    <string name="soi_record_value">верно %1$d/%2$d · %3$s</string>
+    <string name="soi_record_none">Пока нет. Сыграйте партию!</string>
+    <string name="soi_start">Начать</string>
+    <string name="soi_progress">Задание %1$d / %2$d</string>
+    <string name="soi_read_prompt">Какое число на соробане?</string>
+    <string name="soi_find_prompt">Нажмите на соробан с этим числом</string>
+    <string name="soi_next">Дальше</string>
+    <string name="soi_exit">Выйти из игры</string>
+    <string name="soi_choice_abacus">Соробан %1$d</string>
+    <string name="soi_you_picked">Выбранный соробан показывает %1$s.</string>
+    <string name="soi_hint_count">Верхняя косточка — это 5, а не 1!</string>
+    <string name="soi_hint_upper">Присмотритесь к верхней косточке: она считается за 5, только когда касается планки.</string>
+    <string name="soi_hint_idle">Считайте только косточки у планки. Дальние не считаются.</string>
+    <string name="soi_hint_one">Пересчитайте нижние косточки у планки.</string>
+    <string name="soi_hint_other">Читайте стержни слева направо.</string>
+    <string name="soi_done">Готово!</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">верно</string>
+    <string name="soi_by_read">Чтение %1$d/%2$d</string>
+    <string name="soi_by_find">Поиск %1$d/%2$d</string>
+    <string name="soi_time">Время</string>
+    <string name="soi_best_streak">Лучшая серия</string>
+    <string name="soi_focus">Обратите внимание: %1$s (ошибок: %2$d)</string>
+    <string name="soi_focus_count">верхняя косточка = 5</string>
+    <string name="soi_focus_upper">верхняя косточка</string>
+    <string name="soi_focus_idle">косточки у планки</string>
+    <string name="soi_focus_one">счёт нижних косточек</string>
+    <string name="soi_focus_other">чтение по стержням</string>
+    <string name="soi_new_record">Новый рекорд!</string>
+    <string name="soi_play_again">Ещё раз</string>
+    <string name="soi_change_mode">Сменить режим</string>
+    <string name="pairs_title">Лучшие друзья</string>
+    <string name="game_pairs_desc">Тренируйте реакцию с Малым другом (дополнение до 5) и Большим другом (дополнение до 10).</string>
+    <string name="pairs_pick_label">Выберите одно или оба</string>
+    <string name="pairs_small">Малый друг</string>
+    <string name="pairs_small_desc">До 5: −1 = −5 + …</string>
+    <string name="pairs_big">Большой друг</string>
+    <string name="pairs_big_desc">До 10: −4 = −10 + …</string>
+    <string name="pairs_both">Оба</string>
+    <string name="pairs_range">%1$d вопросов за игру</string>
+    <string name="pairs_pick_one">Выберите хотя бы одно, чтобы начать</string>
+    <string name="pairs_record_label">Рекорд · %1$s</string>
+    <string name="pairs_hint">%1$s и %2$s — пара: %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">Пары, которые стоит потренировать</string>
+    <string name="game_flash_desc">Числа вспыхивают одно за другим. Складывайте их на воображаемых счётах в уме.</string>
+    <string name="flash_ladder">Японские ступени</string>
+    <string name="flash_ladder_desc">28 ступеней от 20 кю до 8 дана по японскому экзамену Flash Anzan. Чтобы сдать, нужно 7/10 верных ответов.</string>
+    <string name="flash_custom">Свой режим</string>
+    <string name="flash_custom_desc">Выберите разрядность, количество чисел и скорость.</string>
+    <string name="flash_level_label">Ступень</string>
+    <string name="flash_kyu">%1$d кю</string>
+    <string name="flash_shodan">Сёдан</string>
+    <string name="flash_dan">%1$d дан</string>
+    <string name="flash_level_info">%1$d-значные · %2$d чисел · %3$s с</string>
+    <string name="flash_status_none">Ещё не пробовали</string>
+    <string name="flash_status_passed">Сдано · лучший %1$d/%2$d</string>
+    <string name="flash_status_tried">Лучший %1$d/%2$d · нужно %3$d</string>
+    <string name="flash_prev_level">Предыдущая ступень</string>
+    <string name="flash_next_level">Следующая ступень</string>
+    <string name="flash_digits_label">Цифр в числе</string>
+    <string name="flash_terms_label">Чисел в вопросе</string>
+    <string name="flash_time_label">Общее время</string>
+    <string name="flash_seconds">%1$s с</string>
+    <string name="flash_per_number">%1$s с на число</string>
+    <string name="flash_ops_label">Действия</string>
+    <string name="flash_add_only">Только сложение</string>
+    <string name="flash_add_sub">Сложение и вычитание</string>
+    <string name="flash_less">Меньше</string>
+    <string name="flash_more">Больше</string>
+    <string name="flash_note">%1$d вопросов за игру. Смотрите на числа, складывайте их в уме и введите сумму.</string>
+    <string name="flash_right">Верно!</string>
+    <string name="flash_answer_was">Ответ: %1$s</string>
+    <string name="flash_replay">Посмотреть ещё раз</string>
+    <string name="flash_pass">Сдано!</string>
+    <string name="flash_near">Почти получилось</string>
+    <string name="flash_fail">Тренируйтесь дальше</string>
+    <string name="flash_pass_detail">Вы сдали %1$s.</string>
+    <string name="flash_near_detail">Чтобы сдать, нужно %1$d/%2$d. Ещё попытка!</string>
+    <string name="flash_fail_detail">Попробуйте ступень попроще или потренируйте эту ещё раз.</string>
+    <string name="flash_go_next">Перейти на %1$s</string>
+    <string name="flash_countdown_start">Старт!</string>
+    <string name="flash_custom_detail">%1$d-значные · %2$d чисел · %3$s с</string>
+    <string name="flash_change">Изменить настройки</string>
+    <string name="guide_replay">↻ Повторить</string>
+    <string name="guide_reset">↺ Сначала</string>
+    <string name="guide_intro_title">Знакомство</string>
+    <string name="guide_intro_desc">Что такое Соробан и чем он отличается от обычного счёта</string>
+    <string name="guide_sec_intro_origin">Откуда взялся Соробан</string>
+    <string name="guide_sec_intro_diff">Чем он отличается от обычного счёта</string>
+    <string name="guide_sec_intro_anzan">Анзан и тренировка мозга</string>
+    <string name="guide_intro_1">Привет! Добро пожаловать в мой лес! Здесь тебя ждут суперинтересные секреты счёта, которые только и ждут, чтобы ты их откр--</string>
+    <string name="guide_intro_2">Ой! Да это же Белка! Чем занимаешься?</string>
+    <string name="guide_intro_3">Хм? А что это у тебя в руках? Еда?</string>
+    <string name="guide_intro_4">А, это ты, Ёжик. Не всё, что ты видишь, — еда! Это Соробан, японские счёты.</string>
+    <string name="guide_intro_5">Они пришли от китайских счётов Суаньпань, а японцы потом упростили их, чтобы сделать легче и удобнее.</string>
+    <string name="guide_intro_6">Упростили? Если приглядеться, у Суаньпаня и правда больше косточек, чем у Соробана!</string>
+    <string name="guide_intro_7">Ты что, спрятала часть косточек на запас еды?</string>
+    <string name="guide_intro_8">Их правда упростили! Японцы убрали лишние косточки: вместо 2 верхних и 5 нижних стало 1 верхняя и 4 нижние, как сейчас.</string>
+    <string name="guide_intro_9">И повторяю ещё раз: это не еда!</string>
+    <string name="guide_intro_10">Если это не еда, то зачем они тебе?</string>
+    <string name="guide_intro_11">Хе-хе, хочешь знать? Так и быть, только в этот раз расскажу: на этих счётах я считаю и тренирую сверхбыстрый счёт в уме!</string>
+    <string name="guide_intro_12">В наше-то время у кого есть время сидеть и щёлкать косточками? Даже я знаю: берёшь калькулятор, тык-тык — и ответ готов!</string>
+    <string name="guide_intro_13">К тому же никто не таскает с собой такие громоздкие счёты, чтобы что-то посчитать. В крайнем случае берёшь палку и пишешь пример на земле!</string>
+    <string name="guide_intro_14">Ну скажи правду, обещаю, я не буду пытаться съесть косточки!</string>
+    <string name="guide_intro_15">Ты только о еде и думаешь! Сейчас покажу тебе, насколько счёт на Соробане отличается от обычного!</string>
+    <string name="guide_intro_key">Но сначала — как читать счёты: верхняя косточка стоит 5, каждая нижняя — 1, и считаются только косточки у планки. Стержень единиц здесь показывает 5 + 3 = 8. На стержне десятков 3 нижние косточки, значит 3. Выходит, на счётах 38.</string>
+    <string name="guide_intro_16">Первое отличие: когда ты записываешь сложение, вычитание или умножение на бумаге или на земле, ты считаешь справа налево, верно?</string>
+    <string name="guide_intro_17">Точно! Сначала единицы, потом десятки, потом сотни.</string>
+    <string name="guide_intro_18">А на Соробане наоборот! Складываем, вычитаем, умножаем или делим — всегда идём СЛЕВА НАПРАВО, в ту же сторону, куда читают глаза!</string>
+    <string name="guide_intro_19">Хм… а что плохого в том, чтобы считать справа налево, если ответ правильный?</string>
+    <string name="guide_intro_20">Представь, что тебе диктуют пример: «тридцать восемь плюс двадцать пять». Сначала ты слышишь десятки, правда?</string>
+    <string name="guide_intro_21">Если считать слева, можно двигать косточки прямо во время диктовки, а не ждать всё число и потом возвращаться к единицам.</string>
+    <string name="guide_intro_22">И ещё до конца примерно знаешь, каким будет ответ!</string>
+    <string name="guide_intro_23">Значит, на Соробане я могу просто идти слева направо, и всё так легко?</string>
+    <string name="guide_intro_24">Именно! Двигаешь косточки в том же порядке, в каком слышишь число, ничего не переворачивая!</string>
+    <string name="guide_intro_25">Невероятно!</string>
+    <string name="guide_intro_26">Но это ещё не всё!</string>
+    <string name="guide_intro_27">Второе: при обычном счёте мозгу приходится держать в голове переносы: «1 в уме», «занимаем 1».</string>
+    <string name="guide_intro_28">Точно! Как 38 + 25 только что: 8 + 5 = 13, пишем 3, 1 в уме. Потом 3 + 2 = 5, плюс 1 в уме — 6, получается 63.</string>
+    <string name="guide_intro_29">Так это из-за того, что надо помнить промежуточные числа, обычный счёт заставляет идти справа налево?</string>
+    <string name="guide_intro_30">В точку! На бумаге написанную цифру трудно исправить, поэтому сначала считают младшие разряды, чтобы знать, будет ли перенос.</string>
+    <string name="guide_intro_31">А на Соробане переноса нет? Только что, с 38 + 25, я видел, как стержень десятков прыгнул с 5 на 6!</string>
+    <string name="guide_intro_32">Глазастый! Перенос есть, но когда у меня «1 в уме», я просто добавляю 1 косточку на стержне слева. <b>Косточки помнят за меня</b>, и голове ничего держать не нужно!</string>
+    <string name="guide_intro_33">Более того, каждое сложение на Соробане — это <b>заученное движение руки</b>. На стержне 8, а нужно прибавить 5? Рука уже знает: добавить 1 косточку на стержне слева, убрать пятёрку на этом. Не нужно вычислять, сколько будет 8 + 5!</string>
+    <string name="guide_intro_34">Это как слепой набор на клавиатуре: пальцы находят буквы, не глядя.</string>
+    <string name="guide_intro_35">Как вообще может существовать такой хитрый способ считать!</string>
+    <string name="guide_intro_36">Выходит, не нужно напрягать мозг и держать промежуточные числа — делаешь правильные движения, и ответ появляется сам!</string>
+    <string name="guide_intro_37">Именно! Пример с многозначными числами бывает даже проще, чем с однозначными. Для 13 + 31 просто поднимаешь косточки за один раз…</string>
+    <string name="guide_intro_38">а в 4 + 6 на стержне единиц не хватает косточек, чтобы прибавить 6, — нужна маленькая хитрость, которой научит урок «Сложение»!</string>
+    <string name="guide_intro_39">Ну, звучит неплохо, но есть ещё одна проблема! Допустим, ты не хочешь зависеть от калькулятора…</string>
+    <string name="guide_intro_40">…но как я уже говорил: не будешь же ты повсюду таскать такую громоздкую вещь ради пары примеров?</string>
+    <string name="guide_intro_41">Ты попал в самую точку!</string>
+    <string name="guide_intro_42">В этом самое интересное в Соробане: АНЗАН — счёт в уме на воображаемых счётах!</string>
+    <string name="guide_intro_43">Когда руки привыкнут, мозг «сфотографирует» счёты. Считая в уме, ты просто представляешь, как косточки танцуют у тебя в голове!</string>
+    <string name="guide_intro_44">Так что я учу Соробан не чтобы заменить калькулятор, а как «спортзал» для мозга!</string>
+    <string name="guide_intro_45">Многие, кто регулярно тренируется, замечают, что дольше сохраняют концентрацию, запоминают числа образами и гораздо быстрее реагируют на числа.</string>
+    <string name="guide_intro_46">Звучит здорово! Представь: досчитать в уме раньше, чем соперник успеет достать калькулятор, — вот это круто! Хе-хе-хе!</string>
+    <string name="guide_intro_47">Белка! Научи меня пользоваться этими счётами прямо сейчас!</string>
+    <string name="guide_intro_48">Готов? Вот наш путь: Основы → Сложение, Вычитание → Умножение, Деление → тренировка счёта в уме. Начнём с Основ!</string>
+</resources>

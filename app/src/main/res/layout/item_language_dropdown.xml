@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một dòng trong danh sách thả xuống của các ô chọn trong dialog (Ngôn ngữ, In phiếu...):
+     nội dung + vạch ngăn mảnh ở dưới, dòng cuối ẩn vạch (Dialogs.dividedAdapter) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@android:id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:minHeight="44dp"
+        android:paddingEnd="28dp"
+        android:textColor="#4A2F1A"
+        android:textSize="16sp"/>
+
+    <View
+        android:id="@+id/view_language_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="#D9C3A0"/>
+</LinearLayout>

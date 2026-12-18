@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Cặp Bạn Thân (games/pairs/PairsPlayFragment), bố cục theo màn chơi Soi Bàn Tính:
+       hàng trên: nút thoát, "Câu 4 / 20" + 20 vạch tiến độ, chuỗi đúng liên tiếp và đồng hồ
+       phép đổi có ô trống, dòng nhắc + nút Tiếp khi sai, 9 phím số; hết ván: lớp kết quả phủ cả màn -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F1E3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="20dp">
+
+        <!-- Hàng trên -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btn_pairs_close"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_guide_close"
+                android:clickable="true"
+                android:contentDescription="@string/soi_exit"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"
+                android:src="@drawable/ic_close"
+                app:tint="#8B5A2B" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txt_pairs_progress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#6E5A44"
+                    android:textSize="16sp"
+                    tools:text="Câu 4 / 20" />
+
+                <!-- 20 vạch, thêm trong code -->
+                <LinearLayout
+                    android:id="@+id/layout_pairs_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txt_pairs_streak"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="3dp"
+                    android:gravity="center_vertical"
+                    android:textColor="#C0631F"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_soi_flame"
+                    tools:text="3" />
+
+                <TextView
+                    android:id="@+id/txt_pairs_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="#6E5A44"
+                    android:textSize="13sp"
+                    tools:text="0:21" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Phép đổi thiếu một chữ số; trả lời sai thì hiện thêm dòng nhắc và nút Tiếp -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_pairs_equation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:maxLines="1"
+                    android:textColor="#8B5A2B"
+                    android:textSize="38dp"
+                    android:textStyle="bold"
+                    tools:ignore="SpUsage"
+                    tools:text="−4 = −10 + " />
+
+                <TextView
+                    android:id="@+id/txt_pairs_blank"
+                    android:layout_width="60dp"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bg_soi_answer_off"
+                    android:fontFamily="serif"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:textColor="#A8957A"
+                    android:textSize="38dp"
+                    android:textStyle="bold"
+                    tools:ignore="SpUsage"
+                    tools:text="6" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_pairs_explain"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_soi_note"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:textColor="#5C3A1E"
+                android:textSize="17sp"
+                android:visibility="invisible"
+                tools:text="4 và 6 là một cặp: 4 + 6 = 10"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/btn_pairs_next"
+                style="@style/SoiBigButton"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_guide_btn_green"
+                android:visibility="invisible"
+                tools:text="Tiếp  ›"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <!-- Luôn đủ 9 phím để không lộ câu đó thuộc loại nào -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_pairs_key_1"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="1" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_2"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="2" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_3"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                tools:text="3" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_pairs_key_4"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="4" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_5"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="5" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_6"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                tools:text="6" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_pairs_key_7"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="7" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_8"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                android:layout_marginEnd="8dp"
+                tools:text="8" />
+
+            <TextView
+                android:id="@+id/btn_pairs_key_9"
+                style="@style/SoiAnswer"
+                android:layout_height="64dp"
+                tools:text="9" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Hết ván: kết quả phủ cả màn -->
+    <ScrollView
+        android:id="@+id/layout_pairs_result"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F7F1E3"
+        android:clickable="true"
+        android:fillViewport="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/guide_soc3" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/soi_done"
+                android:textColor="#5C3A1E"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/layout_pairs_stars"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/img_pairs_star_0"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+
+                <ImageView
+                    android:id="@+id/img_pairs_star_1"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+
+                <ImageView
+                    android:id="@+id/img_pairs_star_2"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_pairs_new_record"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/soi_new_record"
+                android:textColor="#2E7D32"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_pairs_score"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:textColor="#8B5A2B"
+                    android:textSize="54sp"
+                    android:textStyle="bold"
+                    tools:text="18 / 20" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/soi_correct"
+                    android:textColor="#6E5A44"
+                    android:textSize="17sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="12dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_soi_stat"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/soi_time"
+                        android:textColor="#6E5A44"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/txt_pairs_result_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        tools:text="0:52" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_soi_stat"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/soi_best_streak"
+                        android:textColor="#6E5A44"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/txt_pairs_result_streak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        tools:text="5" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Các cặp sai nhiều nhất trong ván -->
+            <LinearLayout
+                android:id="@+id/layout_pairs_focus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_soi_note"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_lens" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#5C3A1E"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:text="@string/pairs_focus" />
+
+                    <TextView
+                        android:id="@+id/txt_pairs_focus_list"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:lineSpacingExtra="1dp"
+                        android:textColor="#6E5A44"
+                        android:textSize="18sp"
+                        tools:text="4 – 6 (×2)     3 – 7" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="24dp" />
+
+            <TextView
+                android:id="@+id/btn_pairs_again"
+                style="@style/SoiBigButton"
+                android:background="@drawable/bg_guide_btn_green"
+                android:text="@string/soi_play_again" />
+
+            <TextView
+                android:id="@+id/btn_pairs_change"
+                style="@style/SoiBigButton"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_guide_btn_wood"
+                android:text="@string/soi_change_mode" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soi Bàn Tính: biểu tượng chế độ Trộn cả hai (hai mũi tên đan nhau) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M3,7h3.5c2,0 3.2,1 4.3,2.6l2.4,4.8c1.1,1.6 2.3,2.6 4.3,2.6H21M18,14l3,3 -3,3"
+        android:strokeColor="#8B5A2B"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M3,17h3.5c1.3,0 2.3,-0.4 3.1,-1.1M13.4,8.1c0.8,-0.7 1.8,-1.1 3.1,-1.1H21M18,4l3,3 -3,3"
+        android:strokeColor="#8B5A2B"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

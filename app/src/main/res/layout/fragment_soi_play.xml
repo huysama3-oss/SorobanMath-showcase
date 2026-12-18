@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Soi Bàn Tính (games/soi/SoiPlayFragment), nền giấy kem như bài Hướng dẫn:
+       hàng trên: nút thoát, "Câu 4 / 10" + 10 vạch tiến độ, chuỗi đúng liên tiếp và đồng hồ
+       nhãn loại câu (chỉ ván Trộn)
+       câu Đọc bàn tính: bàn tính lớn chỉ để xem, 4 ô số bên dưới
+       câu Tìm bàn tính: số lớn, 4 bàn tính nhỏ 2 × 2 để chạm chọn
+       chọn sai: ô giải thích + nút Tiếp; hết ván: lớp kết quả phủ cả màn -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F1E3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="20dp">
+
+        <!-- Hàng trên -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btn_soi_close"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_guide_close"
+                android:clickable="true"
+                android:contentDescription="@string/soi_exit"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"
+                android:src="@drawable/ic_close"
+                app:tint="#8B5A2B" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txt_soi_progress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#6E5A44"
+                    android:textSize="16sp"
+                    tools:text="Câu 4 / 10" />
+
+                <!-- 10 vạch, thêm trong code -->
+                <LinearLayout
+                    android:id="@+id/layout_soi_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txt_soi_streak"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="3dp"
+                    android:gravity="center_vertical"
+                    android:textColor="#C0631F"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_soi_flame"
+                    tools:text="3" />
+
+                <TextView
+                    android:id="@+id/txt_soi_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="#6E5A44"
+                    android:textSize="13sp"
+                    tools:text="0:21" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Ván Trộn: nhãn loại câu -->
+        <TextView
+            android:id="@+id/txt_soi_kind"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_soi_note"
+            android:drawablePadding="6dp"
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="4dp"
+            android:textColor="#8B5A2B"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:text="Tìm bàn tính"
+            tools:visibility="visible" />
+
+        <FrameLayout
+            android:id="@+id/layout_soi_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <!-- Câu Đọc bàn tính -->
+            <LinearLayout
+                android:id="@+id/group_soi_read"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center"
+                    android:text="@string/soi_read_prompt"
+                    android:textColor="#5C3A1E"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                    android:id="@+id/abacus_soi_read"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="6dp"
+                    android:layout_weight="1"
+                    app:abacusStyle="board"
+                    app:showDigits="false" />
+            </LinearLayout>
+
+            <!-- Câu Tìm bàn tính -->
+            <LinearLayout
+                android:id="@+id/group_soi_find"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/txt_soi_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="serif"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:textColor="#8B5A2B"
+                    android:textSize="60sp"
+                    android:textStyle="bold"
+                    tools:text="506" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp"
+                    android:gravity="center"
+                    android:text="@string/soi_find_prompt"
+                    android:textColor="#5C3A1E"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginBottom="14dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:id="@+id/card_soi_choice_0"
+                        style="@style/SoiChoiceCard"
+                        android:layout_marginEnd="14dp">
+
+                        <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                            android:id="@+id/abacus_soi_choice_0"
+                            style="@style/SoiChoiceAbacus"
+                            app:showDigits="false" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/card_soi_choice_1"
+                        style="@style/SoiChoiceCard">
+
+                        <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                            android:id="@+id/abacus_soi_choice_1"
+                            style="@style/SoiChoiceAbacus"
+                            app:showDigits="false" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginBottom="6dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:id="@+id/card_soi_choice_2"
+                        style="@style/SoiChoiceCard"
+                        android:layout_marginEnd="14dp">
+
+                        <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                            android:id="@+id/abacus_soi_choice_2"
+                            style="@style/SoiChoiceAbacus"
+                            app:showDigits="false" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/card_soi_choice_3"
+                        style="@style/SoiChoiceCard">
+
+                        <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                            android:id="@+id/abacus_soi_choice_3"
+                            style="@style/SoiChoiceAbacus"
+                            app:showDigits="false" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Chọn sai: giải thích vì sao -->
+        <TextView
+            android:id="@+id/txt_soi_explain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_soi_note"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:paddingStart="14dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="10dp"
+            android:textColor="#5C3A1E"
+            android:textSize="15sp"
+            android:visibility="gone"
+            tools:text="Hạt trên có giá trị 5, không phải 1 nhé!"
+            tools:visibility="visible" />
+
+        <!-- Câu Đọc bàn tính: 4 ô số -->
+        <LinearLayout
+            android:id="@+id/layout_soi_answers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_soi_answer_0"
+                    style="@style/SoiAnswer"
+                    android:layout_marginEnd="14dp"
+                    tools:text="33" />
+
+                <TextView
+                    android:id="@+id/btn_soi_answer_1"
+                    style="@style/SoiAnswer"
+                    tools:text="37" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_soi_answer_2"
+                    style="@style/SoiAnswer"
+                    android:layout_marginEnd="14dp"
+                    tools:text="32" />
+
+                <TextView
+                    android:id="@+id/btn_soi_answer_3"
+                    style="@style/SoiAnswer"
+                    tools:text="38" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btn_soi_next"
+            style="@style/SoiBigButton"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_guide_btn_green"
+            android:visibility="gone"
+            tools:text="Tiếp  ›"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <!-- Hết ván: kết quả phủ cả màn -->
+    <ScrollView
+        android:id="@+id/layout_soi_result"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F7F1E3"
+        android:clickable="true"
+        android:fillViewport="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/guide_soc3" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/soi_done"
+                android:textColor="#5C3A1E"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/layout_soi_stars"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/img_soi_star_0"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+
+                <ImageView
+                    android:id="@+id/img_soi_star_1"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+
+                <ImageView
+                    android:id="@+id/img_soi_star_2"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_star" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_soi_new_record"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/soi_new_record"
+                android:textColor="#2E7D32"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_soi_score"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:textColor="#8B5A2B"
+                    android:textSize="54sp"
+                    android:textStyle="bold"
+                    tools:text="8 / 10" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/soi_correct"
+                    android:textColor="#6E5A44"
+                    android:textSize="17sp" />
+            </LinearLayout>
+
+            <!-- Ván Trộn: đúng bao nhiêu câu mỗi loại -->
+            <LinearLayout
+                android:id="@+id/layout_soi_by_kind"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@+id/txt_soi_by_read"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:paddingStart="12dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="3dp"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:background="@drawable/bg_soi_chip_good"
+                    tools:text="Đọc 5/5" />
+
+                <TextView
+                    android:id="@+id/txt_soi_by_find"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="12dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="3dp"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:background="@drawable/bg_soi_chip_warn"
+                    tools:text="Tìm 3/5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="12dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_soi_stat"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/soi_time"
+                        android:textColor="#6E5A44"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/txt_soi_result_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        tools:text="0:52" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_soi_stat"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/soi_best_streak"
+                        android:textColor="#6E5A44"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/txt_soi_result_streak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        tools:text="5" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Lỗi hay mắc nhất trong ván -->
+            <LinearLayout
+                android:id="@+id/layout_soi_focus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_soi_note"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="12dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_marginTop="1dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_lens" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txt_soi_focus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#5C3A1E"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        tools:text="Cần soi kỹ: hạt trên (sai 2 lần)" />
+
+                    <TextView
+                        android:id="@+id/txt_soi_focus_tip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:lineSpacingExtra="1dp"
+                        android:textColor="#6E5A44"
+                        android:textSize="14sp"
+                        tools:text="Hạt trên chạm thanh ngang là 5, không phải 1." />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="24dp" />
+
+            <TextView
+                android:id="@+id/btn_soi_again"
+                style="@style/SoiBigButton"
+                android:background="@drawable/bg_guide_btn_green"
+                android:text="@string/soi_play_again" />
+
+            <TextView
+                android:id="@+id/btn_soi_change"
+                style="@style/SoiBigButton"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_guide_btn_wood"
+                android:text="@string/soi_change_mode" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

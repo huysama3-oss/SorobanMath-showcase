@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Tây Ban Nha của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">OK</string>
+    <string name="close">Cerrar</string>
+    <string name="save">Guardar</string>
+    <string name="on">Sí</string>
+    <string name="off">No</string>
+    <string name="time">Tiempo</string>
+    <string name="correct_answers">Aciertos</string>
+    <string name="question_count">Preguntas</string>
+
+    <plurals name="questions">
+        <item quantity="one">%d pregunta</item>
+        <item quantity="many">%d preguntas</item>
+        <item quantity="other">%d preguntas</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minutos</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <string name="chain_length">Números</string>
+    <plurals name="chain_numbers">
+        <item quantity="one">%d número</item>
+        <item quantity="many">%d números</item>
+        <item quantity="other">%d números</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="one">%d cifra</item>
+        <item quantity="many">%d cifras</item>
+        <item quantity="other">%d cifras</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">Mixto</string>
+    <string name="op_add">Suma</string>
+    <string name="op_sub">Resta</string>
+    <string name="op_mul">Multiplicación</string>
+    <string name="op_div">División</string>
+    <string name="op_mitori">Cálculo en cadena</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">Inicial</string>
+    <string name="level_elementary">Básico</string>
+    <string name="level_intermediate">Intermedio</string>
+    <string name="level_advanced">Avanzado</string>
+    <string name="level_difficulty">Dificultad:</string>
+    <string name="level_abacus_on_hint">Apagado: responde con el teclado numérico</string>
+    <string name="level_custom">Personalizado</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">Personal %1$d×%2$d</string>
+    <string name="level_custom_div_short">Personal %1$d:%2$d</string>
+    <string name="level_custom_chain">Personal %1$d cifras</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">Habilidad</string>
+    <string name="skill_all">Todas las habilidades</string>
+    <string name="skill_direct">Directo</string>
+    <string name="skill_small">Amigos pequeños</string>
+    <string name="skill_big">Amigos grandes</string>
+    <string name="skill_combo">Amigos grandes + pequeños</string>
+    <string name="skill_mul_1">Productos de 2 cifras</string>
+    <string name="skill_mul_2">Con productos 06</string>
+    <string name="skill_mul_3">Factor con 0</string>
+    <string name="skill_div_1">Cociente exacto al tanteo</string>
+    <string name="skill_div_2">Cociente con 0</string>
+    <string name="skill_div_3">Corregir cociente en 1</string>
+    <string name="skill_div_4">Corregir cociente en 2+</string>
+    <string name="level_div_3">Divisor de 2 cifras</string>
+    <string name="level_div_4">Corregir el cociente</string>
+    <string name="mixed_ops_need_one">Elige al menos una operación</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>Producto parcial de 2 cifras</item>
+        <item>Producto parcial de 1 cifra (06)</item>
+        <item>0 en medio (saltar varilla)</item>
+        <item>Cociente exacto al tanteo</item>
+        <item>Arrastrar el resto</item>
+        <item>Cociente con cifra 0</item>
+        <item>Bajar el cociente</item>
+        <item>Subir el cociente</item>
+        <item>Corregir cociente en 2+</item>
+        <item>División con resto</item>
+        <item>0 al final de un factor</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">Con resto</string>
+    <string name="worksheet_answer_remainder">%1$s r. %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">Velocidad</string>
+    <string name="mode_time">Contrarreloj</string>
+    <string name="mode_streak">Racha</string>
+    <string name="mode_custom">Personalizado</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="one">qué tan rápido terminas %d pregunta</item>
+        <item quantity="many">qué tan rápido terminas %d preguntas</item>
+        <item quantity="other">qué tan rápido terminas %d preguntas</item>
+    </plurals>
+    <string name="mode_desc_minutes">cuántas preguntas terminas en %d min</string>
+    <string name="mode_desc_streak">cuántas aciertas seguidas, el tiempo se reinicia en cada pregunta</string>
+    <string name="mode_desc_custom">elige tú el número de preguntas o de minutos</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">Imprimir</string>
+    <string name="menu_guide">Guía</string>
+    <string name="menu_settings">Ajustes</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">¿Salir de la app?</string>
+    <string name="exit_message">¿Seguro que quieres salir?</string>
+    <string name="exit_stay">Quedarme</string>
+    <string name="exit_confirm">Salir</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">Primer número</string>
+    <string name="second_number">Segundo número</string>
+    <string name="dividend">Dividendo</string>
+    <string name="divisor">Divisor</string>
+    <string name="digit_count">Cifras</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">Imprimir ficha</string>
+    <string name="print_operator">Operación</string>
+    <string name="print_level">Nivel</string>
+    <string name="print_writing">Disposición</string>
+    <string name="print_horizontal">Horizontal</string>
+    <string name="print_vertical">Vertical</string>
+    <string name="print_layout">Orientación</string>
+    <string name="print_portrait">Vertical</string>
+    <string name="print_landscape">Horizontal</string>
+    <string name="print_paper">Tamaño de papel</string>
+    <string name="print_font_size">Tamaño de letra</string>
+    <string name="print_with_answers">Incluir soluciones</string>
+    <string name="print_preview">Vista previa</string>
+    <string name="print_export">Exportar PDF</string>
+    <string-array name="print_size_names">
+        <item>Pequeño</item>
+        <item>Mediano</item>
+        <item>Grande</item>
+        <item>Muy grande</item>
+    </string-array>
+    <string name="print_saved">Ficha guardada</string>
+    <string name="print_save_failed">No se pudo guardar el PDF</string>
+    <string name="print_no_viewer">No hay ninguna app para abrir PDF</string>
+    <string name="print_file_name">Ficha_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">Pellizca o toca dos veces para ampliar</string>
+    <string name="preview_regenerate">Otra serie</string>
+    <string name="preview_download">Descargar</string>
+    <string name="preview_failed">No se pudo crear la vista previa</string>
+    <plurals name="preview_title_pages">
+        <item quantity="one">Vista previa (%d página)</item>
+        <item quantity="many">Vista previa (%d páginas)</item>
+        <item quantity="other">Vista previa (%d páginas)</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">FICHA DE SOROBAN</string>
+    <string name="worksheet_info">Operación: %1$s   •   Nivel: %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">Personalizado (%1$d y %2$d cifras)</string>
+    <string name="worksheet_level_custom_div">Personalizado (dividendo de %1$d cifras, divisor de %2$d cifras)</string>
+    <string name="worksheet_level_custom_chain">Personalizado (números de %1$d cifras)</string>
+    <string name="worksheet_name">Nombre:</string>
+    <string name="worksheet_date">Fecha:</string>
+    <string name="worksheet_time">Tiempo:</string>
+    <string name="worksheet_score">Puntos:</string>
+    <string name="worksheet_answers">SOLUCIONES</string>
+    <string name="worksheet_page">Página %1$d/%2$d</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">AL JUGAR</string>
+    <string name="settings_game_sound">Sonidos del juego</string>
+    <string name="settings_game_sound_desc">Acierto/error, fin de ronda y minijuegos</string>
+    <string name="settings_tap_sound">Sonidos al tocar</string>
+    <string name="settings_tap_sound_desc">Clic de botones y cuentas del ábaco</string>
+    <string name="settings_vibrate">Vibrar al pulsar</string>
+    <string name="settings_vibrate_desc">Vibración suave en cada tecla</string>
+    <string name="settings_screen_on">Mantener pantalla encendida</string>
+    <string name="settings_screen_on_desc">La pantalla no se apaga durante la partida</string>
+    <string name="settings_section_language">IDIOMA</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_section_format">FORMATO</string>
+    <string name="settings_format_hint">Toca una casilla para cambiar cómo se muestra</string>
+    <string name="settings_version">Soroban Math · versión %s</string>
+    <string name="settings_saved">Ajustes guardados</string>
+    <string name="settings_section_about">ACERCA DE</string>
+    <string name="settings_author">Autor</string>
+    <string name="settings_designer">Diseño gráfico</string>
+    <string name="settings_contact">Contacto</string>
+    <string name="feedback_subject">Opinión sobre Soroban Math</string>
+    <string name="no_email_app">No se encontró ninguna app de correo</string>
+    <string-array name="format_labels">
+        <item>Decimal</item>
+        <item>Fecha</item>
+        <item>Hora</item>
+        <item>Multiplicar</item>
+        <item>Dividir</item>
+        <item>Bien / Mal</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">Atrás</string>
+    <string name="guide_next">Siguiente</string>
+    <string name="guide_done">Listo</string>
+    <string name="guide_show_me">Ver ejemplo</string>
+    <string name="guide_try">Mueve las cuentas del ábaco ↑</string>
+    <string name="guide_correct">✓ ¡Correcto! Toca › para seguir</string>
+    <string name="guide_basic_title">Lo básico</string>
+    <string name="guide_basic_desc">Partes del ábaco y cómo marcar números</string>
+    <string name="guide_add_desc">Directa, Amigo Pequeño (complemento a 5), Amigo Grande (complemento a 10)</string>
+    <string name="guide_sub_desc">Quitar cuentas, al revés que la suma</string>
+    <string name="guide_mul_desc">Multiplicar cifra a cifra y sumar en el marco de 2 casillas</string>
+    <string name="guide_div_desc">Repartir caramelos con el canto Dividir – Escribir – Multiplicar – Restar</string>
+    <string name="guide_mul2_title">Multiplicar por 2 cifras</string>
+    <string name="guide_mul2_desc">Cada ronda avanza 1 varilla a la derecha y los productos se van sumando</string>
+    <string name="guide_div2_title">Dividir entre 2 cifras</string>
+    <string name="guide_div2_desc">Caramelos en cajas: 3 varillas atrás, primera cifra, devolver el cociente</string>
+    <string name="guide_hand_thumb">Pulgar</string>
+    <string name="guide_hand_thumb_job">Sube las cuentas inferiores</string>
+    <string name="guide_hand_index">Índice</string>
+    <string name="guide_hand_index_job">Baja las cuentas inferiores\nMueve la cuenta superior</string>
+    <string name="guide_basics_1">¡Bienvenido al Soroban! Aquí aprenderemos juntos lo básico y los nombres de las partes del ábaco.</string>
+    <string name="guide_basics_2">¿Para qué aprender nombres de un ábaco? ¡Si es solo un marco de madera con unas cuentas!</string>
+    <string name="guide_basics_3">Precisamente por ser sencillo, cada parte tiene su función. El borde de madera que lo rodea es el <b>marco</b>, y solo sirve para sujetarlo todo.</string>
+    <string name="guide_basics_4">La pieza de madera que cruza por el medio y divide el ábaco en dos pisos es la <b>barra</b>. ¡Es la parte más importante!</string>
+    <string name="guide_basics_5">La regla de oro: <b>solo cuentan las cuentas que tocan la barra</b>. Las que están lejos de la barra están descansando y no valen nada.</string>
+    <string name="guide_basics_6">¿Como en el fútbol? ¿Solo cuentan los que están en el campo, no los del banquillo?</string>
+    <string name="guide_basics_7">¡Exacto! Ahora mismo ninguna cuenta toca la barra, así que el ábaco marca 0.</string>
+    <string name="guide_basics_8">Cada palito vertical por el que se deslizan las cuentas es una <b>varilla</b>. Cada varilla guarda exactamente una cifra, del 0 al 9.</string>
+    <string name="guide_basics_9">Debajo de la barra hay 4 cuentas, las <b>cuentas inferiores</b>. Cada cuenta inferior que toca la barra vale 1.</string>
+    <string name="guide_basics_11">Sube 3 cuentas inferiores hasta la barra para marcar el número 3.</string>
+    <string name="guide_basics_12">Volver a poner el ábaco en 0 se llama <b>borrar el ábaco</b>: solo tienes que alejar todas las cuentas de la barra.</string>
+    <string name="guide_basics_14">Encima de la barra hay solo 1 cuenta, la <b>cuenta superior</b>. Ella sola vale 5.</string>
+    <string name="guide_basics_15">¿Una cuenta que vale lo mismo que 5 cuentas inferiores? ¿Por qué no poner 9 cuentas inferiores en la varilla, que son más fáciles de contar?</string>
+    <string name="guide_basics_16">Porque con 9 cuentas tendrías que contarlas una a una con la vista, pero 1 cuenta superior y unas pocas inferiores se leen de un vistazo. ¡Así cada varilla solo necesita 5 cuentas y aun así muestra todos los números del 0 al 9!</string>
+    <string name="guide_basics_17">Baja la cuenta superior hasta la barra para marcar el número 5.</string>
+    <string name="guide_basics_18">¡Y ahí tienes tu 5!</string>
+    <string name="guide_basics_19">Ahora sube 2 cuentas inferiores más para marcar el número 7 (5 + 2).</string>
+    <string name="guide_basics_20">¡Ahora te toca hacerlo solo!</string>
+    <string name="guide_basics_21">Borra el ábaco a 0 y luego marca el número 8.</string>
+    <string name="guide_basics_22">¡Genial! ¡Ya sabes marcar cualquier número del 0 al 9 en una varilla!</string>
+    <string name="guide_basics_30">Pero una varilla solo llega hasta 9. ¿Y si quiero 11, 51 o 151?</string>
+    <string name="guide_basics_31">¡Pues usas las varillas de al lado!</string>
+    <string name="guide_basics_32">La varilla de más a la derecha guarda la <b>posición de las unidades</b>.</string>
+    <string name="guide_basics_33">Cada varilla hacia la izquierda es una posición 10 veces mayor: las decenas,</string>
+    <string name="guide_basics_34">las centenas,</string>
+    <string name="guide_basics_35">los millares.</string>
+    <string name="guide_basics_39">Oye, en la barra hay unos puntitos negros. ¿Para qué sirven?</string>
+    <string name="guide_basics_40">Son los <b>puntos de unidad</b>. El punto de la varilla de más a la derecha marca las unidades. Cada 3 varillas hay otro punto: millares, millones…</string>
+    <string name="guide_basics_41">Como los puntos cuando escribes 1.000.000: con mirar los puntos sabes dónde están los millares y los millones, sin contar varilla por varilla.</string>
+    <string name="guide_basics_42">Por ejemplo, ¡marquemos el número 14!</string>
+    <string name="guide_basics_43">Sube 1 cuenta inferior en la varilla de las decenas y luego 4 cuentas inferiores en la de las unidades.</string>
+    <string name="guide_basics_44">¡Último reto! Marca el número 258 de izquierda a derecha:</string>
+    <string name="guide_basics_45">primero la varilla de las centenas, luego la de las decenas y por último la de las unidades.</string>
+    <string name="guide_basics_46">¡Hecho!</string>
+    <string name="guide_basics_47">Ya conoces las partes del ábaco, cómo mover las cuentas, cómo marcar números y cómo borrar el ábaco. ¡Pasa a la lección de Suma para empezar a calcular!</string>
+    <string name="guide_basic_14_via">(borra a 0)</string>
+    <string name="guide_basic_14_target">(marca 8)</string>
+    <string name="guide_note_bar">Barra</string>
+    <string name="guide_note_lower">Cuenta inferior = 1</string>
+    <string name="guide_note_upper">Cuenta superior = 5</string>
+    <string name="guide_place_ones">Unidades</string>
+    <string name="guide_place_tens">Decenas</string>
+    <string name="guide_place_hundreds">Centenas</string>
+    <string name="guide_place_thousands">Millares</string>
+    <string name="guide_name_soc">Ardilla</string>
+    <string name="guide_name_nhim">Erizo</string>
+    <string name="guide_add_1">¡Bienvenido a la suma! ¡Ahora vamos a aprender juntos a sumar en el ábaco!</string>
+    <string name="guide_add_2">Primero, ponemos el primer número en el ábaco y luego sumamos el segundo de izquierda a derecha (primero los lugares altos, al final las unidades).</string>
+    <string name="guide_add_3">Para verlo más fácil, ¡hagamos juntos un ejemplo!</string>
+    <string name="guide_add_4">¡Probemos con 21 + 13!</string>
+    <string name="guide_add_5">Primero, ponemos el número 21.</string>
+    <string name="guide_add_6">Después, sumamos 13.</string>
+    <string name="guide_add_7">Primer paso: sube 1 cuenta inferior más en las decenas (+10).</string>
+    <string name="guide_add_8">Siguiente paso: sube 3 cuentas inferiores más en las unidades (+3).</string>
+    <string name="guide_add_9">Y así obtenemos el resultado: 34.</string>
+    <string name="guide_add_10">¡Ah, así se hace! ¡Es bastante sencillo!</string>
+    <string name="guide_add_try_1">Sencillo, ¿verdad? ¡Ahora prueba tú con este!</string>
+    <string name="guide_add_try_2">¡Probemos con 32 + 11!</string>
+    <string name="guide_add_try_3">Primero, pon el número 32.</string>
+    <string name="guide_add_try_4">Después suma 11: sube 1 cuenta inferior más en las decenas (+10),</string>
+    <string name="guide_add_try_5">y luego 1 cuenta inferior en las unidades (+1).</string>
+    <string name="guide_add_try_6">¡Exacto! ¡Muy bien hecho!</string>
+    <string name="guide_add_11">¡Oh! Me fijé en que en esta operación tanto las decenas (2 + 1) como las unidades (1 + 3) aún tenían cuentas libres para subir.</string>
+    <string name="guide_add_12">Pero ¿y si a esa columna no le quedan cuentas inferiores para sumar?</string>
+    <string name="guide_add_13">¡Jeje! Sabía que lo preguntarías, ¡así que te preparé un ejemplo!</string>
+    <string name="guide_add_14">Primero, pon 4 en el ábaco.</string>
+    <string name="guide_add_15">Ahora hay que sumar 3, pero en las unidades ya no quedan cuentas inferiores para subir.</string>
+    <string name="guide_add_16">Aquí es cuando tomamos prestada la cuenta superior (5), también llamada <b>Amigo Pequeño (complemento a 5)</b>:</string>
+    <string name="guide_add_little_1">En el Soroban, dos números que suman 5 son el \"<b>amigo pequeño</b>\" el uno del otro.</string>
+    <string name="guide_add_little_2">Las parejas de amigos pequeños son (2 - 3) y (1 - 4).</string>
+    <string name="guide_add_little_3">Se usa cuando quieres sumar (un número del 1 al 4) en una columna pero no tienes suficientes <b>cuentas inferiores</b> (valor 1) para moverlas directamente, mientras la <b>cuenta superior</b> (valor 5) sigue libre.</string>
+    <string name="guide_add_little_4">Entonces bajamos la <b>cuenta superior</b> (+5) y quitamos de las <b>cuentas inferiores</b> el \"<b>amigo pequeño</b>\" del número que sumamos.</string>
+    <string name="guide_add_little_5">Para verlo más claro, ¡volvamos a la pregunta de antes!</string>
+    <string name="guide_add_little_6">Ahora el ábaco tiene 4 cuentas inferiores arriba y queremos sumar 3 más. No quedan suficientes cuentas inferiores, así que miramos arriba para ver si la cuenta superior ya se ha usado.</string>
+    <string name="guide_add_17">La cuenta superior aún no se ha usado, así que la bajamos (+5).</string>
+    <string name="guide_add_18">Después quitamos el \"<b>amigo pequeño</b>\" del número que sumamos. El amigo pequeño de 3 es 2, así que bajamos 2 cuentas inferiores (+3 = (+5) − 2).</string>
+    <string name="guide_add_19">Para entenderlo mejor, hagamos otro ejemplo: ¡3 + 4!</string>
+    <string name="guide_add_20">Primero, pon el primer número, 3.</string>
+    <string name="guide_add_21">Después suma 4. Pero en las unidades solo queda 1 cuenta inferior, no basta, así que usamos la <b>cuenta superior</b> (5): baja la <b>cuenta superior</b>.</string>
+    <string name="guide_add_22">¡Muy bien! Pero recuerda: el amigo pequeño de 4 es 1, así que ahora quitamos 1 de las cuentas inferiores (+4 = (+5) − 1).</string>
+    <string name="guide_add_23">Baja 1 <b>cuenta inferior</b> (−1).</string>
+    <string name="guide_add_24">¡Excelente! ¡Ya sabes sumar cuando a una columna le faltan cuentas inferiores!</string>
+    <string name="guide_add_25">¡Ya me está doliendo un poco la cabeza!</string>
+    <string name="guide_add_26">Pero esto solo sirve cuando el resultado es menor que 10, ¿no?</string>
+    <string name="guide_add_27">¿Y si nos toca una operación más grande que una sola columna no puede resolver?</string>
+    <string name="guide_add_28">Entonces pedimos ayuda a la columna de la izquierda, a la que llamamos con cariño el <b>Amigo Grande (complemento a 10)</b>.</string>
+    <string name="guide_add_big_1">En el Soroban, dos números que suman 10 son el \"<b>amigo grande</b>\" el uno del otro.</string>
+    <string name="guide_add_big_2">Las parejas de <b>amigos grandes</b> son (1 - 9), (2 - 8), (3 - 7), (4 - 6) y (5 - 5).</string>
+    <string name="guide_add_big_3">Cuando a la columna actual no le quedan suficientes cuentas (al sumar se pasa de 9), tenemos que pedir prestado 10 a la columna de la izquierda (el lugar siguiente, más alto).</string>
+    <string name="guide_add_big_4">Al sumar: sube 1 cuenta en la columna de la izquierda (+10) y quita en la columna actual el \"<b>amigo grande</b>\" del número que sumas.</string>
+    <string name="guide_add_29">Ejemplo 9 + 6: el ábaco marca 9. En las unidades no hay sitio para sumar 6,</string>
+    <string name="guide_add_30">así que subimos 1 cuenta inferior en la columna de la izquierda (las decenas) (+10).</string>
+    <string name="guide_add_31">El <b>amigo grande</b> de 6 es 4.</string>
+    <string name="guide_add_33">Después quitamos 4 cuentas de la columna actual (+6 = (+10) − 4).</string>
+    <string name="guide_add_34">¡Ahora probemos otra!</string>
+    <string name="guide_add_35">El ábaco marca 8. ¡Suma 7 tú solo!</string>
+    <string name="guide_add_36">¡Listo! Ya dominas las 3 formas básicas de sumar: la suma directa, el complemento a 5 (Amigo Pequeño) y el complemento a 10 (Amigo Grande).</string>
+    <string name="guide_sub_1">¡Bienvenido a la resta! ¡Ahora vamos a aprender juntos a restar en el ábaco!</string>
+    <string name="guide_sub_2">Restar es lo contrario de sumar: para quitar, alejamos las cuentas de la barra, y seguimos yendo de izquierda a derecha (primero los lugares altos, al final las unidades).</string>
+    <string name="guide_sub_3">¿Lo contrario de sumar? Entonces las cuentas inferiores bajan y la superior sube, ¿verdad?</string>
+    <string name="guide_sub_4">¡Así es! ¡Qué rápido eres! Para verlo más fácil, ¡hagamos juntos un ejemplo!</string>
+    <string name="guide_sub_5">¡Probemos con 36 − 15!</string>
+    <string name="guide_sub_6">Primero, ponemos el número 36.</string>
+    <string name="guide_sub_7">Después, restamos 15.</string>
+    <string name="guide_sub_8">Primer paso: baja 1 cuenta inferior en las decenas (−10).</string>
+    <string name="guide_sub_9">Siguiente paso: quita 5 en las unidades subiendo la cuenta superior (−5).</string>
+    <string name="guide_sub_10">Y así obtenemos el resultado: 21.</string>
+    <string name="guide_sub_11">¡Restar es tan fácil como sumar! Cada columna tenía cuentas listas para quitar.</string>
+    <string name="guide_sub_12">Pero ¿y si una columna no tiene suficientes cuentas inferiores para quitar?</string>
+    <string name="guide_sub_13">¡Jeje! ¡Sabía que lo preguntarías! ¡Veamos el ejemplo 7 − 3!</string>
+    <string name="guide_sub_14">Primero, pon 7 en el ábaco.</string>
+    <string name="guide_sub_15">Ahora hay que quitar 3, pero en las unidades solo hay 2 cuentas inferiores.</string>
+    <string name="guide_sub_16">¡Aquí entra otra vez el <b>Amigo Pequeño (complemento a 5)</b>! En realidad, lo que expliqué en la lección anterior no era todo el poder del <b>Amigo Pequeño</b>.</string>
+    <string name="guide_sub_little_1">Antes de explicarlo, ¡repasemos un poco la lección anterior!</string>
+    <string name="guide_sub_little_2">En el Soroban, dos números que suman 5 son el \"<b>amigo pequeño</b>\" el uno del otro.</string>
+    <string name="guide_sub_little_3">Las parejas de amigos pequeños son (2 - 3) y (1 - 4).</string>
+    <string name="guide_sub_little_4">Cuando quieres sumar <b>o restar</b> (un número del 1 al 4) en una columna y no hay suficientes <b>cuentas inferiores</b> para moverlas directamente, recurrimos a la <b>cuenta superior</b>: al sumar debe estar libre; al restar debe estar en uso (ya bajada junto a la barra).</string>
+    <string name="guide_sub_little_5">Al restar: sube la <b>cuenta superior</b> (−5) y sube en las <b>cuentas inferiores</b> el \"<b>amigo pequeño</b>\" del número que restas.</string>
+    <string name="guide_sub_little_6">Para verlo más claro, ¡volvamos al ejemplo de hace un momento!</string>
+    <string name="guide_sub_little_7">Ahora el ábaco marca 7 (1 cuenta superior y 2 inferiores). Queremos restar 3, pero solo hay 2 cuentas inferiores, no bastan. Así que miramos arriba para ver si la cuenta superior está en uso.</string>
+    <string name="guide_sub_17">La <b>cuenta superior</b> está en uso (está bajada), así que la subimos (−5).</string>
+    <string name="guide_sub_18">Después sumamos el \"<b>amigo pequeño</b>\" del número que restamos. El amigo pequeño de 3 es 2, así que subimos 2 cuentas inferiores más (−3 = (−5) + 2).</string>
+    <string name="guide_sub_19">¡Ya está! Sencillo, ¿verdad?</string>
+    <string name="guide_sub_20">¡Ah! ¡Igual que la suma, solo que con los signos al revés!</string>
+    <string name="guide_sub_21">Ahora te toca: el ábaco marca 6. ¡Resta 2 tú solo!</string>
+    <string name="guide_sub_hint_5">Pista: −2 = −5 + 3</string>
+    <string name="guide_sub_22">¡Exacto! ¡Ya sabes restar cuando a una columna le faltan cuentas inferiores!</string>
+    <string name="guide_sub_23">¿Y qué pasa con 157 − 71? ¡Las decenas solo tienen 5, no se puede quitar 7!</string>
+    <string name="guide_sub_24">Entonces pedimos ayuda a la columna de la izquierda: ¡es el <b>Amigo Grande (complemento a 10)</b>!</string>
+    <string name="guide_sub_big_1">Igual que con el <b>Amigo Pequeño</b>, ¡el verdadero poder del <b>Amigo Grande</b> está a punto de revelarse!</string>
+    <string name="guide_sub_big_2">Ya que estamos, ¡repasemos también un poco la lección anterior!</string>
+    <string name="guide_sub_big_3">En el Soroban, dos números que suman 10 son el \"<b>amigo grande</b>\" el uno del otro.</string>
+    <string name="guide_sub_big_4">Las parejas de <b>amigos grandes</b> son (1 - 9), (2 - 8), (3 - 7), (4 - 6) y (5 - 5).</string>
+    <string name="guide_sub_big_5">Cuando a la columna actual no le quedan suficientes cuentas (al sumar se pasa de 9, o no alcanza para restar), tenemos que pedir prestado 10 a la columna de la izquierda (el lugar siguiente, más alto).</string>
+    <string name="guide_sub_big_6">Al restar: quita 1 cuenta en la columna de la izquierda y suma en la columna actual el \"<b>amigo grande</b>\" del número que restas.</string>
+    <string name="guide_sub_big_7">¡Empecemos ya con el ejemplo 157 − 71!</string>
+    <string name="guide_sub_big_8">71 no tiene cifra de centenas (cuenta como 0), así que las centenas se quedan en 1.</string>
+    <string name="guide_sub_big_9">Ahora las decenas: 5 − 7. Aquí la columna actual <b>no tiene suficientes cuentas para restar</b>. ¡Es el momento del <b>Amigo Grande</b>!</string>
+    <string name="guide_sub_25">Bajamos 1 cuenta inferior en las centenas (−100),</string>
+    <string name="guide_sub_26">El amigo grande de 7 es 3, así que sumamos 3 en las decenas (+30).</string>
+    <string name="guide_sub_27">Por último, las unidades: 7 − 1. Esta columna tiene suficientes cuentas inferiores, así que solo bajamos 1 cuenta inferior (−1). ¡Listo!</string>
+    <string name="guide_sub_28">¿Qué te parece? ¿Fácil de entender?</string>
+    <string name="guide_sub_more">¡Probemos un ejemplo más!</string>
+    <string name="guide_sub_29">El ábaco marca 12. ¡Resta 4 tú solo!</string>
+    <string name="guide_sub_hint_10">Pista: −4 = −10 + 6</string>
+    <string name="guide_sub_30">¡Lo entiendo! ¡Restar es solo sumar al revés!</string>
+    <string name="guide_sub_yes">¡Así es!</string>
+    <string name="guide_sub_31">Ya dominas las 3 formas básicas de restar: la resta directa, el complemento a 5 (Amigo Pequeño) y el complemento a 10 (Amigo Grande), justo al revés que la suma.</string>
+    <string name="guide_mul_1">¡Bienvenido a la multiplicación! ¡Vamos a aprender a multiplicar en el ábaco!</string>
+    <string name="guide_mul_2">¡Yo! ¡Yo! El primer paso es como siempre: poner primero el primer número, ¿verdad?! ¡Jeje, lo sabía!</string>
+    <string name="guide_mul_3">¡Has repasado bien! Pero hoy es un poco distinto: al multiplicar dejamos el ábaco vacío, <b>no ponemos el problema</b> y vamos <b>sumando cada producto parcial</b> directamente.</string>
+    <string name="guide_mul_4">Ah, entonces, ¿en qué varilla va el resultado?</string>
+    <string name="guide_mul_5">¡Veamos 34\u00A0×\u00A04! Primero, cuenta las cifras: 34 tiene 2 cifras y 4 tiene 1, en total 3.</string>
+    <string name="guide_mul_6">Así que el producto empieza en la <b>3.ª varilla desde la derecha</b>.</string>
+    <string name="guide_mul_7">Cada paso da un producto parcial de 2 cifras. Lo ponemos en este <b>marco de 2 casillas</b>: las decenas en la casilla izquierda y las unidades en la derecha.</string>
+    <string name="guide_mul_8">Multiplicamos de izquierda a derecha: 3\u00A0×\u00A04\u00A0=\u00A012. Pon 1 en la casilla izquierda y 2 en la derecha.</string>
+    <string name="guide_mul_9">¡Primer paso hecho! Ahora deja las cuentas como están; el marco se mueve una varilla a la derecha.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016: suma 1 en la casilla izquierda y 6 en la derecha.</string>
+    <string name="guide_mul_11">¡Exacto! ¡Lo hiciste muy bien!</string>
+    <string name="guide_mul_12">¡Ah, ya veo! ¡Solo hay que multiplicar cada cifra y sumarla en el marco!</string>
+    <string name="guide_mul_13">Pero ¿y si el producto tiene una sola cifra, como 2\u00A0×\u00A04\u00A0=\u00A08? ¿En qué casilla va?</string>
+    <string name="guide_mul_14">¡Buena pregunta! ¡Veamos 23\u00A0×\u00A04!</string>
+    <string name="guide_mul_15">Un producto menor que 10 siempre se toma como 2 cifras, con un <b>0 delante</b>: 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">Deja 0 en la casilla izquierda y pon 8 en la derecha.</string>
+    <string name="guide_mul_17">El marco se mueve una varilla a la derecha. 3\u00A0×\u00A04\u00A0=\u00A012: suma 1 en la casilla izquierda y 2 en la derecha.</string>
+    <string name="guide_mul_18">¡Genial! Gracias al 0 delante, el 8 cae en su sitio.</string>
+    <string name="guide_mul_19">¡Ah! ¡Con el 0 delante no te equivocas de varilla!</string>
+    <string name="guide_mul_20">Ahora te toca: ¡42\u00A0×\u00A03! Son 3 cifras, así que el marco empieza en la 3.ª varilla. ¡Calcula el primer paso (4\u00A0×\u00A03) y ponlo en el marco!</string>
+    <string name="guide_mul_hint_1">Pista: 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">El marco se ha movido una varilla a la derecha. ¡Calcula el segundo paso (2\u00A0×\u00A03) y súmalo en el ábaco!</string>
+    <string name="guide_mul_hint_2">Pista: 2\u00A0×\u00A03\u00A0=\u00A006 (deja 0 en la casilla izquierda y pon 6 en la derecha)</string>
+    <string name="guide_mul_22">¡Qué bien lo haces! ¡Multiplicar no es tan difícil como pensaba!</string>
+    <string name="guide_mul_23">¡Terminado! Ya conoces los 3 pasos para multiplicar por un número de 1 cifra: ubicar el inicio por el total de cifras, poner un 0 delante de los productos menores que 10 y mover el marco a la derecha para ir sumando.</string>
+    <string name="guide_div_1">¡Bienvenido a la división! Es la última de las cuatro operaciones, ¡vamos a dar lo mejor!</string>
+    <string name="guide_div_2">¡Lo sé! Como en la multiplicación, dejamos el ábaco vacío, ¿verdad?!</string>
+    <string name="guide_div_3">¡Esta vez es al revés! Dividir es como <b>repartir caramelos</b>: primero hay que tener los caramelos. Así que <b>ponemos los caramelos</b> (el dividendo) en las varillas de la derecha, y las de la izquierda son para <b>cuántos recibe cada amigo</b> (el cociente).</string>
+    <string name="guide_div_4">En cada ronda, recuerda el canto de 4 tiempos: <b>Dividir – Escribir – Multiplicar – Restar!</b></string>
+    <string name="guide_div_5">Empecemos fácil: Ardilla tiene 8 caramelos para repartir entre 4 amigos. Pon 8 en la varilla de más a la derecha.</string>
+    <string name="guide_div_6">¡A cada uno le tocan 2! Pero ¿en qué varilla escribimos el 2?</string>
+    <string name="guide_div_7">Solo recuerda <b>una regla</b>: el cociente siempre va <b>2 varillas a la izquierda</b> de la última cifra de la parte que dividimos. La flecha roja (cociente) siempre está justo a 2 varillas de la marrón.</string>
+    <string name="guide_div_8"><b>Dividir – Escribir</b>: 8\u00A0÷\u00A04\u00A0=\u00A02, pon 2 en la varilla de la flecha roja.</string>
+    <string name="guide_div_9"><b>Multiplicar – Restar</b>: 4 amigos recibieron 2 cada uno, así que repartimos 2\u00A0×\u00A04\u00A0=\u00A08 caramelos. Quita 8 en la varilla de la flecha marrón.</string>
+    <string name="guide_div_10">¡Se acabaron los caramelos! Lee el cociente a la izquierda: a cada uno le tocan 2.</string>
+    <string name="guide_div_11">¡Dividir – Escribir – Multiplicar – Restar! ¡Qué fácil!</string>
+    <string name="guide_div_12">Ahora Ardilla tiene 84 caramelos, otra vez para 4 amigos. Pon 84 en las 2 varillas de la derecha.</string>
+    <string name="guide_div_13">Primero las decenas. El 8 ya alcanza para dividir entre 4, así que <b>2 varillas a la izquierda del 8</b>.</string>
+    <string name="guide_div_15"><b>Multiplicar – Restar</b>: 2\u00A0×\u00A04\u00A0=\u00A08, quita 8 en la varilla de la flecha marrón.</string>
+    <string name="guide_div_16">¿Y los 4 caramelos sueltos?</string>
+    <string name="guide_div_17">¡Igual! La parte que dividimos es el 4, así que <b>2 varillas a la izquierda del 4</b>.</string>
+    <string name="guide_div_18"><b>Dividir – Escribir</b>: 4\u00A0÷\u00A04\u00A0=\u00A01, pon 1 en la varilla de la flecha roja.</string>
+    <string name="guide_div_19"><b>Multiplicar – Restar</b>: 1\u00A0×\u00A04\u00A0=\u00A04, quita 4 en la varilla de la flecha marrón.</string>
+    <string name="guide_div_20">¡Exacto! A cada uno le tocan 21 caramelos.</string>
+    <string name="guide_div_21">Pero ¿y si hay 156 caramelos para 3 amigos y la primera cifra es solo 1? ¡No se puede repartir 1 entre 3!</string>
+    <string name="guide_div_22">¡Buena pregunta! Primero pon 156 en las 3 varillas de la derecha.</string>
+    <string name="guide_div_23">1 no alcanza para dividir entre 3, así que <b>tomamos también la cifra siguiente</b> y formamos 15. Ahora la última cifra de la parte que dividimos es el 5, así que <b>2 varillas a la izquierda del 5</b>.</string>
+    <string name="guide_div_24"><b>Dividir – Escribir</b>: 15\u00A0÷\u00A03\u00A0=\u00A05, pon 5 en la varilla de la flecha roja.</string>
+    <string name="guide_div_25"><b>Multiplicar – Restar</b>: 5\u00A0×\u00A03\u00A0=\u00A015, quita 15.</string>
+    <string name="guide_div_26">¡Déjame a mí! Queda el 6: el 6 se divide entre 3 directamente, ¡así que 2 varillas a la izquierda del 6!</string>
+    <string name="guide_div_27">¡Exacto! <b>Dividir – Escribir</b>: 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>Multiplicar – Restar</b>: 2\u00A0×\u00A03\u00A0=\u00A06, quita 6.</string>
+    <string name="guide_div_29">¡Genial! A cada uno le tocan 52 caramelos.</string>
+    <string name="guide_div_30">Un truco: después de cada resta, <b>lo que queda tiene que ser menor que el divisor</b>. Si todavía es mayor o igual, ¡el cociente se quedó corto!</string>
+    <string name="guide_div_31">Ahora te toca: ¡741\u00A0÷\u00A03! Pon 741 en las 3 varillas de la derecha y sigue el canto tú solo.</string>
+    <string name="guide_div_est" formatted="true"><b>Dividir – Escribir</b>: %s</string>
+    <string name="guide_div_back" formatted="true"><b>Multiplicar – Restar</b>: %s</string>
+    <string name="guide_div_hint_1">Pista: el 7 se divide entre 3, así que 2 varillas a la izquierda del 7; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">Pista: 2\u00A0×\u00A03\u00A0=\u00A06, quita 6 (queda 1, menor que 3, bien)</string>
+    <string name="guide_div_hint_3">Pista: 1 no alcanza, toma también el 4 para formar 14, 2 varillas a la izquierda del 4; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">Pista: 4\u00A0×\u00A03\u00A0=\u00A012, quita 12 de 14 (quedan 2)</string>
+    <string name="guide_div_hint_5">Pista: 2 no alcanza, toma también el 1 para formar 21, 2 varillas a la izquierda del 1; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">Pista: 7\u00A0×\u00A03\u00A0=\u00A021, quita 21</string>
+    <string name="guide_div_32">¡Qué bien lo haces! ¡Así podría repartir caramelos todo el día!</string>
+    <string name="guide_div_33">¡Terminado! Recuerda: <b>Dividir – Escribir – Multiplicar – Restar</b>, y el cociente siempre va <b>2 varillas a la izquierda</b> de la última cifra de la parte que dividimos.</string>
+    <string name="guide_mul2_1">¡Bienvenido de nuevo a la multiplicación! ¡Hoy probamos a multiplicar por un número de 2 cifras!</string>
+    <string name="guide_mul2_2">¿Dos cifras? Entonces hay más productos parciales que poner, ¿verdad?</string>
+    <string name="guide_mul2_3">¡Así es! Pero se hace igual que antes: dejamos el ábaco vacío, multiplicamos cada pareja de cifras y <b>las sumamos en el marco de 2 casillas</b>.</string>
+    <string name="guide_mul2_4">¡Calculemos 23\u00A0×\u00A012! Cuenta las cifras: 23 tiene 2 y 12 tiene 2, en total 4.</string>
+    <string name="guide_mul2_5">Así que el producto empieza en la <b>4.ª varilla desde la derecha</b>.</string>
+    <string name="guide_mul2_6"><b>Ronda 1</b>: toma la cifra 2 de 23 y multiplícala por cada cifra de 12 (primero 1, luego 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002: deja 0 en la casilla izquierda y pon 2 en la derecha.</string>
+    <string name="guide_mul2_8">El marco se mueve una varilla a la derecha. 2\u00A0×\u00A02\u00A0=\u00A004: deja 0 en la casilla izquierda y pon 4 en la derecha.</string>
+    <string name="guide_mul2_9">En la ronda 2, con la cifra 3, ¿dónde va el marco? ¿Vuelve a la 4.ª varilla?</string>
+    <string name="guide_mul2_10">¡No! El 3 está un lugar después del 2, así que <b>la ronda 2 empieza una varilla más a la derecha</b> que la ronda 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003: deja 0 en la casilla izquierda y suma 3 en la derecha (4\u00A0+\u00A03: con el Amigo Pequeño, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">El marco se mueve una varilla a la derecha. 3\u00A0×\u00A02\u00A0=\u00A006: deja 0 en la casilla izquierda y pon 6 en la derecha.</string>
+    <string name="guide_mul2_13">¡Exacto! ¡Lo hiciste muy bien!</string>
+    <string name="guide_mul2_14">¡Ah, ya veo! ¡Cada ronda se mueve una varilla a la derecha y los productos parciales se van sumando solos!</string>
+    <string name="guide_mul2_15">Ahora te toca: ¡32\u00A0×\u00A013! Son 4 cifras, así que el marco empieza en la 4.ª varilla.</string>
+    <string name="guide_mul2_add" formatted="true">¡Calcula <b>%s</b> y súmalo en el marco!</string>
+    <string name="guide_mul2_hint_1">Pista: 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">Pista: 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">Pista: 2\u00A0×\u00A01\u00A0=\u00A002 (la casilla derecha marca 9, así que para sumar 2 hace falta el Amigo Grande)</string>
+    <string name="guide_mul2_hint_4">Pista: 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">¡Qué bien lo haces! ¡Multiplicar por 2 cifras no es tan difícil como pensaba!</string>
+    <string name="guide_mul2_17">¡Terminado! Recuerda: cada pareja de cifras da un producto parcial, y al pasar a la siguiente cifra del primer número, el marco se mueve una varilla a la derecha.</string>
+    <string name="guide_div2_1">¡Bienvenido de nuevo a la división! ¡Hoy probamos a dividir entre un número de 2 cifras!</string>
+    <string name="guide_div2_2">¿Dos cifras? ¿Sigue siendo Dividir – Escribir – Multiplicar – Restar?</string>
+    <string name="guide_div2_3">¡El mismo canto! Solo hay <b>3 pequeñas diferencias</b>, veámoslas una por una.</string>
+    <string name="guide_div2_4">Imagina que Ardilla tiene 768 caramelos para meter en cajas de 32. ¿Cuántas cajas salen? Primero, pon 768 en las 3 varillas de la derecha.</string>
+    <string name="guide_div2_5">¡Con 7 caramelos no se llena una caja de 32!</string>
+    <string name="guide_div2_6">Así es, por eso tomamos también la cifra siguiente y formamos 76.</string>
+    <string name="guide_div2_7">Aquí aparece la <b>diferencia uno</b>: el divisor tiene 2 cifras, así que el cociente va <b>3 varillas a la izquierda</b> (en vez de 2) de la última cifra de la parte que dividimos, el 6. ¿Por qué 3 varillas? ¡Enseguida lo verás tú mismo!</string>
+    <string name="guide_div2_8">76 entre 32… ¡solo de pensarlo ya me mareo…!</string>
+    <string name="guide_div2_9"><b>Diferencia dos</b>: ¡no hace falta dividir el número entero! Solo <b>mira la primera cifra</b> de cada uno: 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>Dividir – Escribir</b>: pon 2 en la varilla de la flecha roja.</string>
+    <string name="guide_div2_11">¿Y Multiplicar – Restar? ¡No puedo calcular 2\u00A0×\u00A032 de cabeza!</string>
+    <string name="guide_div2_12"><b>Diferencia tres</b>: ¡no hace falta el número entero! Multiplica por <b>cada cifra</b> de 32 y resta con el <b>marco de 2 casillas</b>, igual que en la multiplicación. El marco empieza justo a la derecha del cociente.</string>
+    <string name="guide_div2_13"><b>Multiplicar – Restar</b>: 2\u00A0×\u00A03\u00A0=\u00A006, resta en el marco: 0 en la casilla izquierda, 6 en la derecha.</string>
+    <string name="guide_div2_14"><b>Multiplicar – Restar</b>: el marco se mueve una varilla a la derecha. 2\u00A0×\u00A02\u00A0=\u00A004, resta 04.</string>
+    <string name="guide_div2_15">¡Ah! ¡Ya entiendo por qué son 3 varillas! El marco da 2 pasos (porque 32 tiene 2 cifras) ¡y llega justo al 6!</string>
+    <string name="guide_div2_16">¡Exacto! Al dividir entre un número de 1 cifra, el marco da solo 1 paso, así que son 2 varillas. Cada cifra más en el divisor es una varilla más.</string>
+    <string name="guide_div2_17">A 76 le quedan 12, menos que 32, así que está bien. ¿Recuerdas la comprobación de la lección anterior?</string>
+    <string name="guide_div2_18">¡Déjame a mí! 12 no llena una caja, tomo también el 8 para formar 128, 3 varillas a la izquierda del 8. Primeras cifras: ¡12\u00A0÷\u00A03\u00A0=\u00A04!</string>
+    <string name="guide_div2_19">¡Exacto! <b>Dividir – Escribir</b>: pon 4 en la varilla de la flecha roja.</string>
+    <string name="guide_div2_20"><b>Multiplicar – Restar</b>: 4\u00A0×\u00A03\u00A0=\u00A012, resta en el marco.</string>
+    <string name="guide_div2_21"><b>Multiplicar – Restar</b>: el marco se mueve a la derecha. 4\u00A0×\u00A02\u00A0=\u00A008, resta 08.</string>
+    <string name="guide_div2_22">¡Se acabaron los caramelos! Lee el cociente a la izquierda: 24 cajas.</string>
+    <string name="guide_div2_23">Si solo miramos la primera cifra, ¿podemos equivocarnos al estimar?</string>
+    <string name="guide_div2_24">Sí, pero <b>solo por mucho, nunca por poco</b>. Veamos 116\u00A0÷\u00A029. Pon 116 en las 3 varillas de la derecha.</string>
+    <string name="guide_div2_25">11 no llena una caja de 29, así que toma 116, 3 varillas a la izquierda del 6. Primeras cifras: 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>Dividir – Escribir</b>: pon 5.</string>
+    <string name="guide_div2_27"><b>Multiplicar – Restar</b>: 5\u00A0×\u00A02\u00A0=\u00A010, resta en el marco.</string>
+    <string name="guide_div2_28"><b>Multiplicar – Restar</b>: el marco se mueve a la derecha. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">¡Eh! En el marco solo hay 16, ¡no alcanza para quitar 45!</string>
+    <string name="guide_div2_30">¡Tranquilo! Eso significa que <b>estimamos de más</b>. Usamos el truco de <b>devolver el cociente</b>: quita 1 al cociente (5 pasa a 4)…</string>
+    <string name="guide_div2_31">…y devuelve lo que restamos de más por esa caja: 1\u00A0×\u00A02\u00A0=\u00A002, súmalo en el primer marco: 2 más en la casilla derecha.</string>
+    <string name="guide_div2_32"><b>Multiplicar – Restar</b>: ahora con el cociente nuevo: 4\u00A0×\u00A09\u00A0=\u00A036, resta 36.</string>
+    <string name="guide_div2_33">¡Genial! 116\u00A0÷\u00A029\u00A0=\u00A04 cajas. ¡Se arregla en las cuentas mismas, sin empezar de nuevo!</string>
+    <string name="guide_div2_34">Un truco: si el divisor termina en <b>7, 8 o 9</b> (como 29 o 38), es fácil estimar de más, ¡así que atención!</string>
+    <string name="guide_div2_35">Ahora te toca: ¡672\u00A0÷\u00A021! Pon 672 en las 3 varillas de la derecha.</string>
+    <string name="guide_div2_hint_1">Pista: 67 alcanza, 3 varillas a la izquierda del 7; primeras cifras: 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">Pista: 3\u00A0×\u00A02\u00A0=\u00A006, resta 06 en el marco justo a la derecha del cociente</string>
+    <string name="guide_div2_hint_3">Pista: el marco se mueve una varilla a la derecha; 3\u00A0×\u00A01\u00A0=\u00A003, resta 03 (quedan 42)</string>
+    <string name="guide_div2_hint_4">Pista: 4 no alcanza, toma 42, 3 varillas a la izquierda del 2; primeras cifras: 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">Pista: 2\u00A0×\u00A02\u00A0=\u00A004, resta 04 en el marco justo a la derecha del cociente</string>
+    <string name="guide_div2_hint_6">Pista: el marco se mueve a la derecha; 2\u00A0×\u00A01\u00A0=\u00A002, resta 02</string>
+    <string name="guide_div2_36">¡Qué bien lo haces! ¡Así yo también sé llenar cajas de caramelos!</string>
+    <string name="guide_div2_37">¡Terminado! Recuerda 3 cosas: <b>3 varillas a la izquierda</b>; <b>mira la primera cifra para estimar</b>; <b>si no alcanza para restar, devuelve el cociente</b>.</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">Índice</string>
+    <string name="guide_sec_add">Suma directa</string>
+    <string name="guide_sec_sub">Resta directa</string>
+    <string name="guide_sec_little">Amigo Pequeño (complemento a 5)</string>
+    <string name="guide_sec_big">Amigo Grande (complemento a 10)</string>
+    <string name="guide_sec_mul">Dónde va el producto</string>
+    <string name="guide_sec_mul_zero">Productos parciales menores que 10</string>
+    <string name="guide_sec_div">Dividir – Escribir – Multiplicar – Restar</string>
+    <string name="guide_sec_div_more">¿No alcanza? Toma la cifra siguiente</string>
+    <string name="guide_sec_div2">3 varillas atrás, mira la primera cifra</string>
+    <string name="guide_sec_div2_back">¿Estimaste de más? Devuelve el cociente</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">Compartir</string>
+    <string name="share_text">¡Practica cálculo mental con %s!</string>
+    <string name="answer_soroban">Ábaco</string>
+    <string name="play">Jugar</string>
+    <string name="chart">Gráfico</string>
+    <string name="no_results">Aún no hay resultados</string>
+    <string name="best_scores_title">Tus récords</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">Aún no hay datos.</string>
+    <string name="chart_empty_line2">¡Juega unas partidas!</string>
+    <string name="chart_best">Mi récord: %s</string>
+    <string name="chart_average">Media: %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">Práctica</string>
+    <string name="write_answer">Escribir respuesta</string>
+    <string name="key_delete">Borrar</string>
+    <string name="question_no">N.º %d</string>
+    <string name="question_no_of">N.º %1$d/%2$d</string>
+    <string name="question_no_correct">N.º %1$d · Aciertos: %2$d</string>
+    <string name="time_up_toast">¡Se acabó el tiempo!</string>
+    <string name="feedback_correct">¡Correcto!</string>
+    <string name="feedback_wrong">Vaya…</string>
+    <string name="feedback_answer_is">La respuesta es %1$s</string>
+    <string name="feedback_retry">Reintentar</string>
+    <string name="feedback_next">Continuar</string>
+    <string name="pause_title">En pausa</string>
+    <string name="pause_message">La pregunta está oculta y el tiempo detenido.</string>
+    <string name="pause_resume">Continuar</string>
+    <string name="pause_quit">Salir</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">¡Completado!</string>
+    <string name="summary_result">Resultados</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">Ábaco libre</string>
+    <string name="home_games">Minijuegos</string>
+    <string name="home_achievements">Logros</string>
+    <string name="coming_soon">¡Próximamente!</string>
+    <string name="back">Atrás</string>
+    <string name="abacus_menu">Opciones</string>
+    <string name="abacus_columns">Columnas</string>
+    <string name="abacus_show_digits">Mostrar números</string>
+    <string name="abacus_clear">Borrar</string>
+    <string name="practice_abacus_answer">Responder con el ábaco</string>
+    <string name="practice_abacus_answer_hint">La casilla muestra el número del ábaco</string>
+    <string name="submit_answer">Enviar respuesta</string>
+    <string name="abacus_not_supported">Ábaco no compatible</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">Detective del ábaco</string>
+    <string name="game_soi_desc">Lee las cuentas para decir el número, o encuentra el ábaco que muestra un número. Ideal para empezar.</string>
+    <string name="soi_new">NUEVO</string>
+    <string name="soi_mode_label">Cómo jugar</string>
+    <string name="soi_mode_read">Leer el ábaco</string>
+    <string name="soi_mode_read_desc">Mira las cuentas y elige el número correcto.</string>
+    <string name="soi_mode_find">Encontrar el ábaco</string>
+    <string name="soi_mode_find_desc">Mira el número y toca el ábaco que lo muestra.</string>
+    <string name="soi_mode_mixed">Mezclar ambos</string>
+    <string name="soi_mode_mixed_desc">5 de leer y 5 de encontrar, en orden aleatorio.</string>
+    <string name="soi_columns_label">Varillas</string>
+    <string name="soi_range">Números del %1$s al %2$s · %3$d preguntas</string>
+    <string name="soi_record_label">Récord · %1$s · %2$d varillas</string>
+    <string name="soi_record_value">%1$d/%2$d correctas · %3$s</string>
+    <string name="soi_record_none">Aún no hay. ¡Prueba una partida!</string>
+    <string name="soi_start">Empezar</string>
+    <string name="soi_progress">Pregunta %1$d / %2$d</string>
+    <string name="soi_read_prompt">¿Qué número hay en el ábaco?</string>
+    <string name="soi_find_prompt">Toca el ábaco que muestra este número</string>
+    <string name="soi_next">Siguiente</string>
+    <string name="soi_exit">Salir de la partida</string>
+    <string name="soi_choice_abacus">Ábaco %1$d</string>
+    <string name="soi_you_picked">El ábaco que elegiste muestra %1$s.</string>
+    <string name="soi_hint_count">¡La cuenta superior vale 5, no 1!</string>
+    <string name="soi_hint_upper">Fíjate en la cuenta superior: solo vale 5 cuando toca la barra.</string>
+    <string name="soi_hint_idle">Cuenta solo las cuentas que tocan la barra. Las que están lejos no cuentan.</string>
+    <string name="soi_hint_one">Vuelve a contar las cuentas inferiores que tocan la barra.</string>
+    <string name="soi_hint_other">Lee cada varilla de izquierda a derecha.</string>
+    <string name="soi_done">¡Terminado!</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">correctas</string>
+    <string name="soi_by_read">Leer %1$d/%2$d</string>
+    <string name="soi_by_find">Encontrar %1$d/%2$d</string>
+    <string name="soi_time">Tiempo</string>
+    <string name="soi_best_streak">Racha más larga</string>
+    <string name="soi_focus">Fíjate más en: %1$s (fallos: %2$d)</string>
+    <string name="soi_focus_count">cuenta superior = 5</string>
+    <string name="soi_focus_upper">la cuenta superior</string>
+    <string name="soi_focus_idle">cuentas que tocan la barra</string>
+    <string name="soi_focus_one">contar cuentas inferiores</string>
+    <string name="soi_focus_other">leer varilla por varilla</string>
+    <string name="soi_new_record">¡Nuevo récord!</string>
+    <string name="soi_play_again">Jugar otra vez</string>
+    <string name="soi_change_mode">Cambiar modo</string>
+    <string name="pairs_title">Mejores Amigos</string>
+    <string name="game_pairs_desc">Entrena tus reflejos con el Amigo Pequeño (complemento de 5) y el Amigo Grande (complemento de 10).</string>
+    <string name="pairs_pick_label">Elige uno o los dos</string>
+    <string name="pairs_small">Amigo Pequeño</string>
+    <string name="pairs_small_desc">Suman 5: −1 = −5 + …</string>
+    <string name="pairs_big">Amigo Grande</string>
+    <string name="pairs_big_desc">Suman 10: −4 = −10 + …</string>
+    <string name="pairs_both">Los dos</string>
+    <string name="pairs_range">%1$d preguntas por partida</string>
+    <string name="pairs_pick_one">Elige al menos uno para empezar</string>
+    <string name="pairs_record_label">Récord · %1$s</string>
+    <string name="pairs_hint">%1$s y %2$s son pareja: %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">Parejas para practicar más</string>
+    <string name="game_flash_desc">Los números aparecen uno tras otro. Súmalos en un ábaco imaginario dentro de tu cabeza.</string>
+    <string name="flash_ladder">Grados japoneses</string>
+    <string name="flash_ladder_desc">28 grados del 20 kyu al 8 dan, basados en el examen japonés de Flash Anzan. Acierta 7/10 para aprobar.</string>
+    <string name="flash_custom">Personalizado</string>
+    <string name="flash_custom_desc">Elige las cifras, cuántos números y la velocidad.</string>
+    <string name="flash_level_label">Grado</string>
+    <string name="flash_kyu">%1$d kyu</string>
+    <string name="flash_shodan">Shodan</string>
+    <string name="flash_dan">%1$d dan</string>
+    <string name="flash_level_info">%1$d cifras · %2$d números · %3$s s</string>
+    <string name="flash_status_none">Sin intentar</string>
+    <string name="flash_status_passed">Aprobado · mejor %1$d/%2$d</string>
+    <string name="flash_status_tried">Mejor %1$d/%2$d · necesitas %3$d para aprobar</string>
+    <string name="flash_prev_level">Grado anterior</string>
+    <string name="flash_next_level">Grado siguiente</string>
+    <string name="flash_digits_label">Cifras por número</string>
+    <string name="flash_terms_label">Números por pregunta</string>
+    <string name="flash_time_label">Tiempo total</string>
+    <string name="flash_seconds">%1$s s</string>
+    <string name="flash_per_number">%1$s s por número</string>
+    <string name="flash_ops_label">Operaciones</string>
+    <string name="flash_add_only">Solo sumar</string>
+    <string name="flash_add_sub">Sumar y restar</string>
+    <string name="flash_less">Menos</string>
+    <string name="flash_more">Más</string>
+    <string name="flash_note">%1$d preguntas por partida. Mira los números, súmalos mentalmente y escribe el total.</string>
+    <string name="flash_right">¡Correcto!</string>
+    <string name="flash_answer_was">Respuesta: %1$s</string>
+    <string name="flash_replay">Ver otra vez</string>
+    <string name="flash_pass">¡Aprobado!</string>
+    <string name="flash_near">Casi lo logras</string>
+    <string name="flash_fail">Sigue practicando</string>
+    <string name="flash_pass_detail">Has aprobado %1$s.</string>
+    <string name="flash_near_detail">Necesitas %1$d/%2$d para aprobar. ¡Inténtalo otra vez!</string>
+    <string name="flash_fail_detail">Prueba un grado más fácil o vuelve a practicar este.</string>
+    <string name="flash_go_next">Ir a %1$s</string>
+    <string name="flash_countdown_start">¡Ya!</string>
+    <string name="flash_custom_detail">%1$d cifras · %2$d números · %3$s s</string>
+    <string name="flash_change">Cambiar ajustes</string>
+    <string name="guide_replay">↻ Repetir</string>
+    <string name="guide_reset">↺ Reiniciar</string>
+    <string name="guide_intro_title">Introducción</string>
+    <string name="guide_intro_desc">Qué es el Soroban y en qué se diferencia del método habitual</string>
+    <string name="guide_sec_intro_origin">El origen del Soroban</string>
+    <string name="guide_sec_intro_diff">En qué se diferencia del método habitual</string>
+    <string name="guide_sec_intro_anzan">El Anzan y el entrenamiento del cerebro</string>
+    <string name="guide_intro_1">¡Hola! ¡Bienvenido a mi bosque! Aquí te esperan secretos de cálculo superdivertidos para que los descubr--</string>
+    <string name="guide_intro_2">¡Anda! ¡Si es Ardilla! ¿Qué estás haciendo?</string>
+    <string name="guide_intro_3">¿Mmm? ¿Qué tienes en las manos? ¿Es comida?</string>
+    <string name="guide_intro_4">Ah, eres tú, Erizo. ¡No todo lo que ves es comida! Esto es un Soroban, el ábaco japonés.</string>
+    <string name="guide_intro_5">Viene del ábaco chino Suanpan, que los japoneses simplificaron después para hacerlo más ligero y eficiente.</string>
+    <string name="guide_intro_6">¿Simplificado? Mirándolo bien, ¡el Suanpan sí que tiene más cuentas que el Soroban!</string>
+    <string name="guide_intro_7">¿Escondiste algunas cuentas como reserva de comida?</string>
+    <string name="guide_intro_8">¡De verdad se simplificó! Los japoneses quitaron las cuentas que sobraban y pasaron de 2 cuentas arriba y 5 abajo a 1 arriba y 4 abajo, como hoy.</string>
+    <string name="guide_intro_9">Y te lo repito: ¡esto no es comida!</string>
+    <string name="guide_intro_10">Si no es comida, ¿para qué lo usas?</string>
+    <string name="guide_intro_11">Jeje, ¿quieres saberlo? Solo por esta vez te lo cuento: ¡uso este ábaco para calcular y para entrenar el cálculo mental superrápido!</string>
+    <string name="guide_intro_12">Hoy en día, ¿quién tiene tiempo de ponerse a mover cuentas? ¡Hasta yo sé que coges una calculadora, clic, clic, y ya tienes la respuesta!</string>
+    <string name="guide_intro_13">Además, nadie lleva encima un ábaco tan aparatoso solo para hacer cuentas. ¡Como mucho coges un palo y escribes la cuenta en la tierra!</string>
+    <string name="guide_intro_14">Venga, dime la verdad, ¡te prometo que no intentaré comerme las cuentas!</string>
+    <string name="guide_intro_15">¡Solo piensas en comer! ¡Te voy a enseñar lo distinto que es calcular con el Soroban comparado con el método habitual!</string>
+    <string name="guide_intro_key">Pero primero, cómo leerlo: la cuenta superior vale 5, cada cuenta inferior vale 1 y solo cuentan las cuentas que tocan la barra. Aquí la varilla de las unidades marca 5 + 3 = 8. La varilla de las decenas tiene 3 cuentas inferiores, así que 3. O sea, el ábaco marca 38.</string>
+    <string name="guide_intro_16">Primera diferencia: cuando escribes una suma, una resta o una multiplicación en papel o en la tierra, calculas de derecha a izquierda, ¿verdad?</string>
+    <string name="guide_intro_17">¡Exacto! Primero las unidades, luego las decenas y luego las centenas.</string>
+    <string name="guide_intro_18">¡Pero en el Soroban es al revés! Ya sea sumar, restar, multiplicar o dividir, siempre trabajamos de IZQUIERDA a DERECHA, ¡igual que leen nuestros ojos!</string>
+    <string name="guide_intro_19">Mmm… ¿y qué tiene de malo ir de derecha a izquierda, si el resultado sale bien?</string>
+    <string name="guide_intro_20">Piensa en cuando alguien te dicta una cuenta: «treinta y ocho más veinticinco». Primero oyes las decenas, ¿no?</string>
+    <string name="guide_intro_21">Si trabajas desde la izquierda, puedes mover las cuentas mientras escuchas, en vez de esperar al número entero y luego volver a las unidades.</string>
+    <string name="guide_intro_22">¡Y sabes más o menos cuánto da antes incluso de terminar!</string>
+    <string name="guide_intro_23">¿Entonces con el Soroban puedo ir directo de izquierda a derecha, así de fácil?</string>
+    <string name="guide_intro_24">¡Exacto! Mueves las cuentas en el mismo orden en que oyes el número, ¡sin darle la vuelta a nada!</string>
+    <string name="guide_intro_25">¡Increíble!</string>
+    <string name="guide_intro_26">¡Pero eso no es todo!</string>
+    <string name="guide_intro_27">Segundo, el método habitual obliga a tu cerebro a guardar las llevadas en la cabeza: me llevo 1, pido prestado 1.</string>
+    <string name="guide_intro_28">¡Es verdad! Como el 38 + 25 de antes: 8 + 5 = 13, escribo 3 y me llevo 1. Luego 3 + 2 = 5, más el 1 que me llevaba son 6, y sale 63.</string>
+    <string name="guide_intro_29">¿Así que es por tener que recordar esos números intermedios que el método habitual nos hace ir de derecha a izquierda?</string>
+    <string name="guide_intro_30">¡Justo! En papel, una cifra es difícil de cambiar una vez escrita, así que haces primero las posiciones pequeñas para saber si hay llevada.</string>
+    <string name="guide_intro_31">¿Entonces en el Soroban no hay llevadas? ¡Antes, con 38 + 25, vi que la varilla de las decenas saltaba de 5 a 6!</string>
+    <string name="guide_intro_32">¡Buen ojo! Sí hay llevada, pero cuando me llevo 1, simplemente añado 1 cuenta en la varilla de la izquierda. <b>Las cuentas lo guardan por mí</b>, ¡así mi cabeza no tiene que hacerlo!</string>
+    <string name="guide_intro_33">Además, cada suma en el Soroban es un <b>movimiento de mano fijo</b>. ¿La varilla marca 8 y tienes que sumar 5? Tu mano ya lo sabe: añade 1 cuenta en la varilla de la izquierda y quita la cuenta del 5 en esta. ¡No hace falta pensar cuánto es 8 + 5!</string>
+    <string name="guide_intro_34">Es como escribir a ciegas en el teclado: los dedos encuentran las letras sin mirar.</string>
+    <string name="guide_intro_35">¡Cómo puede existir una forma de calcular tan tramposa!</string>
+    <string name="guide_intro_36">¡Entonces no hace falta exprimir el cerebro guardando números intermedios, basta con hacer los movimientos correctos y aparece el resultado!</string>
+    <string name="guide_intro_37">¡Exacto! Una cuenta de muchas cifras puede ser incluso más fácil que una de 1 cifra. Para 13 + 31 solo subes cuentas de una vez…</string>
+    <string name="guide_intro_38">pero en 4 + 6 a la varilla de las unidades no le quedan cuentas suficientes para sumar 6, así que necesitas un pequeño truco ¡que te enseñará la lección de Suma!</string>
+    <string name="guide_intro_39">Bueno, suena bien, ¡pero todavía queda un problema! Digamos que no quieres depender de una calculadora…</string>
+    <string name="guide_intro_40">…pero como te dije antes: no puedes llevar algo tan aparatoso a todas partes solo para hacer unas cuentas, ¿no?</string>
+    <string name="guide_intro_41">¡Has dado justo en el clavo!</string>
+    <string name="guide_intro_42">Eso es lo más emocionante del Soroban: el ANZAN, ¡cálculo mental con un ábaco imaginario!</string>
+    <string name="guide_intro_43">Cuando las manos se acostumbran, tu cerebro hace una «foto» del ábaco. Al calcular mentalmente, ¡solo tienes que imaginar las cuentas bailando en tu mente!</string>
+    <string name="guide_intro_44">Así que no aprendo Soroban para sustituir a la calculadora, ¡lo uso como un «gimnasio» para el cerebro!</string>
+    <string name="guide_intro_45">Muchas personas que practican con regularidad notan que se concentran durante más tiempo, recuerdan los números como imágenes y reaccionan a los números mucho más rápido.</string>
+    <string name="guide_intro_46">¡Suena divertido! Imagínate terminar una cuenta de cabeza antes de que el otro saque la calculadora, ¡qué pasada! ¡Jejeje!</string>
+    <string name="guide_intro_47">¡Ardilla! ¡Enséñame a usar este ábaco ahora mismo!</string>
+    <string name="guide_intro_48">¿Listo? Este es nuestro camino: Lo básico → Suma, Resta → Multiplicación, División → práctica de cálculo mental. ¡Empecemos con Lo básico!</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nền mặt nước sau bàn tính ở màn Luyện tập: trắng xanh nhạt ở trên, xanh biển đậm dần xuống dưới -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="#EEF3F7"
+        android:centerColor="#8DCDE8"
+        android:centerY="0.45"
+        android:endColor="#1BA3D3"
+        android:type="linear" />
+</shape>

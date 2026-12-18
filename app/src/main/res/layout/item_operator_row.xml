@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một dòng phép tính trong danh sách ở trang cấp độ mới (fragment_level2).
+     OperatorPicker tạo 6 dòng bằng code: ký hiệu trong ô tròn, tên phép, mũi tên (› danh sách / ▴ đang mở) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_operator_row"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tv_op_symbol"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_dialog_ok_button"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:textColor="#FFF6E0"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:text="+" />
+
+    <TextView
+        android:id="@+id/tv_op_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:textColor="#5C3A1E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:text="Addition" />
+
+    <TextView
+        android:id="@+id/tv_op_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:importantForAccessibility="no"
+        android:text="›"
+        android:textColor="#8B5A2B"
+        android:textSize="24sp"
+        tools:ignore="HardcodedText" />
+</LinearLayout>

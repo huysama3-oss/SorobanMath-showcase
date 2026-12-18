@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phím số trên bàn phím nhập đáp án -->
+    <style name="KeypadKey">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+
+
+    <!-- Nút tròn nhỏ trên cùng trang chủ: icon vector trắng tô màu gỗ -->
+    <style name="HomeRoundButton">
+        <item name="android:layout_width">@dimen/home_round_button</item>
+        <item name="android:layout_height">@dimen/home_round_button</item>
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:layout_marginEnd">14dp</item>
+        <item name="android:background">@drawable/bg_home_round_button</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="tint">#8B5A2B</item>
+    </style>
+
+    <!-- Nút phụ dưới nút Luyện tập (Hướng dẫn, Mini game, Bàn tính tự do) -->
+    <style name="HomeSmallButton">
+        <item name="android:layout_width">@dimen/home_small_button_width</item>
+        <item name="android:layout_height">@dimen/home_small_button_height</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/bg_home_tile</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:elevation">2dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">#5C3A1E</item>
+        <item name="android:textSize">@dimen/home_small_button_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Nút bật/tắt một phép ở cửa sổ in phiếu (dialog_print): hai nút chia đôi một hàng -->
+    <style name="MixedOpToggle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_dialog_toggle</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/text_dialog_toggle</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <!-- Nút "‹ Quay lại" / "Tiếp ›" hai bên hàng dưới của bài Hướng dẫn (fragment_guide_lesson);
+         nền gỗ hoặc xanh gán riêng ở từng nút -->
+    <style name="GuideLessonButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:minWidth">116dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDy">1.5</item>
+        <item name="android:shadowRadius">2</item>
+    </style>
+
+    <!-- ===== Mini game Soi Bàn Tính (fragment_soi_start, fragment_soi_play) ===== -->
+    <!-- Tên nhóm lựa chọn: "Cách chơi", "Số cột" -->
+    <style name="SoiSectionLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:textColor">#6E6550</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- Thẻ một cách chơi: hình minh hoạ, tên + mô tả, vòng tròn chọn bên phải -->
+    <style name="SoiModeCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:background">@drawable/bg_soi_option</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:elevation">2dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">12dp</item>
+    </style>
+    <style name="SoiModeIcon">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:background">@drawable/bg_soi_icon_box</item>
+        <item name="android:gravity">center</item>
+        <item name="android:importantForAccessibility">noHideDescendants</item>
+    </style>
+    <style name="SoiModeTexts">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="SoiModeTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#5C3A1E</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SoiModeDesc">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">3dp</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+        <item name="android:textColor">#6E6550</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="SoiModeCheck">
+        <item name="android:layout_width">26dp</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <!-- Nút chọn số cột 1–4, chia đều một hàng -->
+    <style name="SoiColumnButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_soi_column</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#5C3A1E</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- Nút lớn Bắt đầu / Tiếp / Chơi lại / Đổi cách chơi; nền xanh hoặc gỗ gán riêng ở từng nút -->
+    <style name="SoiBigButton" parent="GuideLessonButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <!-- Ô đáp án số (Đọc bàn tính), 2 × 2 -->
+    <style name="SoiAnswer">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_soi_answer</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textColor">#8B5A2B</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- Thẻ một bàn tính lựa chọn (Tìm bàn tính), 2 × 2 -->
+    <style name="SoiChoiceCard">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_soi_answer</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+    <style name="SoiChoiceAbacus">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+</resources>

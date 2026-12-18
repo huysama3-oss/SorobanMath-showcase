@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút "Tiếp ›" trong bài Hướng dẫn: viên xanh lá, gờ tối phía dưới cho cảm giác nổi -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#355E24" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+    <item android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#4E8A36"
+                android:startColor="#7DB35A" />
+            <stroke
+                android:width="2dp"
+                android:color="#3D6E2A" />
+            <corners android:radius="26dp" />
+        </shape>
+    </item>
+</layer-list>

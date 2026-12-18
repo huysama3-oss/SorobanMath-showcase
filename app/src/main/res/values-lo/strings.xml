@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tiếng Lào (ລາວ). Đợt 1: giao diện. Lời thoại các bài Hướng dẫn (guide_basic_1, guide_add_1…) chưa dịch,
+     tạm hiện tiếng Anh. Ngôn ngữ đặt dạng lo-u-nu-latn (AppSettings) để số luôn là 0–9.
+     Thuật ngữ: ລູກຄິດ = bàn tính, ເມັດເທິງ / ເມັດລຸ່ມ = hạt trên / hạt dưới, ຄານ = thanh ngang, ຫຼັກ = cột (hàng) -->
+<resources>
+    <string name="ok">ຕົກລົງ</string>
+    <string name="close">ປິດ</string>
+    <string name="save">ບັນທຶກ</string>
+    <string name="on">ເປີດ</string>
+    <string name="off">ປິດ</string>
+    <string name="time">ເວລາ</string>
+    <string name="correct_answers">ຖືກ</string>
+    <string name="question_count">ຈຳນວນຂໍ້</string>
+    <plurals name="questions">
+        <item quantity="other">%d ຂໍ້</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d ນາທີ</item>
+    </plurals>
+    <string name="chain_length">ຈຳນວນໂຕເລກ</string>
+    <plurals name="chain_numbers">
+        <item quantity="other">%d ໂຕເລກ</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="other">%d ຫຼັກ</item>
+    </plurals>
+
+    <string name="op_all">ລວມ</string>
+    <string name="op_add">ການບວກ</string>
+    <string name="op_sub">ການລົບ</string>
+    <string name="op_mul">ການຄູນ</string>
+    <string name="op_div">ການຫານ</string>
+    <string name="op_mitori">ບວກຕໍ່ເນື່ອງ</string>
+
+    <string name="level_beginner">ເລີ່ມຕົ້ນ</string>
+    <string name="level_elementary">ພື້ນຖານ</string>
+    <string name="level_intermediate">ກາງ</string>
+    <string name="level_advanced">ສູງ</string>
+    <string name="level_difficulty">ລະດັບຄວາມຍາກ:</string>
+    <string name="level_abacus_on_hint">ປິດ: ຕອບດ້ວຍແປ້ນພິມຕົວເລກ</string>
+    <string name="level_custom">ກຳນົດເອງ</string>
+    <string name="level_custom_short">ກຳນົດເອງ %1$d×%2$d</string>
+    <string name="level_custom_div_short">ກຳນົດເອງ %1$d:%2$d</string>
+    <string name="level_custom_chain">ກຳນົດເອງ %1$d ຫຼັກ</string>
+
+    <string name="skill_label">ທັກສະ</string>
+    <string name="skill_all">ທຸກທັກສະ</string>
+    <string name="skill_direct">ໂດຍກົງ</string>
+    <string name="skill_small">ເພື່ອນນ້ອຍ</string>
+    <string name="skill_big">ເພື່ອນໃຫຍ່</string>
+    <string name="skill_combo">ເພື່ອນໃຫຍ່ + ເພື່ອນນ້ອຍ</string>
+    <string name="skill_mul_1">ຜົນຄູນຍ່ອຍ 2 ຫຼັກ</string>
+    <string name="skill_mul_2">ມີຜົນຄູນຍ່ອຍ 06</string>
+    <string name="skill_mul_3">ຕົວຄູນມີເລກ 0</string>
+    <string name="skill_div_1">ຜົນຫານຖືກທັນທີ</string>
+    <string name="skill_div_2">ຜົນຫານມີເລກ 0</string>
+    <string name="skill_div_3">ແກ້ຜົນຫານ 1 ໜ່ວຍ</string>
+    <string name="skill_div_4">ແກ້ຜົນຫານ 2 ໜ່ວຍຂຶ້ນໄປ</string>
+    <string name="level_div_3">ຕົວຫານ 2 ຫຼັກ</string>
+    <string name="level_div_4">ຕ້ອງແກ້ຜົນຫານ</string>
+    <string name="mixed_ops_need_one">ເລືອກຢ່າງໜ້ອຍໜຶ່ງການຄິດໄລ່</string>
+    <string-array name="trap_names">
+        <item>ຜົນຄູນຍ່ອຍ 2 ຫຼັກ</item>
+        <item>ຜົນຄູນຍ່ອຍ 1 ຫຼັກ (06)</item>
+        <item>ເລກ 0 ຢູ່ກາງ (ຂ້າມຫຼັກ)</item>
+        <item>ຜົນຫານລອງຖືກທັນທີ</item>
+        <item>ມີເສດຊົ່ວຄາວ</item>
+        <item>ຜົນຫານມີເລກ 0</item>
+        <item>ແກ້ຜົນຫານ: ຫຼຸດລົງ</item>
+        <item>ແກ້ຜົນຫານ: ເພີ່ມຂຶ້ນ</item>
+        <item>ແກ້ຜົນຫານ 2 ໜ່ວຍຂຶ້ນໄປ</item>
+        <item>ຫານມີເສດ</item>
+        <item>ເລກ 0 ທ້າຍຕົວຄູນ</item>
+    </string-array>
+    <string name="print_remainder">ຫານມີເສດ</string>
+    <string name="worksheet_answer_remainder">%1$s ເສດ %2$s</string>
+
+    <string name="mode_speed">ຄວາມໄວ</string>
+    <string name="mode_time">ເວລາ</string>
+    <string name="mode_streak">ຕິດຕໍ່</string>
+    <string name="mode_custom">ກຳນົດເອງ</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="other">ຈັບເວລາເຮັດ %d ຂໍ້ໃຫ້ສຳເລັດ</item>
+    </plurals>
+    <string name="mode_desc_minutes">ເຮັດໄດ້ຈັກຂໍ້ໃນ %d ນາທີ</string>
+    <string name="mode_desc_streak">ເຮັດຖືກຕິດຕໍ່ກັນໄດ້ຈັກຂໍ້, ເວລາເລີ່ມໃໝ່ທຸກຂໍ້</string>
+    <string name="mode_desc_custom">ເລືອກຈຳນວນຂໍ້ ຫຼື ຈຳນວນນາທີເອງ</string>
+
+    <string name="menu_print">ພິມ</string>
+    <string name="menu_guide">ຄູ່ມື</string>
+    <string name="menu_settings">ຕັ້ງຄ່າ</string>
+    <string name="exit_title">ອອກຈາກແອັບ?</string>
+    <string name="exit_message">ເຈົ້າແນ່ໃຈບໍ່ວ່າຈະອອກ?</string>
+    <string name="exit_stay">ຢູ່ຕໍ່</string>
+    <string name="exit_confirm">ອອກ</string>
+
+    <string name="first_number">ໂຕເລກທີໜຶ່ງ</string>
+    <string name="second_number">ໂຕເລກທີສອງ</string>
+    <string name="dividend">ຕົວຕັ້ງຫານ</string>
+    <string name="divisor">ຕົວຫານ</string>
+    <string name="digit_count">ຈຳນວນຫຼັກ</string>
+
+    <string name="print_title">ພິມແບບຝຶກຫັດ</string>
+    <string name="print_file_name">ແບບຝຶກຫັດ_%s.pdf</string>
+    <string name="print_operator">ການຄິດໄລ່</string>
+    <string name="print_level">ລະດັບ</string>
+    <string name="print_writing">ຮູບແບບໂຈດ</string>
+    <string name="print_horizontal">ແນວນອນ</string>
+    <string name="print_vertical">ແນວຕັ້ງ</string>
+    <string name="print_layout">ທິດທາງເຈ້ຍ</string>
+    <string name="print_portrait">ເຈ້ຍຕັ້ງ</string>
+    <string name="print_landscape">ເຈ້ຍນອນ</string>
+    <string name="print_paper">ຂະໜາດເຈ້ຍ</string>
+    <string name="print_font_size">ຂະໜາດຕົວອັກສອນ</string>
+    <string name="print_with_answers">ມີໜ້າເສີຍ</string>
+    <string name="print_preview">ເບິ່ງກ່ອນ</string>
+    <string name="print_export">ສົ່ງອອກ PDF</string>
+    <string-array name="print_size_names">
+        <item>ນ້ອຍ</item>
+        <item>ກາງ</item>
+        <item>ໃຫຍ່</item>
+        <item>ໃຫຍ່ຫຼາຍ</item>
+    </string-array>
+    <string name="print_saved">ບັນທຶກແບບຝຶກຫັດແລ້ວ</string>
+    <string name="print_save_failed">ບັນທຶກໄຟລ໌ PDF ບໍ່ໄດ້</string>
+    <string name="print_no_viewer">ບໍ່ມີແອັບເປີດ PDF</string>
+    <string name="preview_hint">ຈີບສອງນິ້ວ ຫຼື ແຕະສອງເທື່ອເພື່ອຂະຫຍາຍ</string>
+    <string name="preview_regenerate">ໂຈດໃໝ່</string>
+    <string name="preview_download">ດາວໂຫຼດ</string>
+    <string name="preview_failed">ສ້າງຕົວຢ່າງບໍ່ໄດ້</string>
+    <plurals name="preview_title_pages">
+        <item quantity="other">ເບິ່ງກ່ອນ (%d ໜ້າ)</item>
+    </plurals>
+    <string name="worksheet_title">ແບບຝຶກຫັດ SOROBAN</string>
+    <string name="worksheet_info">ການຄິດໄລ່: %1$s   •   ລະດັບ: %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">ກຳນົດເອງ (%1$d &amp; %2$d ຫຼັກ)</string>
+    <string name="worksheet_level_custom_div">ກຳນົດເອງ (ຕົວຕັ້ງຫານ %1$d ຫຼັກ, ຕົວຫານ %2$d ຫຼັກ)</string>
+    <string name="worksheet_level_custom_chain">ກຳນົດເອງ (%1$d ຫຼັກ)</string>
+    <string name="worksheet_name">ຊື່:</string>
+    <string name="worksheet_date">ວັນທີ:</string>
+    <string name="worksheet_time">ເວລາ:</string>
+    <string name="worksheet_score">ຄະແນນ:</string>
+    <string name="worksheet_answers">ເສີຍ</string>
+    <string name="worksheet_page">ໜ້າ %1$d/%2$d</string>
+
+    <string name="settings_section_play">ຂະນະຫຼິ້ນ</string>
+    <string name="settings_game_sound">ສຽງເກມ</string>
+    <string name="settings_game_sound_desc">ສຽງຖືກ/ຜິດ, ສຳເລັດຊຸດ ແລະ ມິນິເກມ</string>
+    <string name="settings_tap_sound">ສຽງແຕະ</string>
+    <string name="settings_tap_sound_desc">ສຽງກົດປຸ່ມ ແລະ ສຽງດີດເມັດລູກຄິດ</string>
+    <string name="settings_vibrate">ສັ່ນເມື່ອກົດປຸ່ມ</string>
+    <string name="settings_vibrate_desc">ສັ່ນເບົາໆທຸກເທື່ອທີ່ກົດແປ້ນຕົວເລກ</string>
+    <string name="settings_screen_on">ເປີດໜ້າຈໍໄວ້</string>
+    <string name="settings_screen_on_desc">ໜ້າຈໍຈະບໍ່ປິດເອງຂະນະຫຼິ້ນ</string>
+    <string name="settings_section_language">ພາສາ</string>
+    <string name="settings_language">ພາສາ</string>
+    <string name="settings_section_format">ຮູບແບບ</string>
+    <string name="settings_format_hint">ແຕະແຕ່ລະຊ່ອງເພື່ອປ່ຽນຮູບແບບການສະແດງ</string>
+    <string name="settings_version">Soroban Math · ລຸ້ນ %s</string>
+    <string name="settings_saved">ບັນທຶກການຕັ້ງຄ່າແລ້ວ</string>
+    <string name="settings_section_about">ກ່ຽວກັບ</string>
+    <string name="settings_author">ຜູ້ສ້າງ</string>
+    <string name="settings_designer">ອອກແບບ</string>
+    <string name="settings_contact">ຕິດຕໍ່</string>
+    <string name="feedback_subject">ຄຳຕິຊົມສຳລັບ Soroban Math</string>
+    <string name="no_email_app">ບໍ່ພົບແອັບອີເມວ</string>
+    <string-array name="format_labels">
+        <item>ທົດສະນິຍົມ</item>
+        <item>ວັນທີ</item>
+        <item>ເວລາ</item>
+        <item>ເຄື່ອງໝາຍຄູນ</item>
+        <item>ເຄື່ອງໝາຍຫານ</item>
+        <item>ຖືກ / ຜິດ</item>
+    </string-array>
+
+    <!-- Hướng dẫn: phần giao diện (lời thoại bài học để đợt 2) -->
+    <string name="guide_back">ກັບຄືນ</string>
+    <string name="guide_next">ຕໍ່ໄປ</string>
+    <string name="guide_done">ແລ້ວ</string>
+    <string name="guide_show_me">ເບິ່ງຕົວຢ່າງ</string>
+    <string name="guide_try">ດີດເມັດເທິງລູກຄິດ ↑</string>
+    <string name="guide_correct">✓ ຖືກແລ້ວ! ແຕະ › ເພື່ອໄປຕໍ່</string>
+    <string name="guide_basic_title">ພື້ນຖານ</string>
+    <string name="guide_basic_desc">ສ່ວນຕ່າງໆຂອງລູກຄິດ ແລະ ວິທີຕັ້ງໂຕເລກ</string>
+    <string name="guide_add_desc">ບວກໂດຍກົງ, ເພື່ອນນ້ອຍ (ເຕີມ 5), ເພື່ອນໃຫຍ່ (ເຕີມ 10)</string>
+    <string name="guide_sub_desc">ເອົາເມັດອອກ, ເຮັດກົງກັນຂ້າມກັບການບວກ</string>
+    <string name="guide_mul_desc">ຄູນເທື່ອລະຫຼັກ, ບວກສະສົມຜົນຄູນນ້ອຍໃສ່ກອບ 2 ຊ່ອງ</string>
+    <string name="guide_div_desc">ແບ່ງເຂົ້າໜົມຕາມຄາຖາ ຫານ – ຂຽນ – ຄູນ – ລົບ</string>
+    <string name="guide_mul2_title">ຄູນດ້ວຍເລກ 2 ຫຼັກ</string>
+    <string name="guide_mul2_desc">ແຕ່ລະຮອບເລື່ອນໄປຂວາ 1 ຫຼັກ, ຜົນຄູນນ້ອຍບວກສະສົມກັນ</string>
+    <string name="guide_div2_title">ຫານດ້ວຍເລກ 2 ຫຼັກ</string>
+    <string name="guide_div2_desc">ບັນຈຸເຂົ້າໜົມໃສ່ກັບ: ຖອຍ 3 ຫຼັກ, ເບິ່ງຫຼັກທຳອິດ, ຄືນຜົນຫານ</string>
+    <string name="guide_hand_thumb">ນິ້ວໂປ້</string>
+    <string name="guide_hand_thumb_job">ຍູ້ເມັດລຸ່ມຂຶ້ນ</string>
+    <string name="guide_hand_index">ນິ້ວຊີ້</string>
+    <string name="guide_hand_index_job">ດຶງເມັດລຸ່ມລົງ\nດີດເມັດເທິງ</string>
+    <string name="guide_basics_1">ຍິນດີຕ້ອນຮັບສູ່ Soroban! ຢູ່ນີ້ພວກເຮົາຈະມາຮຽນຮູ້ພື້ນຖານ ແລະ ຊື່ຂອງແຕ່ລະສ່ວນຂອງລູກຄິດໄປນຳກັນເດີ!</string>
+    <string name="guide_basics_2">ລູກຄິດຕ້ອງຮຽນຊື່ນຳບໍ? ມັນກໍແຄ່ກອບໄມ້ກັບເມັດມົນໆສອງສາມເມັດເທົ່ານັ້ນ!</string>
+    <string name="guide_basics_3">ຍ້ອນມັນງ່າຍນີ້ແຫຼະ ທຸກສ່ວນຈຶ່ງມີໜ້າທີ່ຂອງມັນ. ຂອບໄມ້ອ້ອມຮອບເອີ້ນວ່າ <b>ກອບ</b>, ມີໄວ້ຍຶດທຸກຢ່າງໃຫ້ຢູ່ກັບທີ່.</string>
+    <string name="guide_basics_4">ໄມ້ທີ່ຂວາງກາງ ແບ່ງລູກຄິດອອກເປັນສອງຊັ້ນ ເອີ້ນວ່າ <b>ຄານ</b>. ນີ້ແມ່ນສ່ວນທີ່ສຳຄັນທີ່ສຸດ!</string>
+    <string name="guide_basics_5">ກົດທອງ: <b>ນັບສະເພາະເມັດທີ່ຕິດຄານ</b>. ເມັດທີ່ຢູ່ຫ່າງຄານຖືວ່າກຳລັງພັກ, ບໍ່ມີຄ່າຫຍັງ.</string>
+    <string name="guide_basics_6">ຄືເຕະບານບໍ? ຄົນຢູ່ໃນເດີ່ນຈຶ່ງນັບວ່າກຳລັງຫຼິ້ນ, ສ່ວນຄົນນັ່ງຕັ່ງສຳຮອງບໍ່ນັບ?</string>
+    <string name="guide_basics_7">ຖືກຕ້ອງ! ຕອນນີ້ບໍ່ມີເມັດໃດຕິດຄານ, ລູກຄິດຈຶ່ງສະແດງເລກ 0.</string>
+    <string name="guide_basics_8">ໄມ້ຕັ້ງແຕ່ລະອັນທີ່ຮ້ອຍເມັດໄວ້ເອີ້ນວ່າ <b>ແກນ</b>. ແຕ່ລະແກນເກັບຕົວເລກໄດ້ພຽງໜຶ່ງຕົວ, ແຕ່ 0 ຫາ 9.</string>
+    <string name="guide_basics_9">ລຸ່ມຄານມີ 4 ເມັດ, ເອີ້ນວ່າ <b>ເມັດລຸ່ມ</b>. ເມັດລຸ່ມແຕ່ລະເມັດທີ່ຕິດຄານມີຄ່າ 1.</string>
+    <string name="guide_basics_11">ດີດເມັດລຸ່ມ 3 ເມັດຂຶ້ນໄປຕິດຄານ ເພື່ອຕັ້ງເລກ 3.</string>
+    <string name="guide_basics_12">ການເຮັດໃຫ້ລູກຄິດກັບເປັນ 0 ເອີ້ນວ່າ <b>ລ້າງລູກຄິດ</b>: ພຽງແຕ່ດີດທຸກເມັດອອກຫ່າງຄານ.</string>
+    <string name="guide_basics_14">ເທິງຄານມີພຽງ 1 ເມັດ, ເອີ້ນວ່າ <b>ເມັດເທິງ</b>. ມັນມີຄ່າເທົ່າກັບ 5 ຢູ່ຄົນດຽວ.</string>
+    <string name="guide_basics_15">ເມັດດຽວເທົ່າກັບເມັດລຸ່ມ 5 ເມັດເລີຍບໍ? ເປັນຫຍັງບໍ່ຮ້ອຍເມັດລຸ່ມ 9 ເມັດໃສ່ແກນເລີຍ ຈະໄດ້ນັບງ່າຍ?</string>
+    <string name="guide_basics_16">ເພາະ 9 ເມັດຕາຕ້ອງນັບເທື່ອລະເມັດ, ແຕ່ເມັດເທິງ 1 ເມັດກັບເມັດລຸ່ມຈັກເມັດ ເບິ່ງປາດດຽວກໍຮູ້ເລີຍ. ແບບນີ້ແຕ່ລະແກນໃຊ້ພຽງ 5 ເມັດ ກໍສະແດງເລກໄດ້ຄົບແຕ່ 0 ຫາ 9!</string>
+    <string name="guide_basics_17">ດີດເມັດເທິງລົງມາຕິດຄານ ເພື່ອຕັ້ງເລກ 5.</string>
+    <string name="guide_basics_18">ໄດ້ເລກ 5 ແລ້ວ!</string>
+    <string name="guide_basics_19">ຕອນນີ້ດີດເມັດລຸ່ມຂຶ້ນອີກ 2 ເມັດ ເພື່ອຕັ້ງເລກ 7 (5 + 2).</string>
+    <string name="guide_basics_20">ເຖິງຄິວເຈົ້າເຮັດເອງແລ້ວ!</string>
+    <string name="guide_basics_21">ລ້າງລູກຄິດໃຫ້ເປັນ 0, ແລ້ວຕັ້ງເລກ 8 ເອງ.</string>
+    <string name="guide_basics_22">ຍອດຢ້ຽມ! ຕອນນີ້ເຈົ້າຕັ້ງເລກໃດກໍໄດ້ແຕ່ 0 ຫາ 9 ເທິງແກນດຽວແລ້ວ!</string>
+    <string name="guide_basics_30">ແຕ່ແກນດຽວຕັ້ງໄດ້ພຽງເຖິງ 9. ຖ້າຢາກຕັ້ງ 11, 51 ຫຼື 151 ເດ?</string>
+    <string name="guide_basics_31">ກໍໃຊ້ແກນຂ້າງໆນຳ!</string>
+    <string name="guide_basics_32">ແກນຂວາສຸດເກັບ <b>ຫຼັກຫົວໜ່ວຍ</b>.</string>
+    <string name="guide_basics_33">ເລື່ອນໄປຊ້າຍທຸກໆແກນ ຈະເປັນຫຼັກທີ່ໃຫຍ່ຂຶ້ນ 10 ເທົ່າ: ຫຼັກສິບ,</string>
+    <string name="guide_basics_34">ຫຼັກຮ້ອຍ,</string>
+    <string name="guide_basics_35">ຫຼັກພັນ.</string>
+    <string name="guide_basics_39">ເອີ໋, ເທິງຄານມີຈຸດດຳນ້ອຍໆ. ມີໄວ້ເຮັດຫຍັງ?</string>
+    <string name="guide_basics_40">ນັ້ນແມ່ນ <b>ຈຸດຫຼັກ</b>. ຈຸດຢູ່ແກນຂວາສຸດໝາຍຫຼັກຫົວໜ່ວຍ. ທຸກໆ 3 ແກນຈະມີຈຸດອີກ: ຫຼັກພັນ, ຫຼັກລ້ານ…</string>
+    <string name="guide_basics_41">ຄືກັບເຄື່ອງໝາຍຈຸດ ຕອນຂຽນ 1,000,000: ເບິ່ງຈຸດກໍຮູ້ທັນທີວ່າຫຼັກພັນ, ຫຼັກລ້ານຢູ່ໃສ, ບໍ່ຕ້ອງນັບທີລະແກນ.</string>
+    <string name="guide_basics_42">ຕົວຢ່າງ, ຕັ້ງເລກ 14!</string>
+    <string name="guide_basics_43">ດີດເມັດລຸ່ມ 1 ເມັດຢູ່ແກນຫຼັກສິບ, ແລ້ວ 4 ເມັດລຸ່ມຢູ່ແກນຫຼັກຫົວໜ່ວຍ.</string>
+    <string name="guide_basics_44">ສິ່ງທ້າທາຍສຸດທ້າຍ! ຕັ້ງເລກ 258 ຈາກຊ້າຍໄປຂວາ:</string>
+    <string name="guide_basics_45">ແກນຫຼັກຮ້ອຍກ່ອນ, ແລ້ວແກນຫຼັກສິບ, ສຸດທ້າຍແມ່ນແກນຫຼັກຫົວໜ່ວຍ.</string>
+    <string name="guide_basics_46">ສຳເລັດ!</string>
+    <string name="guide_basics_47">ຕອນນີ້ເຈົ້າຮູ້ຊື່ສ່ວນຕ່າງໆ, ວິທີດີດ, ວິທີຕັ້ງເລກ ແລະ ລ້າງລູກຄິດແລ້ວ. ໄປບົດການບວກເພື່ອເລີ່ມຄິດໄລ່ກັນເລີຍ!</string>
+    <string name="guide_note_bar">ຄານ</string>
+    <string name="guide_note_lower">ເມັດລຸ່ມ = 1</string>
+    <string name="guide_note_upper">ເມັດເທິງ = 5</string>
+    <string name="guide_place_ones">ຫົວໜ່ວຍ</string>
+    <string name="guide_place_tens">ສິບ</string>
+    <string name="guide_place_hundreds">ຮ້ອຍ</string>
+    <string name="guide_place_thousands">ພັນ</string>
+    <string name="guide_name_soc">ກະຮອກ</string>
+    <string name="guide_name_nhim">ເໝັ້ນ</string>
+    <string name="guide_toc">ສາລະບານ</string>
+    <string name="guide_sec_add">ບວກໂດຍກົງ</string>
+    <string name="guide_sec_sub">ລົບໂດຍກົງ</string>
+    <string name="guide_sec_little">ເພື່ອນນ້ອຍ (ເຕີມ 5)</string>
+    <string name="guide_sec_big">ເພື່ອນໃຫຍ່ (ເຕີມ 10)</string>
+    <string name="guide_sec_mul">ຜົນຄູນໄປຢູ່ໃສ</string>
+    <string name="guide_sec_mul_zero">ຜົນຄູນນ້ອຍກວ່າ 10</string>
+    <string name="guide_sec_div">ຫານ – ຂຽນ – ຄູນ – ລົບ</string>
+    <string name="guide_sec_div_more">ບໍ່ພໍຫານ? ເອົາຫຼັກຕໍ່ໄປມາຕື່ມ</string>
+    <string name="guide_sec_div2">ຖອຍ 3 ຫຼັກ, ເບິ່ງຫຼັກທຳອິດ</string>
+    <string name="guide_sec_div2_back">ຄາດເກີນ? ຄືນຜົນຫານ</string>
+
+    <string name="share">ແບ່ງປັນ</string>
+    <string name="share_text">ມາຝຶກຄິດເລກໃນໃຈກັບ %s!</string>
+    <string name="answer_soroban">ລູກຄິດ</string>
+    <string name="play">ຫຼິ້ນ</string>
+    <string name="chart">ແຜນພູມ</string>
+    <string name="no_results">ຍັງບໍ່ມີຜົນ</string>
+    <string name="best_scores_title">ສະຖິຕິຂອງເຈົ້າ</string>
+
+
+    <string name="chart_empty_line1">ຍັງບໍ່ມີຂໍ້ມູນ.</string>
+    <string name="chart_empty_line2">ລອງຫຼິ້ນຈັກສອງສາມຮອບ!</string>
+    <string name="chart_best">ສະຖິຕິຂອງຂ້ອຍ : %s</string>
+    <string name="chart_average">ສະເລ່ຍ : %s</string>
+
+    <string name="practice">ຝຶກຫັດ</string>
+    <string name="write_answer">ຂຽນຄຳຕອບ</string>
+    <string name="key_delete">ລຶບ</string>
+    <string name="question_no">ຂໍ້ %d</string>
+    <string name="question_no_of">ຂໍ້ %1$d/%2$d</string>
+    <string name="question_no_correct">ຂໍ້ %1$d · ຖືກ: %2$d</string>
+    <string name="time_up_toast">ໝົດເວລາແລ້ວ!</string>
+    <string name="feedback_correct">ຖືກແລ້ວ!</string>
+    <string name="feedback_wrong">ຜິດແລ້ວ…</string>
+    <string name="feedback_answer_is">ຄຳຕອບແມ່ນ %1$s</string>
+    <string name="feedback_retry">ລອງໃໝ່</string>
+    <string name="feedback_next">ຕໍ່ໄປ</string>
+    <string name="pause_title">ພັກຢຸດ</string>
+    <string name="pause_message">ໂຈດຖືກປິດໄວ້ ແລະ ໂມງຢຸດແລ້ວ.</string>
+    <string name="pause_resume">ຫຼິ້ນຕໍ່</string>
+    <string name="pause_quit">ອອກ</string>
+    <string name="summary_done">ສຳເລັດແລ້ວ!</string>
+    <string name="summary_result">ຜົນ</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+
+    <string name="home_abacus">ລູກຄິດອິດສະຫຼະ</string>
+    <string name="home_games">ມິນິເກມ</string>
+    <string name="home_achievements">ຜົນງານ</string>
+    <string name="coming_soon">ໄວໆນີ້!</string>
+    <string name="back">ກັບຄືນ</string>
+    <string name="abacus_menu">ຕົວເລືອກ</string>
+    <string name="abacus_columns">ຈຳນວນຫຼັກ</string>
+    <string name="abacus_show_digits">ສະແດງໂຕເລກ</string>
+    <string name="abacus_clear">ລ້າງ</string>
+    <string name="practice_abacus_answer">ຕອບດ້ວຍລູກຄິດ</string>
+    <string name="practice_abacus_answer_hint">ດີດໄປເທົ່າໃດ ຊ່ອງຄຳຕອບກໍສະແດງເທົ່ານັ້ນ</string>
+    <string name="submit_answer">ສົ່ງຄຳຕອບ</string>
+    <string name="abacus_not_supported">ບໍ່ຮອງຮັບລູກຄິດ</string>
+
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">ນັກສືບລູກຄິດ</string>
+    <string name="game_soi_desc">ເບິ່ງເມັດແລ້ວທາຍໂຕເລກ, ເບິ່ງໂຕເລກແລ້ວຊອກລູກຄິດ. ເໝາະສຳລັບຜູ້ເລີ່ມຕົ້ນ.</string>
+    <string name="soi_new">ໃໝ່</string>
+    <string name="soi_mode_label">ວິທີຫຼິ້ນ</string>
+    <string name="soi_mode_read">ອ່ານລູກຄິດ</string>
+    <string name="soi_mode_read_desc">ເບິ່ງເມັດລູກຄິດ ແລ້ວເລືອກໂຕເລກທີ່ຖືກ.</string>
+    <string name="soi_mode_find">ຊອກລູກຄິດ</string>
+    <string name="soi_mode_find_desc">ເບິ່ງໂຕເລກ ແລ້ວແຕະລູກຄິດທີ່ສະແດງໂຕເລກນັ້ນ.</string>
+    <string name="soi_mode_mixed">ປະສົມທັງສອງ</string>
+    <string name="soi_mode_mixed_desc">ອ່ານ 5 ຂໍ້, ຊອກ 5 ຂໍ້, ສັບປ່ຽນແບບສຸ່ມ.</string>
+    <string name="soi_columns_label">ຈຳນວນຫຼັກ</string>
+    <string name="soi_range">ໂຕເລກແຕ່ %1$s ຫາ %2$s · %3$d ຂໍ້ຕໍ່ຮອບ</string>
+    <string name="soi_record_label">ສະຖິຕິ · %1$s · %2$d ຫຼັກ</string>
+    <string name="soi_record_value">ຖືກ %1$d/%2$d ຂໍ້ · %3$s</string>
+    <string name="soi_record_none">ຍັງບໍ່ມີ, ລອງຫຼິ້ນຈັກຮອບເບິ່ງ!</string>
+    <string name="soi_start">ເລີ່ມ</string>
+    <string name="soi_progress">ຂໍ້ %1$d / %2$d</string>
+    <string name="soi_read_prompt">ລູກຄິດສະແດງໂຕເລກຫຍັງ?</string>
+    <string name="soi_find_prompt">ແຕະລູກຄິດທີ່ສະແດງໂຕເລກນີ້</string>
+    <string name="soi_next">ຕໍ່ໄປ</string>
+    <string name="soi_exit">ອອກຈາກຮອບນີ້</string>
+    <string name="soi_choice_abacus">ລູກຄິດ %1$d</string>
+    <string name="soi_you_picked">ລູກຄິດທີ່ເຈົ້າເລືອກແມ່ນ %1$s.</string>
+    <string name="soi_hint_count">ເມັດເທິງມີຄ່າ 5, ບໍ່ແມ່ນ 1!</string>
+    <string name="soi_hint_upper">ເບິ່ງເມັດເທິງໃຫ້ດີ: ຕິດຄານຈຶ່ງນັບເປັນ 5.</string>
+    <string name="soi_hint_idle">ນັບສະເພາະເມັດທີ່ຕິດຄານ, ເມັດທີ່ຢູ່ຫ່າງບໍ່ນັບ.</string>
+    <string name="soi_hint_one">ນັບເມັດລຸ່ມທີ່ຕິດຄານອີກເທື່ອໜຶ່ງ.</string>
+    <string name="soi_hint_other">ອ່ານແຕ່ລະຫຼັກຈາກຊ້າຍໄປຂວາ.</string>
+    <string name="soi_done">ສຳເລັດ!</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">ຂໍ້ຖືກ</string>
+    <string name="soi_by_read">ອ່ານ %1$d/%2$d</string>
+    <string name="soi_by_find">ຊອກ %1$d/%2$d</string>
+    <string name="soi_time">ເວລາ</string>
+    <string name="soi_best_streak">ຖືກຕິດຕໍ່ຫຼາຍສຸດ</string>
+    <string name="soi_focus">ຄວນເບິ່ງໃຫ້ດີ: %1$s (ຜິດ %2$d ເທື່ອ)</string>
+    <string name="soi_focus_count">ເມັດເທິງ = 5</string>
+    <string name="soi_focus_upper">ເມັດເທິງ</string>
+    <string name="soi_focus_idle">ເມັດທີ່ຕິດຄານ</string>
+    <string name="soi_focus_one">ການນັບເມັດລຸ່ມ</string>
+    <string name="soi_focus_other">ການອ່ານທີລະຫຼັກ</string>
+    <string name="soi_new_record">ສະຖິຕິໃໝ່!</string>
+    <string name="soi_play_again">ຫຼິ້ນອີກຄັ້ງ</string>
+    <string name="soi_change_mode">ປ່ຽນວິທີຫຼິ້ນ</string>
+    <string name="pairs_title">ຄູ່ເພື່ອນຮັກ</string>
+    <string name="game_pairs_desc">ຝຶກປະຕິກິລິຍາກັບເພື່ອນນ້ອຍ (ເຕີມ 5) ແລະ ເພື່ອນໃຫຍ່ (ເຕີມ 10).</string>
+    <string name="pairs_pick_label">ເລືອກອັນດຽວ ຫຼື ທັງສອງ</string>
+    <string name="pairs_small">ເພື່ອນນ້ອຍ</string>
+    <string name="pairs_small_desc">ລວມເປັນ 5: −1 = −5 + …</string>
+    <string name="pairs_big">ເພື່ອນໃຫຍ່</string>
+    <string name="pairs_big_desc">ລວມເປັນ 10: −4 = −10 + …</string>
+    <string name="pairs_both">ທັງສອງ</string>
+    <string name="pairs_range">%1$d ຂໍ້ຕໍ່ຮອບ</string>
+    <string name="pairs_pick_one">ເລືອກຢ່າງໜ້ອຍໜຶ່ງອັນເພື່ອເລີ່ມ</string>
+    <string name="pairs_record_label">ສະຖິຕິ · %1$s</string>
+    <string name="pairs_hint">%1$s ແລະ %2$s ເປັນຄູ່ກັນ: %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">ຄູ່ທີ່ຄວນຝຶກຕື່ມ</string>
+    <string name="game_flash_desc">ຕົວເລກກະພິບຂຶ້ນເທື່ອລະຕົວ. ບວກພວກມັນດ້ວຍລູກຄິດໃນຈິນຕະນາການ.</string>
+    <string name="flash_ladder">ຂັ້ນແບບຍີ່ປຸ່ນ</string>
+    <string name="flash_ladder_desc">28 ຂັ້ນ ແຕ່ 20 kyu ຫາ 8 dan, ຕາມການສອບ Flash Anzan ຂອງຍີ່ປຸ່ນ. ຖືກ 7/10 ຂໍ້ຈຶ່ງຜ່ານ.</string>
+    <string name="flash_custom">ກຳນົດເອງ</string>
+    <string name="flash_custom_desc">ເລືອກຈຳນວນຫຼັກ, ຈຳນວນຕົວເລກ ແລະ ຄວາມໄວເອງ.</string>
+    <string name="flash_level_label">ຂັ້ນ</string>
+    <string name="flash_kyu">%1$d kyu</string>
+    <string name="flash_shodan">Shodan</string>
+    <string name="flash_dan">%1$d dan</string>
+    <string name="flash_level_info">%1$d ຫຼັກ · %2$d ຕົວເລກ · %3$s ວິນາທີ</string>
+    <string name="flash_status_none">ຍັງບໍ່ໄດ້ລອງ</string>
+    <string name="flash_status_passed">ຜ່ານແລ້ວ · ດີສຸດ %1$d/%2$d</string>
+    <string name="flash_status_tried">ດີສຸດ %1$d/%2$d · ຕ້ອງໄດ້ %3$d ຈຶ່ງຜ່ານ</string>
+    <string name="flash_prev_level">ຂັ້ນກ່ອນ</string>
+    <string name="flash_next_level">ຂັ້ນຕໍ່ໄປ</string>
+    <string name="flash_digits_label">ຈຳນວນຫຼັກຕໍ່ຕົວເລກ</string>
+    <string name="flash_terms_label">ຈຳນວນຕົວເລກຕໍ່ຂໍ້</string>
+    <string name="flash_time_label">ເວລາທັງໝົດ</string>
+    <string name="flash_seconds">%1$s ວິນາທີ</string>
+    <string name="flash_per_number">%1$s ວິນາທີຕໍ່ຕົວເລກ</string>
+    <string name="flash_ops_label">ການຄິດໄລ່</string>
+    <string name="flash_add_only">ບວກຢ່າງດຽວ</string>
+    <string name="flash_add_sub">ບວກ ແລະ ລົບ</string>
+    <string name="flash_less">ຫຼຸດ</string>
+    <string name="flash_more">ເພີ່ມ</string>
+    <string name="flash_note">%1$d ຂໍ້ຕໍ່ຮອບ. ເບິ່ງຕົວເລກທີ່ກະພິບ, ບວກໃນໃຈ ແລ້ວປ້ອນຜົນລວມ.</string>
+    <string name="flash_right">ຖືກຕ້ອງ!</string>
+    <string name="flash_answer_was">ຄຳຕອບ: %1$s</string>
+    <string name="flash_replay">ເບິ່ງອີກຄັ້ງ</string>
+    <string name="flash_pass">ຜ່ານແລ້ວ!</string>
+    <string name="flash_near">ເກືອບແລ້ວ</string>
+    <string name="flash_fail">ຝຶກຕື່ມອີກ</string>
+    <string name="flash_pass_detail">ເຈົ້າສອບຜ່ານ %1$s ແລ້ວ.</string>
+    <string name="flash_near_detail">ຕ້ອງຖືກ %1$d/%2$d ຂໍ້ຈຶ່ງຜ່ານ. ລອງອີກຄັ້ງ!</string>
+    <string name="flash_fail_detail">ລອງຂັ້ນທີ່ງ່າຍກວ່າ, ຫຼື ຝຶກຂັ້ນນີ້ອີກຄັ້ງ.</string>
+    <string name="flash_go_next">ໄປ %1$s</string>
+    <string name="flash_countdown_start">ເລີ່ມ!</string>
+    <string name="flash_custom_detail">%1$d ຫຼັກ · %2$d ຕົວເລກ · %3$s ວິນາທີ</string>
+    <string name="flash_change">ປ່ຽນການຕັ້ງຄ່າ</string>
+    <string name="guide_replay">↻ ເບິ່ງອີກຄັ້ງ</string>
+    <string name="guide_reset">↺ ເລີ່ມໃໝ່</string>
+    <string name="guide_intro_title">ແນະນຳ</string>
+    <string name="guide_intro_desc">ໂຊໂຣບັນແມ່ນຫຍັງ, ແຕກຕ່າງຈາກການຄິດໄລ່ທຳມະດາແນວໃດ</string>
+    <string name="guide_sec_intro_origin">ຕົ້ນກຳເນີດໂຊໂຣບັນ</string>
+    <string name="guide_sec_intro_diff">ແຕກຕ່າງຈາກການຄິດໄລ່ທຳມະດາແນວໃດ</string>
+    <string name="guide_sec_intro_anzan">ອັນຊານ ແລະ ການຝຶກສະໝອງ</string>
+    <string name="guide_intro_1">ສະບາຍດີ! ຍິນດີຕ້ອນຮັບສູ່ປ່າຂອງຂ້ອຍ! ຢູ່ນີ້ມີຄວາມລັບການຄິດໄລ່ທີ່ມ່ວນສຸດໆ ລໍຖ້າເຈົ້າມາຄົ້ນ--</string>
+    <string name="guide_intro_2">ໂອ້! ນັ້ນແມ່ນກະຮອກບໍ່ແມ່ນບໍ! ເຮັດຫຍັງຢູ່?</string>
+    <string name="guide_intro_3">ຫືມ? ຂອງທີ່ຖືຢູ່ໃນມືແມ່ນຫຍັງ? ຂອງກິນບໍ?</string>
+    <string name="guide_intro_4">ເໝັ້ນນີ້ເອງ. ບໍ່ແມ່ນທຸກຢ່າງທີ່ຢູ່ຕໍ່ໜ້າເຈົ້າຈະເປັນຂອງກິນເດີ້! ນີ້ແມ່ນລູກຄິດໂຊໂຣບັນຂອງຍີ່ປຸ່ນ.</string>
+    <string name="guide_intro_5">ມັນມີທີ່ມາຈາກລູກຄິດຊວນພານຂອງຈີນ, ຕໍ່ມາຄົນຍີ່ປຸ່ນໄດ້ປັບໃຫ້ງ່າຍຂຶ້ນ ເບົາຂຶ້ນ ແລະ ໃຊ້ໄດ້ດີກວ່າເກົ່າ.</string>
+    <string name="guide_intro_6">ປັບໃຫ້ງ່າຍຂຶ້ນບໍ? ເບິ່ງດີໆ ລູກຄິດຊວນພານມີເມັດຫຼາຍກວ່າໂຊໂຣບັນແທ້ນໍ!</string>
+    <string name="guide_intro_7">ເຈົ້າເຊື່ອງເມັດໄວ້ບາງສ່ວນເພື່ອເປັນອາຫານສຳຮອງບໍ?</string>
+    <string name="guide_intro_8">ປັບໃຫ້ງ່າຍຂຶ້ນແທ້ໆ! ຄົນຍີ່ປຸ່ນເອົາເມັດທີ່ເກີນອອກ, ຈາກເທິງ 2 ເມັດ – ລຸ່ມ 5 ເມັດ ເຫຼືອເທິງ 1 ເມັດ – ລຸ່ມ 4 ເມັດ ຄືທຸກມື້ນີ້.</string>
+    <string name="guide_intro_9">ແລະ ຂ້ອຍຂໍບອກອີກເທື່ອໜຶ່ງ: ນີ້ບໍ່ແມ່ນຂອງກິນ!</string>
+    <string name="guide_intro_10">ບໍ່ແມ່ນຂອງກິນ ແລ້ວເຈົ້າເອົາໄວ້ເຮັດຫຍັງ?</string>
+    <string name="guide_intro_11">ເຮະເຮະ, ຢາກຮູ້ບໍ? ບອກເປັນພິເສດເທື່ອນີ້ເທື່ອດຽວ: ລູກຄິດນີ້ຂ້ອຍໃຊ້ຄິດໄລ່ ແລະ ຝຶກຄິດເລກໃນໃຈແບບໄວສຸດໆ!</string>
+    <string name="guide_intro_12">ສະໄໝນີ້ແລ້ວ ໃຜຍັງວ່າງນັ່ງດີດເມັດຢູ່? ຂະໜາດຂ້ອຍຍັງຮູ້ວ່າເອົາເຄື່ອງຄິດເລກມາກົດ ຕິກໆ ກໍໄດ້ຄຳຕອບແລ້ວ!</string>
+    <string name="guide_intro_13">ແລ້ວປົກກະຕິ ໃຜຈະຖືລູກຄິດໃຫຍ່ໆແບບນີ້ໄປນຳເພື່ອຄິດເລກ? ຢ່າງຫຼາຍກໍເອົາໄມ້ຂຽນເລກລົງດິນກໍແລ້ວ!</string>
+    <string name="guide_intro_14">ບອກຄວາມຈິງມາສາ, ຂ້ອຍສັນຍາວ່າຈະບໍ່ແຍ່ງເມັດກິນນຳ!</string>
+    <string name="guide_intro_15">ຄິດແຕ່ເລື່ອງກິນແທ້ໆ! ຂ້ອຍຈະໃຫ້ເຈົ້າເບິ່ງວ່າການຄິດໄລ່ດ້ວຍໂຊໂຣບັນແຕກຕ່າງຈາກການຄິດໄລ່ທຳມະດາແນວໃດ!</string>
+    <string name="guide_intro_key">ແຕ່ກ່ອນອື່ນ, ວິທີອ່ານລູກຄິດ: ເມັດເທິງມີຄ່າ 5, ເມັດລຸ່ມແຕ່ລະເມັດມີຄ່າ 1, ແລະ ນັບສະເພາະເມັດທີ່ຕິດຄານ. ແກນຫຼັກຫົວໜ່ວຍຢູ່ນີ້: 5 + 3 = 8. ແກນຫຼັກສິບມີເມັດລຸ່ມ 3 ເມັດ ຄື 3. ສະນັ້ນລູກຄິດກຳລັງສະແດງ 38.</string>
+    <string name="guide_intro_16">ຄວາມແຕກຕ່າງທຳອິດ: ປົກກະຕິເວລາຂຽນເລກບວກ, ລົບ ຫຼື ຄູນລົງເຈ້ຍ ຫຼື ລົງດິນ, ເຈົ້າຄິດຈາກຂວາໄປຊ້າຍແມ່ນບໍ?</string>
+    <string name="guide_intro_17">ແມ່ນແລ້ວ! ຫຼັກຫົວໜ່ວຍກ່ອນ, ແລ້ວຈຶ່ງຫຼັກສິບ, ຫຼັກຮ້ອຍ.</string>
+    <string name="guide_intro_18">ແຕ່ເທິງໂຊໂຣບັນແມ່ນກົງກັນຂ້າມ! ບໍ່ວ່າບວກ, ລົບ, ຄູນ ຫຼື ຫານ, ເຮົາຄິດຈາກຊ້າຍໄປຂວາສະເໝີ — ຕາມທິດທີ່ຕາອ່ານ!</string>
+    <string name="guide_intro_19">ອືມ… ແຕ່ຄິດຈາກຂວາກໍບໍ່ເປັນຫຍັງດອກ, ຂໍໃຫ້ຖືກກໍພໍ ບໍ່ແມ່ນບໍ?</string>
+    <string name="guide_intro_20">ລອງຄິດເບິ່ງຕອນມີຄົນອ່ານໂຈດໃຫ້: “ສາມສິບແປດ ບວກ ຊາວຫ້າ”. ເຈົ້າໄດ້ຍິນຫຼັກສິບກ່ອນ ແມ່ນບໍ?</string>
+    <string name="guide_intro_21">ຄິດຈາກຊ້າຍ ກໍສາມາດຟັງໄປດີດໄປໄດ້ເລີຍ, ບໍ່ຕ້ອງລໍຟັງໝົດຕົວເລກແລ້ວຈຶ່ງກັບໄປຫຼັກຫົວໜ່ວຍ.</string>
+    <string name="guide_intro_22">ແລ້ວຍັງຮູ້ຄ່າວໆວ່າຜົນຈະປະມານເທົ່າໃດ ກ່ອນຈະຄິດແລ້ວອີກ!</string>
+    <string name="guide_intro_23">ຄັນຊັ້ນໃຊ້ໂຊໂຣບັນກໍຄິດກົງໆຈາກຊ້າຍໄປຂວາໄດ້ງ່າຍໆເລີຍບໍ?</string>
+    <string name="guide_intro_24">ຖືກຕ້ອງ! ໄດ້ຍິນຕົວເລກຕາມລຳດັບໃດ ກໍດີດຕາມລຳດັບນັ້ນ, ບໍ່ຕ້ອງປີ້ນລຳດັບຫຍັງເລີຍ!</string>
+    <string name="guide_intro_25">ບໍ່ໜ້າເຊື່ອເລີຍ!</string>
+    <string name="guide_intro_26">ແຕ່ນັ້ນຍັງບໍ່ແມ່ນທັງໝົດ!</string>
+    <string name="guide_intro_27">ສອງ, ການຄິດໄລ່ທຳມະດາບັງຄັບໃຫ້ສະໝອງເຈົ້າຕ້ອງຈື່ຕົວທົດໄວ້ໃນຫົວ: ທົດ 1, ຢືມ 1.</string>
+    <string name="guide_intro_28">ແມ່ນແລ້ວ! ຄື 38 + 25 ເມື່ອກີ້: 8 + 5 = 13, ຂຽນ 3 ທົດ 1. ແລ້ວ 3 + 2 = 5, ບວກ 1 ທີ່ທົດໄວ້ເປັນ 6, ໄດ້ 63.</string>
+    <string name="guide_intro_29">ຍ້ອນຕ້ອງຈື່ຕົວເລກລະຫວ່າງກາງນີ້ແຫຼະ ການຄິດໄລ່ທຳມະດາຈຶ່ງບັງຄັບໃຫ້ຄິດຈາກຂວາໄປຊ້າຍ ແມ່ນບໍ?</string>
+    <string name="guide_intro_30">ຖືກແລ້ວ! ເທິງເຈ້ຍ ຕົວເລກທີ່ຂຽນແລ້ວແກ້ຍາກ, ຈຶ່ງຕ້ອງຄິດຫຼັກນ້ອຍກ່ອນ ເພື່ອຮູ້ວ່າມີທົດຫຼືບໍ່.</string>
+    <string name="guide_intro_31">ຄັນຊັ້ນໂຊໂຣບັນບໍ່ມີທົດບໍ? ເມື່ອກີ້ຄິດ 38 + 25, ຂ້ອຍເຫັນແກນຫຼັກສິບໂດດຈາກ 5 ເປັນ 6!</string>
+    <string name="guide_intro_32">ຕາໄວແທ້! ຍັງມີທົດຢູ່, ແຕ່ທົດ 1 ຂ້ອຍກໍດີດເພີ່ມ 1 ເມັດຢູ່ແກນເບື້ອງຊ້າຍເລີຍ. <b>ເມັດຈື່ໄວ້ແທນຂ້ອຍ</b>, ຫົວຂ້ອຍບໍ່ຕ້ອງຈື່ຫຍັງເລີຍ!</string>
+    <string name="guide_intro_33">ນອກຈາກນັ້ນ, ການບວກແຕ່ລະເທື່ອເທິງໂຊໂຣບັນແມ່ນ <b>ທ່າມືທີ່ຕາຍຕົວ</b>. ແກນເປັນ 8 ແລ້ວຕ້ອງບວກ 5 ບໍ? ມືຮູ້ເອງ: ເພີ່ມ 1 ເມັດຢູ່ແກນເບື້ອງຊ້າຍ, ເອົາເມັດ 5 ຢູ່ແກນນີ້ອອກ. ບໍ່ຕ້ອງຄິດວ່າ 8 + 5 ເທົ່າໃດ!</string>
+    <string name="guide_intro_34">ຄືກັບພິມແປ້ນຄ່ອງມື: ນິ້ວຊອກຫາຕົວອັກສອນເອງ ບໍ່ຕ້ອງເບິ່ງແປ້ນ.</string>
+    <string name="guide_intro_35">ເປັນຫຍັງຈຶ່ງມີວິທີຄິດໄລ່ທີ່ “ໂກງ” ແບບນີ້ໄດ້!</string>
+    <string name="guide_intro_36">ຄັນຊັ້ນກໍບໍ່ຕ້ອງເຄັ່ງສະໝອງຈື່ຕົວເລກລະຫວ່າງກາງ, ພຽງດີດໃຫ້ຖືກທ່າ ຜົນກໍອອກມາເອງ!</string>
+    <string name="guide_intro_37">ຖືກຕ້ອງ! ບາງເທື່ອເລກຫຼາຍຫຼັກຍັງງ່າຍກວ່າເລກຫຼັກດຽວອີກ. 13 + 31 ແຄ່ຍູ້ເມັດຂຶ້ນເທື່ອດຽວ…</string>
+    <string name="guide_intro_38">ສ່ວນ 4 + 6 ແກນຫຼັກຫົວໜ່ວຍບໍ່ມີເມັດພໍຈະເພີ່ມ 6, ຕ້ອງໃຊ້ເຄັດລັບນ້ອຍໆທີ່ບົດການບວກຈະສອນເຈົ້າ!</string>
+    <string name="guide_intro_39">ໂອ້ໂຫ, ຟັງແລ້ວກໍດີຢູ່, ແຕ່ຍັງມີບັນຫາອີກຢ່າງ! ສົມມຸດວ່າເຈົ້າບໍ່ຢາກເພິ່ງເຄື່ອງຄິດເລກ…</string>
+    <string name="guide_intro_40">…ແຕ່ຄືທີ່ຂ້ອຍເວົ້າເມື່ອກີ້: ເຈົ້າຄົງບໍ່ສາມາດຖືຂອງໃຫຍ່ແບບນີ້ໄປທຸກບ່ອນ ພຽງເພື່ອຄິດເລກສອງສາມຂໍ້ ແມ່ນບໍ?</string>
+    <string name="guide_intro_41">ເຈົ້າເວົ້າຖືກຈຸດພໍດີ!</string>
+    <string name="guide_intro_42">ນັ້ນແຫຼະຄືສິ່ງທີ່ໜ້າສົນໃຈທີ່ສຸດຂອງໂຊໂຣບັນ: ທັກສະ ANZAN — ຄິດເລກໃນໃຈດ້ວຍລູກຄິດໃນຈິນຕະນາການ!</string>
+    <string name="guide_intro_43">ເມື່ອດີດຈົນຄ່ອງມື, ສະໝອງຈະ “ຖ່າຍຮູບ” ລູກຄິດເກັບໄວ້ໃນຫົວ. ຕອນຄິດເລກໃນໃຈ, ເຈົ້າພຽງຈິນຕະນາການເມັດລູກຄິດເຕັ້ນລຳຢູ່ໃນຄວາມຄິດ!</string>
+    <string name="guide_intro_44">ສະນັ້ນ ຈຸດປະສົງຫຼັກທີ່ຂ້ອຍຮຽນໂຊໂຣບັນ ບໍ່ແມ່ນເພື່ອແທນເຄື່ອງຄິດເລກ, ແຕ່ຖືວ່າເປັນ “ຫ້ອງອອກກຳລັງກາຍ” ຂອງສະໝອງ!</string>
+    <string name="guide_intro_45">ຫຼາຍຄົນທີ່ຝຶກເປັນປະຈຳເຫັນວ່າຕົນເອງມີສະມາທິໄດ້ດົນຂຶ້ນ, ຈື່ຕົວເລກເປັນພາບໄດ້ດີຂຶ້ນ ແລະ ຕອບສະໜອງຕໍ່ຕົວເລກໄວຂຶ້ນຫຼາຍ.</string>
+    <string name="guide_intro_46">ຟັງແລ້ວໜ້າສົນໃຈ! ຈິນຕະນາການວ່າຄິດໃນໃຈແລ້ວ ກ່ອນອີກຝ່າຍຈະທັນເອົາເຄື່ອງຄິດເລກອອກມາ, ເທ່ຫຼາຍ! ເຮະເຮະເຮະ!</string>
+    <string name="guide_intro_47">ກະຮອກ! ສອນຂ້ອຍໃຊ້ລູກຄິດນີ້ດຽວນີ້ເລີຍ!</string>
+    <string name="guide_intro_48">ພ້ອມແລ້ວບໍ? ເສັ້ນທາງຂອງພວກເຮົາແມ່ນ: ພື້ນຖານ → ການບວກ, ການລົບ → ການຄູນ, ການຫານ → ຝຶກຄິດເລກໃນໃຈ. ເລີ່ມຈາກບົດພື້ນຖານເລີຍ!</string>
+
+    <!-- ===== Hướng dẫn: lời thoại Sóc (ກະຮອກ) – Nhím (ເໝັ້ນ), đợt 2 ===== -->
+    <!-- 1. Cơ bản -->
+    <string name="guide_basic_14_via">(ລ້າງເປັນ 0)</string>
+    <string name="guide_basic_14_target">(ຕັ້ງເລກ 8)</string>
+
+    <!-- 2. Cộng -->
+    <string name="guide_add_1">ຍິນດີຕ້ອນຮັບສູ່ການບວກ! ຕອນນີ້ມາຮຽນວິທີບວກເທິງລູກຄິດນຳກັນເດີ!</string>
+    <string name="guide_add_2">ທຳອິດ ພວກເຮົາຕັ້ງເລກທີໜຶ່ງໃສ່ລູກຄິດ, ແລ້ວບວກເລກທີສອງຕາມລຳດັບຈາກຊ້າຍໄປຂວາ (ຫຼັກສູງກ່ອນ, ຫຼັກຫົວໜ່ວຍທີຫຼັງ).</string>
+    <string name="guide_add_3">ເພື່ອໃຫ້ເຫັນພາບງ່າຍຂຶ້ນ, ມາເຮັດຕົວຢ່າງນຳກັນເດີ!</string>
+    <string name="guide_add_4">ລອງຄິດໄລ່ 21 + 13 ເບິ່ງ!</string>
+    <string name="guide_add_5">ກ່ອນອື່ນ, ພວກເຮົາຕັ້ງເລກ 21.</string>
+    <string name="guide_add_6">ຕໍ່ໄປ, ບວກເພີ່ມ 13.</string>
+    <string name="guide_add_7">ຂັ້ນທຳອິດ: ດັນເມັດລຸ່ມຂຶ້ນອີກ 1 ເມັດຢູ່ຫຼັກສິບ (+10).</string>
+    <string name="guide_add_8">ຂັ້ນຕໍ່ໄປ: ດັນເມັດລຸ່ມຂຶ້ນອີກ 3 ເມັດຢູ່ຫຼັກຫົວໜ່ວຍ (+3).</string>
+    <string name="guide_add_9">ແບບນີ້ພວກເຮົາກໍໄດ້ຜົນຂອງການຄິດໄລ່ເທົ່າກັບ 34.</string>
+    <string name="guide_add_10">ອໍ໋, ເປັນແບບນີ້ເອງ! ກໍງ່າຍຢູ່ເນາະ!</string>
+    <string name="guide_add_try_1">ງ່າຍແມ່ນບໍ່! ຖ້າຊັ້ນເຈົ້າລອງເຮັດຂໍ້ນີ້ເບິ່ງເດີ!</string>
+    <string name="guide_add_try_2">ລອງຄິດໄລ່ 32 + 11 ເບິ່ງ!</string>
+    <string name="guide_add_try_3">ກ່ອນອື່ນ, ເຈົ້າລອງຕັ້ງເລກ 32.</string>
+    <string name="guide_add_try_4">ຕໍ່ໄປບວກ 11: ດັນເມັດລຸ່ມຂຶ້ນອີກ 1 ເມັດຢູ່ຫຼັກສິບ (+10),</string>
+    <string name="guide_add_try_5">ແລ້ວດັນເມັດລຸ່ມຂຶ້ນ 1 ເມັດຢູ່ຫຼັກຫົວໜ່ວຍ (+1).</string>
+    <string name="guide_add_try_6">ຖືກຕ້ອງ! ເຈົ້າເຮັດໄດ້ດີຫຼາຍ!</string>
+    <string name="guide_add_11">ໂອ້! ຂ້ອຍສັງເກດວ່າໃນການຄິດໄລ່ນີ້, ທັງຫຼັກສິບ (2 + 1) ແລະ ຫຼັກຫົວໜ່ວຍ (1 + 3) ຍັງມີເມັດຫວ່າງພໍໃຫ້ດັນຂຶ້ນ.</string>
+    <string name="guide_add_12">ແຕ່ຖ້າຫຼັກນັ້ນບໍ່ມີເມັດລຸ່ມເຫຼືອໃຫ້ບວກເພີ່ມແລ້ວ ຈະເຮັດແນວໃດ?</string>
+    <string name="guide_add_13">ເຫະໆ! ຂ້ອຍຮູ້ຢູ່ແລ້ວວ່າເຈົ້າຈະຖາມແບບນີ້, ເລີຍກຽມຕົວຢ່າງໄວ້ໃຫ້ແລ້ວ!</string>
+    <string name="guide_add_14">ທຳອິດ, ຕັ້ງເລກ 4 ໃສ່ລູກຄິດ.</string>
+    <string name="guide_add_15">ຕໍ່ໄປຕ້ອງບວກ 3, ແຕ່ຫຼັກຫົວໜ່ວຍບໍ່ມີເມັດລຸ່ມເຫຼືອໃຫ້ດັນຂຶ້ນແລ້ວ.</string>
+    <string name="guide_add_16">ນີ້ແມ່ນເວລາທີ່ພວກເຮົາຢືມເມັດເທິງ (5), ເອີ້ນອີກຢ່າງວ່າ <b>ເພື່ອນນ້ອຍ (ເຕີມ 5)</b>:</string>
+    <string name="guide_add_little_1">ໃນ Soroban, ສອງຕົວເລກທີ່ບວກກັນໄດ້ 5 ແມ່ນ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງກັນແລະກັນ.</string>
+    <string name="guide_add_little_2">ຄູ່ເພື່ອນນ້ອຍມີ (2 - 3) ແລະ (1 - 4).</string>
+    <string name="guide_add_little_3">ໃຊ້ເມື່ອຕ້ອງການບວກ (ເລກ 1 ຫາ 4) ໃນຫຼັກໜຶ່ງ ແຕ່ <b>ເມັດລຸ່ມ</b> (ຄ່າ 1) ບໍ່ພໍໃຫ້ດັນໂດຍກົງ, ໃນຂະນະທີ່ <b>ເມັດເທິງ</b> (ຄ່າ 5) ຍັງຫວ່າງ ພ້ອມໃຊ້ຢູ່.</string>
+    <string name="guide_add_little_4">ຕອນນີ້ພວກເຮົາຈະດັນ <b>ເມັດເທິງ</b> ລົງ (+5) ແລະ ເອົາ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງເລກທີ່ຈະບວກອອກຈາກ <b>ເມັດລຸ່ມ</b>.</string>
+    <string name="guide_add_little_5">ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ກັບໄປຫາຄຳຖາມເມື່ອກີ້ນຳກັນ!</string>
+    <string name="guide_add_little_6">ຕອນນີ້ລູກຄິດມີເມັດລຸ່ມ 4 ເມັດ ແລະ ພວກເຮົາຢາກບວກເພີ່ມ 3. ເນື່ອງຈາກເມັດລຸ່ມບໍ່ພໍແລ້ວ, ພວກເຮົາຈຶ່ງເບິ່ງຂຶ້ນໄປວ່າເມັດເທິງຖືກໃຊ້ແລ້ວຫຼືຍັງ.</string>
+    <string name="guide_add_17">ກວດເບິ່ງແລ້ວເມັດເທິງຍັງບໍ່ທັນຖືກໃຊ້. ສະນັ້ນພວກເຮົາດັນເມັດເທິງລົງ (+5).</string>
+    <string name="guide_add_18">ຕໍ່ໄປແມ່ນເອົາ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງເລກທີ່ຈະບວກອອກ. ເພື່ອນນ້ອຍຂອງ 3 ແມ່ນ 2, ສະນັ້ນພວກເຮົາດັນເມັດລຸ່ມລົງ 2 ເມັດ (+3 = (+5) − 2).</string>
+    <string name="guide_add_19">ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍຂຶ້ນ, ມາເຮັດອີກຕົວຢ່າງໜຶ່ງ: 3 + 4!</string>
+    <string name="guide_add_20">ທຳອິດ, ລອງຕັ້ງເລກທີໜຶ່ງແມ່ນ 3.</string>
+    <string name="guide_add_21">ຕໍ່ໄປແມ່ນບວກ 4. ແຕ່ຫຼັກຫົວໜ່ວຍເຫຼືອເມັດລຸ່ມພຽງ 1 ເມັດ ບໍ່ພໍ, ສະນັ້ນພວກເຮົາຢືມ <b>ເມັດເທິງ</b> (5): ລອງດັນ <b>ເມັດເທິງ</b> ລົງ.</string>
+    <string name="guide_add_22">ດີຫຼາຍ! ແຕ່ເຈົ້າຈື່ໄດ້ບໍ່, ເພື່ອນນ້ອຍຂອງ 4 ແມ່ນ 1, ສະນັ້ນຕອນນີ້ພວກເຮົາເອົາ 1 ອອກຈາກເມັດລຸ່ມ (+4 = (+5) − 1).</string>
+    <string name="guide_add_23">ລອງດັນ <b>ເມັດລຸ່ມ</b> ລົງ 1 ເມັດ (−1).</string>
+    <string name="guide_add_24">ຍອດຢ້ຽມ! ຕອນນີ້ເຈົ້າຮູ້ວິທີບວກ ເມື່ອຫຼັກມີເມັດລຸ່ມບໍ່ພໍແລ້ວ!</string>
+    <string name="guide_add_25">ສະໝອງຂ້ອຍເລີ່ມມຶນໜ້ອຍໜຶ່ງແລ້ວ!</string>
+    <string name="guide_add_26">ແຕ່ວິທີນີ້ໃຊ້ໄດ້ສະເພາະເມື່ອຜົນຮັບນ້ອຍກວ່າ 10 ເທົ່ານັ້ນແມ່ນບໍ່?</string>
+    <string name="guide_add_27">ຖ້າພົບການຄິດໄລ່ທີ່ໃຫຍ່ກວ່າ ທີ່ຫຼັກດຽວແກ້ບໍ່ໄດ້ ຈະເຮັດແນວໃດ?</string>
+    <string name="guide_add_28">ຕອນນັ້ນພວກເຮົາຕ້ອງຂໍຄວາມຊ່ວຍເຫຼືອຈາກຫຼັກທາງຊ້າຍ, ຫຼື ມີຊື່ທີ່ໜ້າຮັກກວ່ານັ້ນວ່າ <b>ເພື່ອນໃຫຍ່ (ເຕີມ 10)</b>!</string>
+    <string name="guide_add_big_1">ໃນ Soroban, ສອງຕົວເລກທີ່ບວກກັນໄດ້ 10 ແມ່ນ \"<b>ເພື່ອນໃຫຍ່</b>\" ຂອງກັນແລະກັນ.</string>
+    <string name="guide_add_big_2">ຄູ່ <b>ເພື່ອນໃຫຍ່</b> ມີ (1 - 9), (2 - 8), (3 - 7), (4 - 6) ແລະ (5 - 5).</string>
+    <string name="guide_add_big_3">ເມື່ອຫຼັກປັດຈຸບັນບໍ່ມີເມັດພໍໃຫ້ດັນ (ຜົນບວກເກີນ 9), ພວກເຮົາຈຳເປັນຕ້ອງຢືມ 10 ຈາກຫຼັກທາງຊ້າຍ (ຫຼັກທີ່ສູງກວ່າຖັດໄປ).</string>
+    <string name="guide_add_big_4">ເມື່ອບວກ: ດັນເມັດຢູ່ຫຼັກທາງຊ້າຍຂຶ້ນ 1 ເມັດ (+10), ແລ້ວເອົາ \"<b>ເພື່ອນໃຫຍ່</b>\" ຂອງເລກທີ່ຈະບວກອອກຈາກຫຼັກປັດຈຸບັນ.</string>
+    <string name="guide_add_29">ຕົວຢ່າງ 9 + 6: ລູກຄິດສະແດງ 9. ຫຼັກຫົວໜ່ວຍບໍ່ມີບ່ອນພໍໃຫ້ບວກເພີ່ມ 6,</string>
+    <string name="guide_add_30">ສະນັ້ນພວກເຮົາດັນເມັດລຸ່ມຂອງຫຼັກທາງຊ້າຍ (ຫຼັກສິບ) ຂຶ້ນ 1 ເມັດ (+10).</string>
+    <string name="guide_add_31"><b>ເພື່ອນໃຫຍ່</b> ຂອງ 6 ແມ່ນ 4.</string>
+    <string name="guide_add_33">ຕໍ່ໄປເອົາເມັດ 4 ເມັດອອກຈາກຫຼັກປັດຈຸບັນ (+6 = (+10) − 4).</string>
+    <string name="guide_add_34">ຕອນນີ້ມາລອງອີກຂໍ້ໜຶ່ງເດີ!</string>
+    <string name="guide_add_35">ລູກຄິດສະແດງ 8. ລອງບວກເພີ່ມ 7 ດ້ວຍຕົວເອງ!</string>
+    <string name="guide_add_36">ສຳເລັດແລ້ວ! ເຈົ້າຮູ້ 3 ວິທີບວກພື້ນຖານແລ້ວ: ບວກໂດຍກົງ, ເຕີມ 5 (ເພື່ອນນ້ອຍ) ແລະ ເຕີມ 10 (ເພື່ອນໃຫຍ່).</string>
+
+    <!-- 3. Trừ -->
+    <string name="guide_sub_1">ຍິນດີຕ້ອນຮັບສູ່ການລົບ! ຕອນນີ້ມາຮຽນວິທີລົບເທິງລູກຄິດນຳກັນເດີ!</string>
+    <string name="guide_sub_2">ການລົບແມ່ນເຮັດກົງກັນຂ້າມກັບການບວກ: ເມື່ອຈະເອົາອອກ, ພວກເຮົາເລື່ອນເມັດອອກຫ່າງຈາກຄານ, ແລະ ຍັງເຮັດຈາກຊ້າຍໄປຂວາ (ຫຼັກສູງກ່ອນ, ຫຼັກຫົວໜ່ວຍທີຫຼັງ).</string>
+    <string name="guide_sub_3">ກົງກັນຂ້າມກັບການບວກບໍ? ຄືເມັດລຸ່ມເລື່ອນລົງ, ສ່ວນເມັດເທິງເລື່ອນຂຶ້ນ, ແມ່ນບໍ?</string>
+    <string name="guide_sub_4">ແມ່ນແລ້ວ! ເຈົ້າຫົວໄວແທ້! ເພື່ອໃຫ້ເຫັນພາບງ່າຍຂຶ້ນ, ມາເຮັດຕົວຢ່າງນຳກັນເດີ!</string>
+    <string name="guide_sub_5">ລອງຄິດໄລ່ 36 − 15 ເບິ່ງ!</string>
+    <string name="guide_sub_6">ກ່ອນອື່ນ, ພວກເຮົາຕັ້ງເລກ 36.</string>
+    <string name="guide_sub_7">ຕໍ່ໄປ, ລົບອອກ 15.</string>
+    <string name="guide_sub_8">ຂັ້ນທຳອິດ: ດັນເມັດລຸ່ມລົງ 1 ເມັດຢູ່ຫຼັກສິບ (−10).</string>
+    <string name="guide_sub_9">ຂັ້ນຕໍ່ໄປ: ເອົາ 5 ອອກຢູ່ຫຼັກຫົວໜ່ວຍ ໂດຍດັນເມັດເທິງຂຶ້ນ (−5).</string>
+    <string name="guide_sub_10">ແບບນີ້ພວກເຮົາກໍໄດ້ຜົນຂອງການຄິດໄລ່ເທົ່າກັບ 21.</string>
+    <string name="guide_sub_11">ການລົບກໍງ່າຍຄືກັບການບວກ! ທຸກຫຼັກມີເມັດໃຫ້ເອົາອອກຢູ່ແລ້ວ.</string>
+    <string name="guide_sub_12">ແຕ່ຖ້າຫຼັກມີເມັດລຸ່ມບໍ່ພໍໃຫ້ເອົາອອກ ຈະເຮັດແນວໃດ?</string>
+    <string name="guide_sub_13">ເຫະໆ! ຂ້ອຍຮູ້ຢູ່ແລ້ວວ່າເຈົ້າຈະຖາມ! ມາເບິ່ງຕົວຢ່າງ 7 − 3 ນຳກັນ!</string>
+    <string name="guide_sub_14">ທຳອິດ, ຕັ້ງເລກ 7 ໃສ່ລູກຄິດ.</string>
+    <string name="guide_sub_15">ຕໍ່ໄປຕ້ອງເອົາອອກ 3, ແຕ່ຫຼັກຫົວໜ່ວຍມີເມັດລຸ່ມພຽງ 2 ເມັດ.</string>
+    <string name="guide_sub_16">ນີ້ແມ່ນເວລາທີ່ <b>ເພື່ອນນ້ອຍ (ເຕີມ 5)</b> ອອກໂຮງອີກເທື່ອໜຶ່ງ! ຄວາມຈິງແລ້ວ, ສິ່ງທີ່ຂ້ອຍອະທິບາຍໃນບົດກ່ອນຍັງບໍ່ແມ່ນພະລັງທັງໝົດຂອງ <b>ເພື່ອນນ້ອຍ</b>!</string>
+    <string name="guide_sub_little_1">ກ່ອນຈະອະທິບາຍ, ຂໍທົບທວນບົດກ່ອນໜ້ອຍໜຶ່ງເດີ!</string>
+    <string name="guide_sub_little_2">ໃນ Soroban, ສອງຕົວເລກທີ່ບວກກັນໄດ້ 5 ແມ່ນ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງກັນແລະກັນ.</string>
+    <string name="guide_sub_little_3">ຄູ່ເພື່ອນນ້ອຍມີ (2 - 3) ແລະ (1 - 4).</string>
+    <string name="guide_sub_little_4">ເມື່ອຕ້ອງການບວກ <b>ຫຼື ລົບ</b> (ເລກ 1 ຫາ 4) ໃນຫຼັກໜຶ່ງ ແຕ່ <b>ເມັດລຸ່ມ</b> ບໍ່ພໍໃຫ້ດັນໂດຍກົງ, ພວກເຮົາຈະໃຊ້ <b>ເມັດເທິງ</b>: ເມື່ອບວກ ເມັດເທິງຕ້ອງຫວ່າງຢູ່, ເມື່ອລົບ ເມັດເທິງຕ້ອງຖືກໃຊ້ຢູ່ (ດັນລົງຕິດຄານແລ້ວ).</string>
+    <string name="guide_sub_little_5">ເມື່ອລົບ: ດັນ <b>ເມັດເທິງ</b> ຂຶ້ນ (−5) ແລະ ດັນ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງເລກທີ່ຈະລົບເພີ່ມຂຶ້ນໃນ <b>ເມັດລຸ່ມ</b>.</string>
+    <string name="guide_sub_little_6">ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍຂຶ້ນ, ກັບໄປຫາຕົວຢ່າງເມື່ອກີ້ນຳກັນ!</string>
+    <string name="guide_sub_little_7">ຕອນນີ້ລູກຄິດສະແດງ 7 (ເມັດເທິງ 1 ເມັດ ແລະ ເມັດລຸ່ມ 2 ເມັດ). ພວກເຮົາຢາກລົບອອກ 3, ແຕ່ມີເມັດລຸ່ມພຽງ 2 ເມັດ ບໍ່ພໍໃຫ້ເອົາອອກ. ສະນັ້ນພວກເຮົາເບິ່ງຂຶ້ນໄປວ່າເມັດເທິງຖືກໃຊ້ຢູ່ບໍ່.</string>
+    <string name="guide_sub_17">ກວດເບິ່ງແລ້ວ <b>ເມັດເທິງ</b> ຖືກໃຊ້ຢູ່ (ດັນລົງແລ້ວ), ສະນັ້ນພວກເຮົາດັນເມັດເທິງຂຶ້ນ (−5).</string>
+    <string name="guide_sub_18">ຕໍ່ໄປແມ່ນເພີ່ມ \"<b>ເພື່ອນນ້ອຍ</b>\" ຂອງເລກທີ່ຈະລົບ. ເພື່ອນນ້ອຍຂອງ 3 ແມ່ນ 2, ສະນັ້ນພວກເຮົາດັນເມັດລຸ່ມຂຶ້ນອີກ 2 ເມັດ (−3 = (−5) + 2).</string>
+    <string name="guide_sub_19">ນັ້ນແຫຼະ! ງ່າຍແມ່ນບໍ່?</string>
+    <string name="guide_sub_20">ອ໋າ! ຄືກັນກັບການບວກເລີຍ, ພຽງແຕ່ປ່ຽນເຄື່ອງໝາຍເທົ່ານັ້ນ!</string>
+    <string name="guide_sub_21">ເຖິງຕາເຈົ້າແລ້ວ: ລູກຄິດສະແດງ 6. ລອງລົບອອກ 2 ດ້ວຍຕົວເອງ!</string>
+    <string name="guide_sub_hint_5">ຄຳໃບ້: −2 = −5 + 3</string>
+    <string name="guide_sub_22">ຖືກຕ້ອງ! ຕອນນີ້ເຈົ້າຮູ້ວິທີລົບ ເມື່ອຫຼັກມີເມັດລຸ່ມບໍ່ພໍແລ້ວ!</string>
+    <string name="guide_sub_23">ແລ້ວ 157 − 71 ເດ? ຫຼັກສິບມີແຕ່ 5, ຈະເອົາ 7 ອອກໄດ້ແນວໃດ!</string>
+    <string name="guide_sub_24">ຕອນນັ້ນພວກເຮົາຂໍຄວາມຊ່ວຍເຫຼືອຈາກຫຼັກທາງຊ້າຍ, ກໍຄື <b>ເພື່ອນໃຫຍ່ (ເຕີມ 10)</b>!</string>
+    <string name="guide_sub_big_1">ຄືກັນກັບ <b>ເພື່ອນນ້ອຍ</b>, ພະລັງທີ່ແທ້ຈິງຂອງ <b>ເພື່ອນໃຫຍ່</b> ກຳລັງຈະຖືກເປີດເຜີຍແລ້ວ!</string>
+    <string name="guide_sub_big_2">ຖືໂອກາດນີ້ ຂໍທົບທວນບົດກ່ອນໜ້ອຍໜຶ່ງເດີ!</string>
+    <string name="guide_sub_big_3">ໃນ Soroban, ສອງຕົວເລກທີ່ບວກກັນໄດ້ 10 ແມ່ນ \"<b>ເພື່ອນໃຫຍ່</b>\" ຂອງກັນແລະກັນ.</string>
+    <string name="guide_sub_big_4">ຄູ່ <b>ເພື່ອນໃຫຍ່</b> ມີ (1 - 9), (2 - 8), (3 - 7), (4 - 6) ແລະ (5 - 5).</string>
+    <string name="guide_sub_big_5">ເມື່ອຫຼັກປັດຈຸບັນບໍ່ມີເມັດພໍໃຫ້ດັນ (ຜົນບວກເກີນ 9, ຫຼື ບໍ່ພໍໃຫ້ລົບ), ພວກເຮົາຈຳເປັນຕ້ອງຢືມ 10 ຈາກຫຼັກທາງຊ້າຍ (ຫຼັກທີ່ສູງກວ່າຖັດໄປ).</string>
+    <string name="guide_sub_big_6">ເມື່ອລົບ: ເອົາເມັດອອກ 1 ເມັດຢູ່ຫຼັກທາງຊ້າຍ, ແລ້ວບວກ \"<b>ເພື່ອນໃຫຍ່</b>\" ຂອງເລກທີ່ຈະລົບເພີ່ມໃສ່ຫຼັກປັດຈຸບັນ.</string>
+    <string name="guide_sub_big_7">ມາເລີ່ມກັບຕົວຢ່າງ 157 − 71 ເລີຍ!</string>
+    <string name="guide_sub_big_8">71 ບໍ່ມີຕົວເລກຫຼັກຮ້ອຍ (ຖືວ່າເປັນ 0), ສະນັ້ນຫຼັກຮ້ອຍຍັງຄົງເປັນ 1.</string>
+    <string name="guide_sub_big_9">ຕໍ່ໄປແມ່ນຫຼັກສິບ: 5 − 7. ຕອນນີ້ຫຼັກປັດຈຸບັນ <b>ບໍ່ມີເມັດພໍໃຫ້ລົບ</b> ແລ້ວ. ນີ້ແມ່ນເວລາທີ່ <b>ເພື່ອນໃຫຍ່</b> ອອກໂຮງ!</string>
+    <string name="guide_sub_25">ພວກເຮົາດັນເມັດລຸ່ມລົງ 1 ເມັດຢູ່ຫຼັກຮ້ອຍ (−100),</string>
+    <string name="guide_sub_26">ເພື່ອນໃຫຍ່ຂອງ 7 ແມ່ນ 3, ສະນັ້ນພວກເຮົາບວກເພີ່ມ 3 ຢູ່ຫຼັກສິບ (+30).</string>
+    <string name="guide_sub_27">ສຸດທ້າຍແມ່ນຫຼັກຫົວໜ່ວຍ: 7 − 1. ຫຼັກນີ້ມີເມັດລຸ່ມພໍ, ພຽງແຕ່ດັນເມັດລຸ່ມລົງ 1 ເມັດ (−1). ແລ້ວໆ!</string>
+    <string name="guide_sub_28">ເຈົ້າເຫັນວ່າແນວໃດ? ເຂົ້າໃຈງ່າຍບໍ່?</string>
+    <string name="guide_sub_more">ມາລອງເຮັດອີກຕົວຢ່າງໜຶ່ງເດີ!</string>
+    <string name="guide_sub_29">ລູກຄິດສະແດງ 12. ລອງລົບອອກ 4 ດ້ວຍຕົວເອງ!</string>
+    <string name="guide_sub_hint_10">ຄຳໃບ້: −4 = −10 + 6</string>
+    <string name="guide_sub_30">ຂ້ອຍເຂົ້າໃຈແລ້ວ! ການລົບກໍແມ່ນການບວກທີ່ເຮັດກັບກັນເທົ່ານັ້ນ!</string>
+    <string name="guide_sub_yes">ແມ່ນແລ້ວ!</string>
+    <string name="guide_sub_31">ຕອນນີ້ເຈົ້າຮູ້ 3 ວິທີລົບພື້ນຖານແລ້ວ: ລົບໂດຍກົງ, ເຕີມ 5 (ເພື່ອນນ້ອຍ) ແລະ ເຕີມ 10 (ເພື່ອນໃຫຍ່), ເຊິ່ງກົງກັນຂ້າມກັບການບວກທັງໝົດ.</string>
+
+    <!-- 4. Nhân -->
+    <string name="guide_mul_1">ຍິນດີຕ້ອນຮັບສູ່ການຄູນ! ມາຮຽນວິທີຄູນເທິງລູກຄິດກັນ!</string>
+    <string name="guide_mul_2">ຂ້ອຍ! ຂ້ອຍ! ຂັ້ນທຳອິດຄືເກົ່າ: ຕັ້ງເລກທີໜຶ່ງກ່ອນ, ແມ່ນບໍ?! ເຫະໆ, ຂ້ອຍຮູ້ຢູ່ແລ້ວ!</string>
+    <string name="guide_mul_3">ເຈົ້າທົບທວນບົດໄດ້ດີ! ແຕ່ມື້ນີ້ຈະຕ່າງອອກໄປໜ້ອຍໜຶ່ງ: ເວລາຄູນ ພວກເຮົາປ່ອຍລູກຄິດໃຫ້ຫວ່າງ, <b>ບໍ່ຕັ້ງໂຈດ</b>, ແຕ່ <b>ບວກສະສົມຜົນຄູນນ້ອຍແຕ່ລະອັນ</b> ໃສ່ເລີຍ.</string>
+    <string name="guide_mul_4">ໂອ້, ແລ້ວຜົນໄປຕັ້ງຢູ່ຫຼັກໃດເດ?</string>
+    <string name="guide_mul_5">ມາເບິ່ງ 34\u00A0×\u00A04 ກັນ! ທຳອິດ, ນັບຈຳນວນຫຼັກທັງໝົດ: 34 ມີ 2 ຫຼັກ, 4 ມີ 1 ຫຼັກ, ລວມເປັນ 3.</string>
+    <string name="guide_mul_6">ດັ່ງນັ້ນຜົນຄູນເລີ່ມຢູ່ <b>ຫຼັກທີ 3 ນັບຈາກຂວາ</b>.</string>
+    <string name="guide_mul_7">ການຄູນແຕ່ລະເທື່ອໄດ້ຜົນຄູນນ້ອຍ 2 ຫຼັກ. ພວກເຮົາວາງມັນໃສ່ <b>ກອບ 2 ຊ່ອງ</b> ນີ້: ຫຼັກສິບໃສ່ຊ່ອງຊ້າຍ, ຫຼັກຫົວໜ່ວຍໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul_8">ຄູນຈາກຊ້າຍໄປຂວາ: 3\u00A0×\u00A04\u00A0=\u00A012. ຕັ້ງ 1 ໃສ່ຊ່ອງຊ້າຍ ແລະ 2 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul_9">ສຳເລັດຮອບທຳອິດ! ຕອນນີ້ປະເມັດໄວ້ຄືເກົ່າ, ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016: ບວກ 1 ໃສ່ຊ່ອງຊ້າຍ ແລະ 6 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul_11">ຖືກຕ້ອງ! ເຈົ້າເຮັດໄດ້ດີຫຼາຍ!</string>
+    <string name="guide_mul_12">ອໍ໋, ເປັນແບບນີ້ເອງ! ຄູນແຕ່ລະຫຼັກແລ້ວບວກສະສົມໃສ່ກອບ!</string>
+    <string name="guide_mul_13">ແຕ່ຖ້າຜົນຄູນມີພຽງ 1 ຫຼັກ ເຊັ່ນ 2\u00A0×\u00A04\u00A0=\u00A08 ຈະໃສ່ຊ່ອງໃດ?</string>
+    <string name="guide_mul_14">ຖາມໄດ້ດີ! ມາເບິ່ງ 23\u00A0×\u00A04 ກັນ!</string>
+    <string name="guide_mul_15">ຜົນຄູນທີ່ນ້ອຍກວ່າ 10 ໃຫ້ຖືວ່າມີ 2 ຫຼັກສະເໝີ, ໂດຍມີ <b>ເລກ 0 ຢູ່ໜ້າ</b>: 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ຕັ້ງ 8 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul_17">ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ. 3\u00A0×\u00A04\u00A0=\u00A012: ບວກ 1 ໃສ່ຊ່ອງຊ້າຍ ແລະ 2 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul_18">ຍອດຢ້ຽມ! ຍ້ອນມີເລກ 0 ຢູ່ໜ້າ, ເລກ 8 ຈຶ່ງຕົກຖືກບ່ອນ.</string>
+    <string name="guide_mul_19">ອໍ໋! ເພີ່ມເລກ 0 ເຂົ້າໄປ ກໍບໍ່ເລື່ອນຫຼັກອີກແລ້ວ!</string>
+    <string name="guide_mul_20">ເຖິງຕາເຈົ້າແລ້ວ: 42\u00A0×\u00A03! ລວມ 3 ຫຼັກ ກອບຈຶ່ງເລີ່ມຢູ່ຫຼັກທີ 3. ລອງຄິດຮອບທຳອິດ (4\u00A0×\u00A03) ແລ້ວຕັ້ງໃສ່ກອບ!</string>
+    <string name="guide_mul_hint_1">ຄຳໃບ້: 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">ກອບເລື່ອນໄປຂວາ 1 ຫຼັກແລ້ວ. ລອງຄິດຮອບທີສອງ (2\u00A0×\u00A03) ແລ້ວບວກສະສົມໃສ່ລູກຄິດ!</string>
+    <string name="guide_mul_hint_2">ຄຳໃບ້: 2\u00A0×\u00A03\u00A0=\u00A006 (ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ຕັ້ງ 6 ໃສ່ຊ່ອງຂວາ)</string>
+    <string name="guide_mul_22">ເຈົ້າເກັ່ງແທ້! ການຄູນບໍ່ຍາກຄືທີ່ຂ້ອຍຄິດເລີຍ!</string>
+    <string name="guide_mul_23">ສຳເລັດແລ້ວ! ເຈົ້າຮູ້ 3 ຂັ້ນຕອນຄູນດ້ວຍເລກ 1 ຫຼັກແລ້ວ: ຫາບ່ອນເລີ່ມຈາກຈຳນວນຫຼັກທັງໝົດ, ຜົນຄູນນ້ອຍກວ່າ 10 ເພີ່ມ 0 ຢູ່ໜ້າ, ແລະ ເລື່ອນກອບໄປຂວາເພື່ອບວກສະສົມ.</string>
+
+    <!-- 5. Chia -->
+    <string name="guide_div_1">ຍິນດີຕ້ອນຮັບສູ່ການຫານ! ນີ້ແມ່ນການຄິດໄລ່ສຸດທ້າຍໃນສີ່ຢ່າງແລ້ວ, ມາພະຍາຍາມນຳກັນ!</string>
+    <string name="guide_div_2">ຂ້ອຍຮູ້ແລ້ວ! ຄືກັບການຄູນ, ປ່ອຍລູກຄິດໃຫ້ຫວ່າງ ແມ່ນບໍ?!</string>
+    <string name="guide_div_3">ເທື່ອນີ້ກົງກັນຂ້າມເດີ້! ການຫານຄືກັບ <b>ການແບ່ງເຂົ້າໜົມ</b>: ຕ້ອງມີເຂົ້າໜົມກ່ອນຈຶ່ງແບ່ງໄດ້. ພວກເຮົາຈຶ່ງ <b>ຕັ້ງຈຳນວນເຂົ້າໜົມ</b> (ຕົວຕັ້ງຫານ) ໄວ້ຫຼັກທາງຂວາ, ສ່ວນຫຼັກທາງຊ້າຍໄວ້ຂຽນ <b>ແຕ່ລະຄົນໄດ້ຈັກອັນ</b> (ຜົນຫານ).</string>
+    <string name="guide_div_4">ທຸກຮອບຂອງການຫານ, ຈື່ຄາຖາ 4 ຈັງຫວະ: <b>ຫານ – ຂຽນ – ຄູນ – ລົບ!</b></string>
+    <string name="guide_div_5">ເລີ່ມແບບງ່າຍໆ: ກະຮອກມີເຂົ້າໜົມ 8 ອັນ, ແບ່ງໃຫ້ໝູ່ 4 ຄົນເທົ່າໆກັນ. ຕັ້ງ 8 ໃສ່ຫຼັກຂວາສຸດ.</string>
+    <string name="guide_div_6">ແຕ່ລະຄົນໄດ້ 2 ອັນ! ແຕ່ຈະຂຽນເລກ 2 ໃສ່ຫຼັກໃດເດ?</string>
+    <string name="guide_div_7">ພຽງຈື່ <b>ກົດດຽວ</b>: ຜົນຫານວາງ <b>ຖອຍໄປຊ້າຍ 2 ຫຼັກ</b> ສະເໝີ, ນັບຈາກຫຼັກສຸດທ້າຍຂອງສ່ວນທີ່ກຳລັງຫານ. ລູກສອນສີແດງ (ຂຽນຜົນຫານ) ຫ່າງຈາກລູກສອນສີນ້ຳຕານ 2 ຫຼັກພໍດີສະເໝີ.</string>
+    <string name="guide_div_8"><b>ຫານ – ຂຽນ</b>: 8\u00A0÷\u00A04\u00A0=\u00A02, ຕັ້ງ 2 ໃສ່ຫຼັກລູກສອນສີແດງ.</string>
+    <string name="guide_div_9"><b>ຄູນ – ລົບ</b>: ແຈກໃຫ້ໝູ່ 4 ຄົນ ຄົນລະ 2 ອັນ, ກໍຄືແຈກໄປແລ້ວ 2\u00A0×\u00A04\u00A0=\u00A08 ອັນ. ເອົາ 8 ອອກຢູ່ຫຼັກລູກສອນສີນ້ຳຕານ.</string>
+    <string name="guide_div_10">ເຂົ້າໜົມໝົດແລ້ວ! ອ່ານຜົນຫານທາງຊ້າຍ: ແຕ່ລະຄົນໄດ້ 2 ອັນ.</string>
+    <string name="guide_div_11">ຫານ – ຂຽນ – ຄູນ – ລົບ! ງ່າຍແທ້!</string>
+    <string name="guide_div_12">ຕອນນີ້ກະຮອກມີເຂົ້າໜົມ 84 ອັນ, ຍັງແບ່ງໃຫ້ໝູ່ 4 ຄົນ. ຕັ້ງ 84 ໃສ່ 2 ຫຼັກທາງຂວາ.</string>
+    <string name="guide_div_13">ຫານຫຼັກສິບກ່ອນ. ເລກ 8 ພໍທີ່ຈະຫານດ້ວຍ 4 ແລ້ວ, ຈຶ່ງ <b>ຖອຍ 2 ຫຼັກຈາກເລກ 8</b>.</string>
+    <string name="guide_div_15"><b>ຄູນ – ລົບ</b>: 2\u00A0×\u00A04\u00A0=\u00A08, ເອົາ 8 ອອກຢູ່ຫຼັກລູກສອນສີນ້ຳຕານ.</string>
+    <string name="guide_div_16">ແລ້ວເຂົ້າໜົມທີ່ເຫຼືອ 4 ອັນເດ?</string>
+    <string name="guide_div_17">ເຮັດຄືເກົ່າ! ສ່ວນທີ່ກຳລັງຫານແມ່ນເລກ 4, ຈຶ່ງ <b>ຖອຍ 2 ຫຼັກຈາກເລກ 4</b>.</string>
+    <string name="guide_div_18"><b>ຫານ – ຂຽນ</b>: 4\u00A0÷\u00A04\u00A0=\u00A01, ຕັ້ງ 1 ໃສ່ຫຼັກລູກສອນສີແດງ.</string>
+    <string name="guide_div_19"><b>ຄູນ – ລົບ</b>: 1\u00A0×\u00A04\u00A0=\u00A04, ເອົາ 4 ອອກຢູ່ຫຼັກລູກສອນສີນ້ຳຕານ.</string>
+    <string name="guide_div_20">ຖືກຕ້ອງ! ແຕ່ລະຄົນໄດ້ 21 ອັນ.</string>
+    <string name="guide_div_21">ແຕ່ຖ້າມີເຂົ້າໜົມ 156 ອັນ ແບ່ງໃຫ້ 3 ຄົນ, ແລະ ຫຼັກທຳອິດແມ່ນພຽງ 1 ເດ? 1 ແບ່ງໃຫ້ 3 ຄົນບໍ່ໄດ້!</string>
+    <string name="guide_div_22">ຖາມໄດ້ດີ! ຕັ້ງ 156 ໃສ່ 3 ຫຼັກທາງຂວາກ່ອນ.</string>
+    <string name="guide_div_23">1 ບໍ່ພໍຫານດ້ວຍ 3, ພວກເຮົາຈຶ່ງ <b>ເອົາຫຼັກຕໍ່ໄປມາຕື່ມ</b> ເປັນ 15. ຕອນນີ້ຫຼັກສຸດທ້າຍຂອງສ່ວນທີ່ກຳລັງຫານແມ່ນເລກ 5, ຈຶ່ງ <b>ຖອຍ 2 ຫຼັກຈາກເລກ 5</b>.</string>
+    <string name="guide_div_24"><b>ຫານ – ຂຽນ</b>: 15\u00A0÷\u00A03\u00A0=\u00A05, ຕັ້ງ 5 ໃສ່ຫຼັກລູກສອນສີແດງ.</string>
+    <string name="guide_div_25"><b>ຄູນ – ລົບ</b>: 5\u00A0×\u00A03\u00A0=\u00A015, ເອົາ 15 ອອກ.</string>
+    <string name="guide_div_26">ຂ້ອຍເອງ! ຍັງເຫຼືອເລກ 6: 6 ຫານດ້ວຍ 3 ໄດ້ເລີຍ, ຖອຍ 2 ຫຼັກຈາກເລກ 6!</string>
+    <string name="guide_div_27">ຖືກຕ້ອງ! <b>ຫານ – ຂຽນ</b>: 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>ຄູນ – ລົບ</b>: 2\u00A0×\u00A03\u00A0=\u00A06, ເອົາ 6 ອອກ.</string>
+    <string name="guide_div_29">ຍອດຢ້ຽມ! ແຕ່ລະຄົນໄດ້ 52 ອັນ.</string>
+    <string name="guide_div_30">ເຄັດລັບນ້ອຍໆ: ຫຼັງຈາກລົບແຕ່ລະເທື່ອ, <b>ສ່ວນທີ່ເຫຼືອຕ້ອງນ້ອຍກວ່າຕົວຫານ</b>. ຖ້າຍັງໃຫຍ່ກວ່າ ຫຼື ເທົ່າກັນ ແປວ່າເຮົາຄາດຜົນຫານນ້ອຍໄປ!</string>
+    <string name="guide_div_31">ເຖິງຕາເຈົ້າແລ້ວ: 741\u00A0÷\u00A03! ຕັ້ງ 741 ໃສ່ 3 ຫຼັກທາງຂວາ, ແລ້ວເຮັດຕາມຄາຖາດ້ວຍຕົວເອງ!</string>
+    <string name="guide_div_est"><b>ຫານ – ຂຽນ</b>: %s</string>
+    <string name="guide_div_back"><b>ຄູນ – ລົບ</b>: %s</string>
+    <string name="guide_div_hint_1">ຄຳໃບ້: 7 ຫານດ້ວຍ 3 ໄດ້, ຖອຍ 2 ຫຼັກຈາກເລກ 7; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">ຄຳໃບ້: 2\u00A0×\u00A03\u00A0=\u00A06, ເອົາ 6 ອອກ (ເຫຼືອ 1, ນ້ອຍກວ່າ 3 ແມ່ນຖືກ)</string>
+    <string name="guide_div_hint_3">ຄຳໃບ້: 1 ບໍ່ພໍ, ເອົາເລກ 4 ມາຕື່ມເປັນ 14, ຖອຍ 2 ຫຼັກຈາກເລກ 4; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">ຄຳໃບ້: 4\u00A0×\u00A03\u00A0=\u00A012, ເອົາ 12 ອອກຈາກ 14 (ເຫຼືອ 2)</string>
+    <string name="guide_div_hint_5">ຄຳໃບ້: 2 ບໍ່ພໍ, ເອົາເລກ 1 ມາຕື່ມເປັນ 21, ຖອຍ 2 ຫຼັກຈາກເລກ 1; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">ຄຳໃບ້: 7\u00A0×\u00A03\u00A0=\u00A021, ເອົາ 21 ອອກ</string>
+    <string name="guide_div_32">ເຈົ້າເກັ່ງແທ້! ແບ່ງເຂົ້າໜົມແບບນີ້ ຂ້ອຍເຮັດໄດ້ໝົດມື້ເລີຍ!</string>
+    <string name="guide_div_33">ສຳເລັດແລ້ວ! ຈື່ໄວ້ນະ: <b>ຫານ – ຂຽນ – ຄູນ – ລົບ</b>, ແລະ ຜົນຫານ <b>ຖອຍ 2 ຫຼັກ</b> ສະເໝີ ຈາກຫຼັກສຸດທ້າຍຂອງສ່ວນທີ່ກຳລັງຫານ.</string>
+
+    <!-- 6. Nhân 2 chữ số -->
+    <string name="guide_mul2_1">ຍິນດີຕ້ອນຮັບກັບມາສູ່ການຄູນ! ມື້ນີ້ມາລອງຄູນດ້ວຍເລກ 2 ຫຼັກກັນ!</string>
+    <string name="guide_mul2_2">ສອງຫຼັກບໍ? ຄືຕ້ອງຕັ້ງຜົນຄູນນ້ອຍຫຼາຍຂຶ້ນ ແມ່ນບໍ?</string>
+    <string name="guide_mul2_3">ແມ່ນແລ້ວ! ແຕ່ວິທີເຮັດຍັງຄືເກົ່າ: ປ່ອຍລູກຄິດໃຫ້ຫວ່າງ, ຄູນແຕ່ລະຄູ່ຫຼັກ ແລ້ວ <b>ບວກສະສົມໃສ່ກອບ 2 ຊ່ອງ</b>.</string>
+    <string name="guide_mul2_4">ມາຄິດ 23\u00A0×\u00A012 ກັນ! ນັບຈຳນວນຫຼັກທັງໝົດ: 23 ມີ 2 ຫຼັກ, 12 ມີ 2 ຫຼັກ, ລວມເປັນ 4.</string>
+    <string name="guide_mul2_5">ດັ່ງນັ້ນຜົນຄູນເລີ່ມຢູ່ <b>ຫຼັກທີ 4 ນັບຈາກຂວາ</b>.</string>
+    <string name="guide_mul2_6"><b>ຮອບ 1</b>: ເອົາເລກ 2 ຂອງ 23 ໄປຄູນກັບແຕ່ລະຫຼັກຂອງ 12 ຕາມລຳດັບ (1 ແລ້ວ 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002: ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ຕັ້ງ 2 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul2_8">ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ. 2\u00A0×\u00A02\u00A0=\u00A004: ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ຕັ້ງ 4 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul2_9">ຮອບ 2 ເອົາເລກ 3 ແລ້ວກອບໄປຢູ່ໃສ? ກັບໄປຫຼັກທີ 4 ອີກບໍ?</string>
+    <string name="guide_mul2_10">ບໍ່ແມ່ນ! ເລກ 3 ຢູ່ຖັດຈາກເລກ 2 ໄປໜຶ່ງຫຼັກ, ດັ່ງນັ້ນ <b>ຮອບ 2 ເລີ່ມເລື່ອນໄປຂວາ 1 ຫຼັກ</b> ທຽບກັບຮອບ 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003: ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ບວກ 3 ໃສ່ຊ່ອງຂວາ (4\u00A0+\u00A03: ໃຊ້ເພື່ອນນ້ອຍ, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ. 3\u00A0×\u00A02\u00A0=\u00A006: ປະ 0 ໄວ້ຊ່ອງຊ້າຍ, ຕັ້ງ 6 ໃສ່ຊ່ອງຂວາ.</string>
+    <string name="guide_mul2_13">ຖືກຕ້ອງ! ເຈົ້າເຮັດໄດ້ດີຫຼາຍ!</string>
+    <string name="guide_mul2_14">ອໍ໋, ເປັນແບບນີ້ເອງ! ແຕ່ລະຮອບເລື່ອນໄປຂວາ 1 ຫຼັກ, ສ່ວນຜົນຄູນນ້ອຍກໍບວກສະສົມກັນເອງ!</string>
+    <string name="guide_mul2_15">ເຖິງຕາເຈົ້າແລ້ວ: 32\u00A0×\u00A013! ລວມ 4 ຫຼັກ ກອບຈຶ່ງເລີ່ມຢູ່ຫຼັກທີ 4.</string>
+    <string name="guide_mul2_add">ຄິດ <b>%s</b> ແລ້ວບວກສະສົມໃສ່ກອບ!</string>
+    <string name="guide_mul2_hint_1">ຄຳໃບ້: 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">ຄຳໃບ້: 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">ຄຳໃບ້: 2\u00A0×\u00A01\u00A0=\u00A002 (ຊ່ອງຂວາເປັນ 9 ຢູ່, ບວກ 2 ຕ້ອງໃຊ້ເພື່ອນໃຫຍ່)</string>
+    <string name="guide_mul2_hint_4">ຄຳໃບ້: 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">ເຈົ້າເກັ່ງແທ້! ຄູນເລກ 2 ຫຼັກກໍບໍ່ຍາກຄືທີ່ຂ້ອຍຄິດເລີຍ!</string>
+    <string name="guide_mul2_17">ສຳເລັດແລ້ວ! ຈື່ໄວ້ນະ: ແຕ່ລະຄູ່ຫຼັກໃຫ້ຜົນຄູນນ້ອຍໜຶ່ງອັນ, ແລະ ເມື່ອໄປຫຼັກຕໍ່ໄປຂອງເລກທີໜຶ່ງ ກອບຈະເລື່ອນໄປຂວາ 1 ຫຼັກ.</string>
+
+    <!-- 7. Chia 2 chữ số -->
+    <string name="guide_div2_1">ຍິນດີຕ້ອນຮັບກັບມາສູ່ການຫານ! ມື້ນີ້ມາລອງຫານດ້ວຍເລກ 2 ຫຼັກກັນ!</string>
+    <string name="guide_div2_2">ສອງຫຼັກບໍ? ຍັງເປັນ ຫານ – ຂຽນ – ຄູນ – ລົບ ຢູ່ບໍ?</string>
+    <string name="guide_div2_3">ຍັງແມ່ນຄາຖາເກົ່າ! ພຽງແຕ່ຕ່າງກັນ <b>3 ຈຸດນ້ອຍໆ</b>, ມາເບິ່ງເທື່ອລະຈຸດກັນ.</string>
+    <string name="guide_div2_4">ສົມມຸດວ່າກະຮອກມີເຂົ້າໜົມ 768 ອັນ ຈະບັນຈຸໃສ່ກັບ, ກັບລະ 32 ອັນ. ຈະໄດ້ຈັກກັບ? ກ່ອນອື່ນ ຕັ້ງ 768 ໃສ່ 3 ຫຼັກທາງຂວາ.</string>
+    <string name="guide_div2_5">7 ອັນ ຍັງບໍ່ພໍໜຶ່ງກັບ 32 ອັນ!</string>
+    <string name="guide_div2_6">ແມ່ນແລ້ວ, ພວກເຮົາຈຶ່ງເອົາຫຼັກຕໍ່ໄປມາຕື່ມ ເປັນ 76.</string>
+    <string name="guide_div2_7">ນີ້ແມ່ນ <b>ຈຸດຕ່າງທີໜຶ່ງ</b>: ຕົວຫານມີ 2 ຫຼັກ, ຜົນຫານຈຶ່ງ <b>ຖອຍ 3 ຫຼັກ</b> (ແທນທີ່ຈະເປັນ 2) ນັບຈາກຫຼັກສຸດທ້າຍຂອງສ່ວນທີ່ກຳລັງຫານ, ກໍຄືເລກ 6. ເປັນຫຍັງຈຶ່ງແມ່ນ 3 ຫຼັກ? ອີກບໍ່ດົນເຈົ້າຈະເຫັນເອງ!</string>
+    <string name="guide_div2_8">76 ຫານດ້ວຍ 32… ແຄ່ຄິດກໍມຶນຫົວແລ້ວ…!</string>
+    <string name="guide_div2_9"><b>ຈຸດຕ່າງທີສອງ</b>: ບໍ່ຕ້ອງຫານທັງໝົດ! ພຽງ <b>ເບິ່ງຫຼັກທຳອິດ</b> ຂອງແຕ່ລະຝ່າຍ: 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>ຫານ – ຂຽນ</b>: ຕັ້ງ 2 ໃສ່ຫຼັກລູກສອນສີແດງ.</string>
+    <string name="guide_div2_11">ແລ້ວ ຄູນ – ລົບ ເດ? ຂ້ອຍຄິດ 2\u00A0×\u00A032 ໃນໃຈບໍ່ໄຫວ!</string>
+    <string name="guide_div2_12"><b>ຈຸດຕ່າງທີສາມ</b>: ບໍ່ຕ້ອງຄິດທັງໝົດ! ຄູນກັບ <b>ແຕ່ລະຫຼັກ</b> ຂອງ 32, ແລ້ວລົບດ້ວຍ <b>ກອບ 2 ຊ່ອງ</b> ຄືບົດການຄູນ. ກອບເລີ່ມຕິດກັບຜົນຫານທາງຂວາ.</string>
+    <string name="guide_div2_13"><b>ຄູນ – ລົບ</b>: 2\u00A0×\u00A03\u00A0=\u00A006, ລົບຢູ່ກອບ: ຊ່ອງຊ້າຍ 0, ຊ່ອງຂວາ 6.</string>
+    <string name="guide_div2_14"><b>ຄູນ – ລົບ</b>: ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ. 2\u00A0×\u00A02\u00A0=\u00A004, ລົບ 04.</string>
+    <string name="guide_div2_15">ອໍ໋! ຂ້ອຍເຂົ້າໃຈແລ້ວວ່າເປັນຫຍັງຕ້ອງຖອຍ 3 ຫຼັກ! ກອບເລື່ອນ 2 ຮອບ (ເພາະ 32 ມີ 2 ຫຼັກ) ກໍຮອດເລກ 6 ພໍດີ!</string>
+    <string name="guide_div2_16">ຖືກຕ້ອງ! ຫານດ້ວຍເລກ 1 ຫຼັກ ກອບເລື່ອນພຽງ 1 ຮອບ, ຈຶ່ງຖອຍ 2 ຫຼັກ. ຕົວຫານມີຫຼັກເພີ່ມ 1 ກໍຖອຍເພີ່ມ 1 ຫຼັກ.</string>
+    <string name="guide_div2_17">76 ລົບແລ້ວເຫຼືອ 12, ນ້ອຍກວ່າ 32 ແມ່ນຖືກ. ຈື່ເຄັດລັບກວດຈາກບົດກ່ອນໄດ້ບໍ?</string>
+    <string name="guide_div2_18">ຂ້ອຍເອງ! 12 ຍັງບໍ່ພໍໜຶ່ງກັບ, ເອົາເລກ 8 ມາຕື່ມເປັນ 128, ຖອຍ 3 ຫຼັກຈາກເລກ 8. ເບິ່ງຫຼັກທຳອິດ: 12\u00A0÷\u00A03\u00A0=\u00A04!</string>
+    <string name="guide_div2_19">ຖືກຕ້ອງ! <b>ຫານ – ຂຽນ</b>: ຕັ້ງ 4 ໃສ່ຫຼັກລູກສອນສີແດງ.</string>
+    <string name="guide_div2_20"><b>ຄູນ – ລົບ</b>: 4\u00A0×\u00A03\u00A0=\u00A012, ລົບຢູ່ກອບ.</string>
+    <string name="guide_div2_21"><b>ຄູນ – ລົບ</b>: ກອບເລື່ອນໄປຂວາ. 4\u00A0×\u00A02\u00A0=\u00A008, ລົບ 08.</string>
+    <string name="guide_div2_22">ເຂົ້າໜົມໝົດແລ້ວ! ອ່ານຜົນຫານທາງຊ້າຍ: 24 ກັບ.</string>
+    <string name="guide_div2_23">ຖ້າເບິ່ງແຕ່ຫຼັກທຳອິດ ຈະມີເທື່ອໃດທີ່ຄາດຜິດບໍ?</string>
+    <string name="guide_div2_24">ມີ, ແຕ່ <b>ຄາດເກີນໄດ້ຢ່າງດຽວ, ບໍ່ເຄີຍຄາດຂາດ</b>. ມາເບິ່ງ 116\u00A0÷\u00A029 ກັນ. ຕັ້ງ 116 ໃສ່ 3 ຫຼັກທາງຂວາ.</string>
+    <string name="guide_div2_25">11 ຍັງບໍ່ພໍໜຶ່ງກັບ 29 ອັນ, ເອົາ 116, ຖອຍ 3 ຫຼັກຈາກເລກ 6. ເບິ່ງຫຼັກທຳອິດ: 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>ຫານ – ຂຽນ</b>: ຕັ້ງ 5.</string>
+    <string name="guide_div2_27"><b>ຄູນ – ລົບ</b>: 5\u00A0×\u00A02\u00A0=\u00A010, ລົບຢູ່ກອບ.</string>
+    <string name="guide_div2_28"><b>ຄູນ – ລົບ</b>: ກອບເລື່ອນໄປຂວາ. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">ເອ໊! ກອບເຫຼືອພຽງ 16, ບໍ່ພໍໃຫ້ລົບ 45!</string>
+    <string name="guide_div2_30">ບໍ່ຕ້ອງຫ່ວງ! ນັ້ນແມ່ນສັນຍານວ່າເຮົາ <b>ຄາດເກີນ</b>. ໃຊ້ທ່າ <b>ຄືນຜົນຫານ</b>: ຫຼຸດຜົນຫານລົງ 1 (5 ເປັນ 4)…</string>
+    <string name="guide_div2_31">…ແລ້ວຄືນສ່ວນທີ່ລົບເກີນໃຫ້ກັບນັ້ນ: 1\u00A0×\u00A02\u00A0=\u00A002, ບວກຄືນໃສ່ກອບທຳອິດ: ຊ່ອງຂວາເພີ່ມ 2.</string>
+    <string name="guide_div2_32"><b>ຄູນ – ລົບ</b>: ຕອນນີ້ຄູນກັບຜົນຫານໃໝ່: 4\u00A0×\u00A09\u00A0=\u00A036, ລົບ 36.</string>
+    <string name="guide_div2_33">ຍອດຢ້ຽມ! 116\u00A0÷\u00A029\u00A0=\u00A04 ກັບ. ແກ້ໄຂເທິງເມັດໄດ້ເລີຍ, ບໍ່ຕ້ອງເລີ່ມໃໝ່!</string>
+    <string name="guide_div2_34">ເຄັດລັບນ້ອຍໆ: ຕົວຫານທີ່ລົງທ້າຍດ້ວຍ <b>7, 8, 9</b> (ເຊັ່ນ 29, 38) ມັກເຮັດໃຫ້ຄາດເກີນ, ລະວັງໄວ້ເດີ້!</string>
+    <string name="guide_div2_35">ເຖິງຕາເຈົ້າແລ້ວ: 672\u00A0÷\u00A021! ຕັ້ງ 672 ໃສ່ 3 ຫຼັກທາງຂວາ.</string>
+    <string name="guide_div2_hint_1">ຄຳໃບ້: 67 ພໍຫານ, ຖອຍ 3 ຫຼັກຈາກເລກ 7; ເບິ່ງຫຼັກທຳອິດ: 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">ຄຳໃບ້: 3\u00A0×\u00A02\u00A0=\u00A006, ລົບ 06 ຢູ່ກອບທີ່ຕິດກັບຜົນຫານທາງຂວາ</string>
+    <string name="guide_div2_hint_3">ຄຳໃບ້: ກອບເລື່ອນໄປຂວາ 1 ຫຼັກ; 3\u00A0×\u00A01\u00A0=\u00A003, ລົບ 03 (ເຫຼືອ 42)</string>
+    <string name="guide_div2_hint_4">ຄຳໃບ້: 4 ບໍ່ພໍ, ເອົາ 42, ຖອຍ 3 ຫຼັກຈາກເລກ 2; ເບິ່ງຫຼັກທຳອິດ: 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">ຄຳໃບ້: 2\u00A0×\u00A02\u00A0=\u00A004, ລົບ 04 ຢູ່ກອບທີ່ຕິດກັບຜົນຫານທາງຂວາ</string>
+    <string name="guide_div2_hint_6">ຄຳໃບ້: ກອບເລື່ອນໄປຂວາ; 2\u00A0×\u00A01\u00A0=\u00A002, ລົບ 02</string>
+    <string name="guide_div2_36">ເຈົ້າເກັ່ງແທ້! ບັນຈຸເຂົ້າໜົມໃສ່ກັບແບບນີ້ ຂ້ອຍກໍເຮັດໄດ້!</string>
+    <string name="guide_div2_37">ສຳເລັດແລ້ວ! ຈື່ 3 ຢ່າງ: <b>ຖອຍ 3 ຫຼັກ</b>; <b>ເບິ່ງຫຼັກທຳອິດເພື່ອຄາດ</b>; <b>ລົບບໍ່ພໍກໍຄືນຜົນຫານ</b>.</string>
+</resources>

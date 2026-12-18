@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Trang Luyện tập (ModeFragment): chọn chế độ chơi bằng 4 thẻ. Bấm một thẻ là sang trang cấp độ
+     (LevelFragment2), nơi chọn phép tính và độ khó. Kiểu thẻ giống trang Game cho đồng bộ -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1ECDF">
+
+    <!-- Thanh trên: tên trang + nút Đóng về trang chủ -->
+    <include
+        layout="@layout/layout_sub_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- 4 thẻ dùng chung item_mode_card; id của include là id của thẻ -->
+            <include
+                android:id="@+id/btn_mode_speed"
+                layout="@layout/item_mode_card" />
+
+            <include
+                android:id="@+id/btn_mode_time"
+                layout="@layout/item_mode_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" />
+
+            <include
+                android:id="@+id/btn_mode_streak"
+                layout="@layout/item_mode_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" />
+
+            <include
+                android:id="@+id/btn_mode_custom"
+                layout="@layout/item_mode_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

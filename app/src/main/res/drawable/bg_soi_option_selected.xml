@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soi Bàn Tính: thẻ cách chơi đang chọn, viền xanh lá đậm -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFBF0" />
+    <stroke
+        android:width="3dp"
+        android:color="#6B8E3D" />
+    <corners android:radius="18dp" />
+</shape>

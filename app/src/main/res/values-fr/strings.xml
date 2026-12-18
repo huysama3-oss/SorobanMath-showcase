@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Pháp của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">OK</string>
+    <string name="close">Fermer</string>
+    <string name="save">Enregistrer</string>
+    <string name="on">Activé</string>
+    <string name="off">Désactivé</string>
+    <string name="time">Temps</string>
+    <string name="correct_answers">Correct</string>
+    <string name="question_count">Questions</string>
+
+    <plurals name="questions">
+        <item quantity="one">%d question</item>
+        <item quantity="many">%d questions</item>
+        <item quantity="other">%d questions</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="many">%d minutes</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="chain_length">Nombres</string>
+    <plurals name="chain_numbers">
+        <item quantity="one">%d nombre</item>
+        <item quantity="many">%d nombres</item>
+        <item quantity="other">%d nombres</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="one">%d chiffre</item>
+        <item quantity="many">%d chiffres</item>
+        <item quantity="other">%d chiffres</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">Mélange</string>
+    <string name="op_add">Addition</string>
+    <string name="op_sub">Soustraction</string>
+    <string name="op_mul">Multiplication</string>
+    <string name="op_div">Division</string>
+    <string name="op_mitori">Calcul en chaîne</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">Débutant</string>
+    <string name="level_elementary">Facile</string>
+    <string name="level_intermediate">Moyen</string>
+    <string name="level_advanced">Avancé</string>
+    <string name="level_difficulty">Difficulté :</string>
+    <string name="level_abacus_on_hint">Désactivé : réponds avec le pavé numérique</string>
+    <string name="level_custom">Personnalisé</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">Perso %1$d×%2$d</string>
+    <string name="level_custom_div_short">Perso %1$d:%2$d</string>
+    <string name="level_custom_chain">Perso %1$d chiffres</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">Compétence</string>
+    <string name="skill_all">Toutes les compétences</string>
+    <string name="skill_direct">Direct</string>
+    <string name="skill_small">Petits amis</string>
+    <string name="skill_big">Grands amis</string>
+    <string name="skill_combo">Grands + petits amis</string>
+    <string name="skill_mul_1">Produits à 2 chiffres</string>
+    <string name="skill_mul_2">Avec produits 06</string>
+    <string name="skill_mul_3">Facteur avec 0</string>
+    <string name="skill_div_1">Quotient juste du premier coup</string>
+    <string name="skill_div_2">Quotient avec 0</string>
+    <string name="skill_div_3">Corriger le quotient de 1</string>
+    <string name="skill_div_4">Corriger le quotient de 2+</string>
+    <string name="level_div_3">Diviseur à 2 chiffres</string>
+    <string name="level_div_4">Corriger le quotient</string>
+    <string name="mixed_ops_need_one">Choisissez au moins une opération</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>Produit partiel à 2 chiffres</item>
+        <item>Produit partiel à 1 chiffre (06)</item>
+        <item>0 au milieu (sauter une tige)</item>
+        <item>Quotient juste du premier coup</item>
+        <item>Reporter le reste</item>
+        <item>Chiffre 0 au quotient</item>
+        <item>Baisser le quotient</item>
+        <item>Monter le quotient</item>
+        <item>Corriger le quotient de 2+</item>
+        <item>Division avec reste</item>
+        <item>0 à la fin d’un facteur</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">Avec reste</string>
+    <string name="worksheet_answer_remainder">%1$s reste %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">Vitesse</string>
+    <string name="mode_time">Chrono</string>
+    <string name="mode_streak">Série</string>
+    <string name="mode_custom">Personnalisé</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="one">à quelle vitesse finir %d question</item>
+        <item quantity="many">à quelle vitesse finir %d questions</item>
+        <item quantity="other">à quelle vitesse finir %d questions</item>
+    </plurals>
+    <string name="mode_desc_minutes">combien de questions en %d min</string>
+    <string name="mode_desc_streak">combien de bonnes réponses d’affilée, le chrono repart à chaque question</string>
+    <string name="mode_desc_custom">choisis toi-même le nombre de questions ou de minutes</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">Imprimer</string>
+    <string name="menu_guide">Guide</string>
+    <string name="menu_settings">Réglages</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">Quitter l’appli ?</string>
+    <string name="exit_message">Veux-tu vraiment quitter ?</string>
+    <string name="exit_stay">Rester</string>
+    <string name="exit_confirm">Quitter</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">Premier nombre</string>
+    <string name="second_number">Second nombre</string>
+    <string name="dividend">Dividende</string>
+    <string name="divisor">Diviseur</string>
+    <string name="digit_count">Chiffres</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">Imprimer une fiche</string>
+    <string name="print_operator">Opération</string>
+    <string name="print_level">Niveau</string>
+    <string name="print_writing">Disposition</string>
+    <string name="print_horizontal">En ligne</string>
+    <string name="print_vertical">En colonne</string>
+    <string name="print_layout">Orientation</string>
+    <string name="print_portrait">Portrait</string>
+    <string name="print_landscape">Paysage</string>
+    <string name="print_paper">Format du papier</string>
+    <string name="print_font_size">Taille du texte</string>
+    <string name="print_with_answers">Ajouter le corrigé</string>
+    <string name="print_preview">Aperçu</string>
+    <string name="print_export">Exporter en PDF</string>
+    <string-array name="print_size_names">
+        <item>Petit</item>
+        <item>Moyen</item>
+        <item>Grand</item>
+        <item>Très grand</item>
+    </string-array>
+    <string name="print_saved">Fiche enregistrée</string>
+    <string name="print_save_failed">Impossible d’enregistrer le PDF</string>
+    <string name="print_no_viewer">Aucune appli pour ouvrir les PDF</string>
+    <string name="print_file_name">Fiche_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">Pince ou touche deux fois pour zoomer</string>
+    <string name="preview_regenerate">Autre série</string>
+    <string name="preview_download">Télécharger</string>
+    <string name="preview_failed">Impossible de créer l’aperçu</string>
+    <plurals name="preview_title_pages">
+        <item quantity="one">Aperçu (%d page)</item>
+        <item quantity="many">Aperçu (%d pages)</item>
+        <item quantity="other">Aperçu (%d pages)</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">FICHE SOROBAN</string>
+    <string name="worksheet_info">Opération : %1$s   •   Niveau : %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">Personnalisé (%1$d et %2$d chiffres)</string>
+    <string name="worksheet_level_custom_div">Personnalisé (dividende à %1$d chiffres, diviseur à %2$d chiffres)</string>
+    <string name="worksheet_level_custom_chain">Personnalisé (nombres à %1$d chiffres)</string>
+    <string name="worksheet_name">Nom :</string>
+    <string name="worksheet_date">Date :</string>
+    <string name="worksheet_time">Temps :</string>
+    <string name="worksheet_score">Note :</string>
+    <string name="worksheet_answers">CORRIGÉ</string>
+    <string name="worksheet_page">Page %1$d/%2$d</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">PENDANT LE JEU</string>
+    <string name="settings_game_sound">Sons du jeu</string>
+    <string name="settings_game_sound_desc">Bonne/mauvaise réponse, fin de série et mini-jeux</string>
+    <string name="settings_tap_sound">Sons de touche</string>
+    <string name="settings_tap_sound_desc">Clics des boutons et perles du boulier</string>
+    <string name="settings_vibrate">Vibrer au toucher</string>
+    <string name="settings_vibrate_desc">Légère vibration à chaque touche du pavé</string>
+    <string name="settings_screen_on">Garder l’écran allumé</string>
+    <string name="settings_screen_on_desc">L’écran ne s’éteint pas pendant une partie</string>
+    <string name="settings_section_language">LANGUE</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_section_format">FORMAT</string>
+    <string name="settings_format_hint">Touche une case pour changer l’affichage</string>
+    <string name="settings_version">Soroban Math · version %s</string>
+    <string name="settings_saved">Réglages enregistrés</string>
+    <string name="settings_section_about">À PROPOS</string>
+    <string name="settings_author">Auteur</string>
+    <string name="settings_designer">Graphisme</string>
+    <string name="settings_contact">Contact</string>
+    <string name="feedback_subject">Avis sur Soroban Math</string>
+    <string name="no_email_app">Aucune appli de messagerie trouvée</string>
+    <string-array name="format_labels">
+        <item>Décimale</item>
+        <item>Date</item>
+        <item>Heure</item>
+        <item>Multiplier</item>
+        <item>Diviser</item>
+        <item>Vrai / Faux</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">Retour</string>
+    <string name="guide_next">Suivant</string>
+    <string name="guide_done">Terminé</string>
+    <string name="guide_show_me">Voir l\'exemple</string>
+    <string name="guide_try">Déplace les boules du boulier ↑</string>
+    <string name="guide_correct">✓ Bravo ! Touche › pour continuer</string>
+    <string name="guide_basic_title">Les bases</string>
+    <string name="guide_basic_desc">Les parties du boulier et comment poser un nombre</string>
+    <string name="guide_add_desc">Directe, Petit Compagnon (complément à 5), Grand Compagnon (complément à 10)</string>
+    <string name="guide_sub_desc">Enlever des boules, l\'inverse de l\'addition</string>
+    <string name="guide_mul_desc">Multiplier chiffre par chiffre et cumuler dans le cadre à 2 cases</string>
+    <string name="guide_div_desc">Partager des bonbons avec la formule Diviser – Écrire – Multiplier – Retirer</string>
+    <string name="guide_mul2_title">Multiplier par 2 chiffres</string>
+    <string name="guide_mul2_desc">À chaque tour, une tige vers la droite, les produits s\'additionnent</string>
+    <string name="guide_div2_title">Diviser par 2 chiffres</string>
+    <string name="guide_div2_desc">Bonbons en boîtes : 3 tiges en arrière, premier chiffre, quotient rendu</string>
+    <string name="guide_hand_thumb">Pouce</string>
+    <string name="guide_hand_thumb_job">Monte les boules du bas</string>
+    <string name="guide_hand_index">Index</string>
+    <string name="guide_hand_index_job">Descend les boules du bas\nDéplace la boule du haut</string>
+    <string name="guide_basics_1">Bienvenue dans le monde du Soroban ! Ici, nous allons découvrir ensemble les bases et le nom de chaque partie du boulier !</string>
+    <string name="guide_basics_2">Pourquoi apprendre des noms pour un boulier ? Ce n\'est qu\'un cadre en bois avec quelques boules !</string>
+    <string name="guide_basics_3">C\'est justement parce qu\'il est simple que chaque partie a son rôle. La bordure en bois tout autour, c\'est le <b>cadre</b> : il sert juste à tout maintenir en place.</string>
+    <string name="guide_basics_4">La pièce de bois qui traverse le milieu et sépare le boulier en deux étages, c\'est la <b>barre</b>. C\'est la partie la plus importante !</string>
+    <string name="guide_basics_5">La règle d\'or : <b>seules les boules qui touchent la barre comptent</b>. Les boules éloignées de la barre se reposent et ne valent rien.</string>
+    <string name="guide_basics_6">Comme au foot ? Seuls les joueurs sur le terrain jouent, pas ceux sur le banc ?</string>
+    <string name="guide_basics_7">Exactement ! Pour l\'instant, aucune boule ne touche la barre, donc le boulier affiche 0.</string>
+    <string name="guide_basics_8">Chaque bâton vertical sur lequel glissent les boules est une <b>tige</b>. Chaque tige contient exactement un chiffre, de 0 à 9.</string>
+    <string name="guide_basics_9">Sous la barre, il y a 4 boules : les <b>boules du bas</b>. Chaque boule du bas qui touche la barre vaut 1.</string>
+    <string name="guide_basics_11">Monte 3 boules du bas jusqu\'à la barre pour poser le nombre 3.</string>
+    <string name="guide_basics_12">Ramener le boulier à 0, c\'est <b>effacer le boulier</b> : il suffit d\'éloigner toutes les boules de la barre.</string>
+    <string name="guide_basics_14">Au-dessus de la barre, il n\'y a qu\'une boule : la <b>boule du haut</b>. À elle seule, elle vaut 5.</string>
+    <string name="guide_basics_15">Une seule boule qui vaut autant que 5 boules du bas ? Pourquoi ne pas mettre 9 boules du bas sur la tige, ce serait plus facile à compter ?</string>
+    <string name="guide_basics_16">Parce qu\'avec 9 boules, tes yeux devraient les compter une par une, alors qu\'1 boule du haut et quelques boules du bas se lisent d\'un coup d\'œil. Comme ça, chaque tige n\'a besoin que de 5 boules et affiche quand même tous les nombres de 0 à 9 !</string>
+    <string name="guide_basics_17">Descends la boule du haut jusqu\'à la barre pour poser le nombre 5.</string>
+    <string name="guide_basics_18">Et voilà ton 5 !</string>
+    <string name="guide_basics_19">Maintenant, monte encore 2 boules du bas pour poser le nombre 7 (5 + 2).</string>
+    <string name="guide_basics_20">À toi de le faire tout seul !</string>
+    <string name="guide_basics_21">Efface le boulier à 0, puis pose le nombre 8.</string>
+    <string name="guide_basics_22">Super ! Tu sais maintenant poser n\'importe quel nombre de 0 à 9 sur une tige !</string>
+    <string name="guide_basics_30">Mais une tige ne va que jusqu\'à 9. Et si je veux 11, 51 ou 151 ?</string>
+    <string name="guide_basics_31">Alors tu utilises les tiges d\'à côté !</string>
+    <string name="guide_basics_32">La tige tout à droite contient le <b>rang des unités</b>.</string>
+    <string name="guide_basics_33">Chaque tige vers la gauche est un rang 10 fois plus grand : les dizaines,</string>
+    <string name="guide_basics_34">les centaines,</string>
+    <string name="guide_basics_35">les milliers.</string>
+    <string name="guide_basics_39">Tiens, il y a des petits points noirs sur la barre. Ils servent à quoi ?</string>
+    <string name="guide_basics_40">Ce sont les <b>points d\'unité</b>. Le point sur la tige tout à droite marque les unités. Toutes les 3 tiges, il y a un autre point : milliers, millions…</string>
+    <string name="guide_basics_41">Comme les espaces quand on écrit 1 000 000 : un coup d\'œil aux points et tu sais où sont les milliers et les millions, sans compter tige par tige.</string>
+    <string name="guide_basics_42">Par exemple, posons le nombre 14 !</string>
+    <string name="guide_basics_43">Monte 1 boule du bas sur la tige des dizaines, puis 4 boules du bas sur la tige des unités.</string>
+    <string name="guide_basics_44">Dernier défi ! Pose le nombre 258 de gauche à droite :</string>
+    <string name="guide_basics_45">d\'abord la tige des centaines, puis celle des dizaines, et celle des unités en dernier.</string>
+    <string name="guide_basics_46">Terminé !</string>
+    <string name="guide_basics_47">Tu connais maintenant les parties du boulier, comment déplacer les boules, poser des nombres et effacer le boulier. Passe à la leçon Addition pour commencer à calculer !</string>
+    <string name="guide_basic_14_via">(remets à 0)</string>
+    <string name="guide_basic_14_target">(pose 8)</string>
+    <string name="guide_note_bar">Barre</string>
+    <string name="guide_note_lower">Boule du bas = 1</string>
+    <string name="guide_note_upper">Boule du haut = 5</string>
+    <string name="guide_place_ones">Unités</string>
+    <string name="guide_place_tens">Dizaines</string>
+    <string name="guide_place_hundreds">Centaines</string>
+    <string name="guide_place_thousands">Milliers</string>
+    <string name="guide_name_soc">Écureuil</string>
+    <string name="guide_name_nhim">Hérisson</string>
+    <string name="guide_add_1">Bienvenue dans l\'addition ! Apprenons ensemble à additionner sur le boulier !</string>
+    <string name="guide_add_2">D\'abord, on inscrit le premier nombre sur le boulier, puis on ajoute le second de gauche à droite (rangs élevés d\'abord, unités en dernier).</string>
+    <string name="guide_add_3">Pour mieux visualiser, faisons un exemple ensemble !</string>
+    <string name="guide_add_4">Essayons 21 + 13 !</string>
+    <string name="guide_add_5">D\'abord, on inscrit le nombre 21.</string>
+    <string name="guide_add_6">Ensuite, on ajoute 13.</string>
+    <string name="guide_add_7">Première étape : monte 1 boule du bas de plus sur la tige des dizaines (+10).</string>
+    <string name="guide_add_8">Étape suivante : monte 3 boules du bas de plus sur la tige des unités (+3).</string>
+    <string name="guide_add_9">Et voilà, on obtient le résultat : 34.</string>
+    <string name="guide_add_10">Ah, c\'est donc comme ça ! C\'est plutôt simple !</string>
+    <string name="guide_add_try_1">Simple, non ? Alors essaie celui-ci !</string>
+    <string name="guide_add_try_2">Essayons 32 + 11 !</string>
+    <string name="guide_add_try_3">D\'abord, inscris le nombre 32.</string>
+    <string name="guide_add_try_4">Ensuite, ajoute 11 : monte 1 boule du bas de plus sur la tige des dizaines (+10),</string>
+    <string name="guide_add_try_5">puis 1 boule du bas sur la tige des unités (+1).</string>
+    <string name="guide_add_try_6">Exact ! Bravo !</string>
+    <string name="guide_add_11">Oh ! J\'ai remarqué que dans ce calcul, les dizaines (2 + 1) comme les unités (1 + 3) avaient encore assez de boules libres à monter.</string>
+    <string name="guide_add_12">Mais si cette tige n\'a plus de boules du bas à ajouter, on fait comment ?</string>
+    <string name="guide_add_13">Hihi ! Je savais que tu poserais la question, alors je t\'ai préparé un exemple !</string>
+    <string name="guide_add_14">D\'abord, inscris 4 sur le boulier.</string>
+    <string name="guide_add_15">Ensuite, il faut ajouter 3, mais la tige des unités n\'a plus de boules du bas à monter.</string>
+    <string name="guide_add_16">C\'est là qu\'on emprunte la boule du haut (5), qu\'on appelle aussi le <b>Petit Compagnon (complément à 5)</b> :</string>
+    <string name="guide_add_little_1">Au Soroban, deux nombres dont la somme fait 5 sont le « <b>petit compagnon</b> » l\'un de l\'autre.</string>
+    <string name="guide_add_little_2">Les paires de petits compagnons sont (2 - 3) et (1 - 4).</string>
+    <string name="guide_add_little_3">On s\'en sert quand on veut ajouter (un nombre de 1 à 4) sur une tige sans avoir assez de <b>boules du bas</b> (valeur 1) pour les monter directement, alors que la <b>boule du haut</b> (valeur 5) est encore libre.</string>
+    <string name="guide_add_little_4">On descend alors la <b>boule du haut</b> (+5) et on retire des <b>boules du bas</b> le « <b>petit compagnon</b> » du nombre à ajouter.</string>
+    <string name="guide_add_little_5">Pour mieux comprendre, revenons à la question de tout à l\'heure !</string>
+    <string name="guide_add_little_6">Le boulier a maintenant 4 boules du bas montées, et on veut encore ajouter 3. Il ne reste pas assez de boules du bas, alors on regarde en haut si la boule du haut a déjà servi.</string>
+    <string name="guide_add_17">La boule du haut n\'a pas encore servi, donc on la descend (+5).</string>
+    <string name="guide_add_18">Ensuite, on retire le « <b>petit compagnon</b> » du nombre à ajouter. Le petit compagnon de 3 est 2, donc on descend 2 boules du bas (+3 = (+5) − 2).</string>
+    <string name="guide_add_19">Pour mieux comprendre encore, faisons un autre exemple : 3 + 4 !</string>
+    <string name="guide_add_20">D\'abord, inscris le premier nombre, 3.</string>
+    <string name="guide_add_21">Ensuite, on ajoute 4. Mais la tige des unités n\'a plus qu\'1 boule du bas, ce n\'est pas assez, alors on emprunte la <b>boule du haut</b> (5) : descends la <b>boule du haut</b>.</string>
+    <string name="guide_add_22">Très bien ! Mais tu te souviens, le petit compagnon de 4 est 1, donc maintenant on retire 1 des boules du bas (+4 = (+5) − 1).</string>
+    <string name="guide_add_23">Descends 1 <b>boule du bas</b> (−1).</string>
+    <string name="guide_add_24">Excellent ! Tu sais maintenant additionner quand une tige n\'a pas assez de boules du bas !</string>
+    <string name="guide_add_25">Ça commence à me chauffer un peu la tête !</string>
+    <string name="guide_add_26">Mais cette méthode ne marche que si le résultat est inférieur à 10, non ?</string>
+    <string name="guide_add_27">Et si on tombe sur un calcul plus grand qu\'une seule tige ne peut pas régler ?</string>
+    <string name="guide_add_28">C\'est là qu\'on fait appel à la tige de gauche, qu\'on appelle plus affectueusement le <b>Grand Compagnon (complément à 10)</b> !</string>
+    <string name="guide_add_big_1">Au Soroban, deux nombres dont la somme fait 10 sont le « <b>grand compagnon</b> » l\'un de l\'autre.</string>
+    <string name="guide_add_big_2">Les paires de <b>grands compagnons</b> sont (1 - 9), (2 - 8), (3 - 7), (4 - 6) et (5 - 5).</string>
+    <string name="guide_add_big_3">Quand la tige actuelle n\'a plus assez de boules (le total dépasse 9 en ajoutant), on doit emprunter 10 à la tige de gauche (le rang juste au-dessus).</string>
+    <string name="guide_add_big_4">Pour ajouter : monte 1 boule sur la tige de gauche (+10), puis retire sur la tige actuelle le « <b>grand compagnon</b> » du nombre à ajouter.</string>
+    <string name="guide_add_29">Exemple 9 + 6 : le boulier affiche 9. La tige des unités n\'a pas la place d\'ajouter 6,</string>
+    <string name="guide_add_30">alors on monte 1 boule du bas sur la tige de gauche (la tige des dizaines) (+10).</string>
+    <string name="guide_add_31">Le <b>grand compagnon</b> de 6 est 4.</string>
+    <string name="guide_add_33">Ensuite, on retire 4 boules de la tige actuelle (+6 = (+10) − 4).</string>
+    <string name="guide_add_34">Allez, essayons-en un autre !</string>
+    <string name="guide_add_35">Le boulier affiche 8. Ajoute 7 tout seul !</string>
+    <string name="guide_add_36">Terminé ! Tu connais maintenant les 3 façons de base d\'additionner : l\'addition directe, le complément à 5 (Petit Compagnon) et le complément à 10 (Grand Compagnon).</string>
+    <string name="guide_sub_1">Bienvenue dans la soustraction ! Apprenons ensemble à soustraire sur le boulier !</string>
+    <string name="guide_sub_2">Soustraire, c\'est l\'inverse d\'additionner : pour enlever, on éloigne les boules de la barre, toujours de gauche à droite (rangs élevés d\'abord, unités en dernier).</string>
+    <string name="guide_sub_3">L\'inverse de l\'addition ? Donc les boules du bas descendent et la boule du haut monte, c\'est ça ?</string>
+    <string name="guide_sub_4">C\'est ça ! Tu comprends vite ! Pour mieux visualiser, faisons un exemple ensemble !</string>
+    <string name="guide_sub_5">Essayons 36 − 15 !</string>
+    <string name="guide_sub_6">D\'abord, on inscrit le nombre 36.</string>
+    <string name="guide_sub_7">Ensuite, on enlève 15.</string>
+    <string name="guide_sub_8">Première étape : descends 1 boule du bas sur la tige des dizaines (−10).</string>
+    <string name="guide_sub_9">Étape suivante : enlève 5 sur la tige des unités en montant la boule du haut (−5).</string>
+    <string name="guide_sub_10">Et voilà, on obtient le résultat : 21.</string>
+    <string name="guide_sub_11">Alors soustraire, c\'est aussi facile qu\'additionner ! Chaque tige avait des boules prêtes à enlever.</string>
+    <string name="guide_sub_12">Mais si une tige n\'a pas assez de boules du bas à enlever, on fait comment ?</string>
+    <string name="guide_sub_13">Hihi ! Je savais que tu poserais la question ! Regardons l\'exemple 7 − 3 !</string>
+    <string name="guide_sub_14">D\'abord, inscris 7 sur le boulier.</string>
+    <string name="guide_sub_15">Ensuite, il faut enlever 3, mais la tige des unités n\'a que 2 boules du bas.</string>
+    <string name="guide_sub_16">C\'est encore au tour du <b>Petit Compagnon (complément à 5)</b> ! En fait, ce que j\'ai expliqué à la leçon précédente n\'était pas tout le pouvoir du <b>Petit Compagnon</b> !</string>
+    <string name="guide_sub_little_1">Avant d\'expliquer, révisons un peu la leçon précédente !</string>
+    <string name="guide_sub_little_2">Au Soroban, deux nombres dont la somme fait 5 sont le « <b>petit compagnon</b> » l\'un de l\'autre.</string>
+    <string name="guide_sub_little_3">Les paires de petits compagnons sont (2 - 3) et (1 - 4).</string>
+    <string name="guide_sub_little_4">Quand on veut ajouter <b>ou enlever</b> (un nombre de 1 à 4) sur une tige sans avoir assez de <b>boules du bas</b> pour les bouger directement, on fait appel à la <b>boule du haut</b> : pour ajouter, elle doit être libre ; pour enlever, elle doit être utilisée (déjà descendue contre la barre).</string>
+    <string name="guide_sub_little_5">Pour enlever : monte la <b>boule du haut</b> (−5) et monte en plus, dans les <b>boules du bas</b>, le « <b>petit compagnon</b> » du nombre à enlever.</string>
+    <string name="guide_sub_little_6">Pour mieux comprendre, revenons à l\'exemple qu\'on vient de voir !</string>
+    <string name="guide_sub_little_7">Le boulier affiche maintenant 7 (1 boule du haut et 2 boules du bas). On veut enlever 3, mais il n\'y a que 2 boules du bas, ce n\'est pas assez. Alors on regarde en haut si la boule du haut est utilisée.</string>
+    <string name="guide_sub_17">La <b>boule du haut</b> est utilisée (elle est descendue), donc on la monte (−5).</string>
+    <string name="guide_sub_18">Ensuite, on ajoute le « <b>petit compagnon</b> » du nombre à enlever. Le petit compagnon de 3 est 2, donc on monte 2 boules du bas de plus (−3 = (−5) + 2).</string>
+    <string name="guide_sub_19">Voilà ! Simple, non ?</string>
+    <string name="guide_sub_20">Ah ! Exactement comme l\'addition, avec juste les signes inversés !</string>
+    <string name="guide_sub_21">À toi maintenant : le boulier affiche 6. Enlève 2 tout seul !</string>
+    <string name="guide_sub_hint_5">Indice : −2 = −5 + 3</string>
+    <string name="guide_sub_22">Exact ! Tu sais maintenant soustraire quand une tige n\'a pas assez de boules du bas !</string>
+    <string name="guide_sub_23">Et 157 − 71 alors ? La tige des dizaines n\'a que 5, comment enlever 7 !</string>
+    <string name="guide_sub_24">Alors on fait appel à la tige de gauche : c\'est le <b>Grand Compagnon (complément à 10)</b> !</string>
+    <string name="guide_sub_big_1">Comme pour le <b>Petit Compagnon</b>, le vrai pouvoir du <b>Grand Compagnon</b> va être révélé !</string>
+    <string name="guide_sub_big_2">Au passage, révisons aussi un peu la leçon précédente !</string>
+    <string name="guide_sub_big_3">Au Soroban, deux nombres dont la somme fait 10 sont le « <b>grand compagnon</b> » l\'un de l\'autre.</string>
+    <string name="guide_sub_big_4">Les paires de <b>grands compagnons</b> sont (1 - 9), (2 - 8), (3 - 7), (4 - 6) et (5 - 5).</string>
+    <string name="guide_sub_big_5">Quand la tige actuelle n\'a plus assez de boules (le total dépasse 9 en ajoutant, ou il n\'y en a pas assez pour enlever), on doit emprunter 10 à la tige de gauche (le rang juste au-dessus).</string>
+    <string name="guide_sub_big_6">Pour enlever : retire 1 boule sur la tige de gauche, puis ajoute sur la tige actuelle le « <b>grand compagnon</b> » du nombre à enlever.</string>
+    <string name="guide_sub_big_7">Commençons tout de suite avec l\'exemple 157 − 71 !</string>
+    <string name="guide_sub_big_8">71 n\'a pas de chiffre des centaines (on le compte comme 0), donc la tige des centaines reste à 1.</string>
+    <string name="guide_sub_big_9">Ensuite, la tige des dizaines : 5 − 7. Là, la tige actuelle <b>n\'a plus assez de boules pour enlever</b>. C\'est le moment du <b>Grand Compagnon</b> !</string>
+    <string name="guide_sub_25">On descend 1 boule du bas sur la tige des centaines (−100),</string>
+    <string name="guide_sub_26">Le grand compagnon de 7 est 3, donc on ajoute 3 sur la tige des dizaines (+30).</string>
+    <string name="guide_sub_27">Enfin, la tige des unités : 7 − 1. Elle a assez de boules du bas, il suffit d\'en descendre 1 (−1). Terminé !</string>
+    <string name="guide_sub_28">Qu\'en penses-tu ? Facile à comprendre ?</string>
+    <string name="guide_sub_more">Essayons encore un exemple !</string>
+    <string name="guide_sub_29">Le boulier affiche 12. Enlève 4 tout seul !</string>
+    <string name="guide_sub_hint_10">Indice : −4 = −10 + 6</string>
+    <string name="guide_sub_30">J\'ai compris ! La soustraction, c\'est juste l\'addition à l\'envers !</string>
+    <string name="guide_sub_yes">Exactement !</string>
+    <string name="guide_sub_31">Tu connais maintenant les 3 façons de base de soustraire : la soustraction directe, le complément à 5 (Petit Compagnon) et le complément à 10 (Grand Compagnon), l\'exact inverse de l\'addition.</string>
+    <string name="guide_mul_1">Bienvenue dans la multiplication ! Apprenons à multiplier sur le boulier !</string>
+    <string name="guide_mul_2">Moi ! Moi ! La première étape, c\'est comme d\'habitude : on pose d\'abord le premier nombre, hein ?! Hihi, je le savais !</string>
+    <string name="guide_mul_3">Tu as bien révisé ! Mais aujourd\'hui, c\'est un peu différent : pour multiplier, on laisse le boulier vide, <b>on ne pose pas l\'énoncé</b>, et on <b>additionne directement chaque produit partiel</b>.</string>
+    <string name="guide_mul_4">Oh, alors sur quelle tige va le résultat ?</string>
+    <string name="guide_mul_5">Regardons 34\u00A0×\u00A04 ! D\'abord, compte les chiffres : 34 en a 2, 4 en a 1, soit 3 au total.</string>
+    <string name="guide_mul_6">Le produit commence donc sur la <b>3e tige en partant de la droite</b>.</string>
+    <string name="guide_mul_7">Chaque étape donne un produit partiel à 2 chiffres. On le place dans ce <b>cadre lumineux à 2 cases</b> : les dizaines dans la case de gauche, les unités dans celle de droite.</string>
+    <string name="guide_mul_8">On multiplie de gauche à droite : 3\u00A0×\u00A04\u00A0=\u00A012. Pose 1 dans la case de gauche et 2 dans celle de droite.</string>
+    <string name="guide_mul_9">Première étape faite ! Laisse les boules en place : le cadre se décale d\'une tige vers la droite.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016 : ajoute 1 dans la case de gauche et 6 dans celle de droite.</string>
+    <string name="guide_mul_11">Exactement ! Bravo !</string>
+    <string name="guide_mul_12">Ah, je vois ! Il suffit de multiplier chaque chiffre et de l\'ajouter dans le cadre !</string>
+    <string name="guide_mul_13">Mais si le produit n\'a qu\'un chiffre, comme 2\u00A0×\u00A04\u00A0=\u00A08, il va dans quelle case ?</string>
+    <string name="guide_mul_14">Bonne question ! Regardons 23\u00A0×\u00A04 !</string>
+    <string name="guide_mul_15">Un produit inférieur à 10 compte toujours pour 2 chiffres, avec un <b>0 devant</b> : 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">Garde 0 dans la case de gauche et pose 8 dans celle de droite.</string>
+    <string name="guide_mul_17">Le cadre se décale d\'une tige vers la droite. 3\u00A0×\u00A04\u00A0=\u00A012 : ajoute 1 dans la case de gauche et 2 dans celle de droite.</string>
+    <string name="guide_mul_18">Super ! Grâce au 0 devant, le 8 tombe au bon endroit.</string>
+    <string name="guide_mul_19">Ah ! Avec le 0 devant, on ne se trompe plus de tige !</string>
+    <string name="guide_mul_20">À toi maintenant : 42\u00A0×\u00A03 ! 3 chiffres au total, donc le cadre commence sur la 3e tige. Calcule la première étape (4\u00A0×\u00A03) et pose-la dans le cadre !</string>
+    <string name="guide_mul_hint_1">Indice : 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">Le cadre s\'est décalé d\'une tige vers la droite. Calcule la deuxième étape (2\u00A0×\u00A03) et ajoute-la sur le boulier !</string>
+    <string name="guide_mul_hint_2">Indice : 2\u00A0×\u00A03\u00A0=\u00A006 (garde 0 à gauche, pose 6 à droite)</string>
+    <string name="guide_mul_22">Tu es trop fort ! La multiplication, ce n\'est pas si dur que je le pensais !</string>
+    <string name="guide_mul_23">Terminé ! Tu connais les 3 étapes pour multiplier par un nombre à 1 chiffre : trouver le départ grâce au total des chiffres, mettre un 0 devant les produits inférieurs à 10, et décaler le cadre vers la droite pour additionner.</string>
+    <string name="guide_div_1">Bienvenue dans la division ! C\'est la dernière des quatre opérations, donnons-nous à fond !</string>
+    <string name="guide_div_2">Je sais ! Comme pour la multiplication, on laisse le boulier vide, hein ?!</string>
+    <string name="guide_div_3">Cette fois, c\'est l\'inverse ! Diviser, c\'est comme <b>partager des bonbons</b> : il faut d\'abord avoir les bonbons. Alors on <b>pose les bonbons</b> (le dividende) sur les tiges de droite, et les tiges de gauche servent à écrire <b>combien chaque ami reçoit</b> (le quotient).</string>
+    <string name="guide_div_4">À chaque tour, retiens la formule en 4 temps : <b>Diviser – Écrire – Multiplier – Retirer !</b></string>
+    <string name="guide_div_5">Commençons facile : Écureuil a 8 bonbons à partager entre 4 amis. Pose 8 sur la tige tout à droite.</string>
+    <string name="guide_div_6">Chacun en reçoit 2 ! Mais sur quelle tige on écrit le 2 ?</string>
+    <string name="guide_div_7">Retiens juste <b>une seule règle</b> : le quotient va toujours <b>2 tiges à gauche</b> du dernier chiffre de la partie qu\'on divise. La flèche rouge (quotient) est toujours à 2 tiges pile de la flèche marron.</string>
+    <string name="guide_div_8"><b>Diviser – Écrire</b> : 8\u00A0÷\u00A04\u00A0=\u00A02, pose 2 sur la tige de la flèche rouge.</string>
+    <string name="guide_div_9"><b>Multiplier – Retirer</b> : 4 amis ont reçu 2 bonbons chacun, on a donc distribué 2\u00A0×\u00A04\u00A0=\u00A08 bonbons. Retire 8 sur la tige de la flèche marron.</string>
+    <string name="guide_div_10">Plus de bonbons ! Lis le quotient à gauche : chacun en reçoit 2.</string>
+    <string name="guide_div_11">Diviser – Écrire – Multiplier – Retirer ! Trop facile !</string>
+    <string name="guide_div_12">Maintenant Écureuil a 84 bonbons, toujours pour 4 amis. Pose 84 sur les 2 tiges de droite.</string>
+    <string name="guide_div_13">Les dizaines d\'abord. Le 8 suffit déjà pour diviser par 4, donc <b>2 tiges à gauche du 8</b>.</string>
+    <string name="guide_div_15"><b>Multiplier – Retirer</b> : 2\u00A0×\u00A04\u00A0=\u00A08, retire 8 sur la tige de la flèche marron.</string>
+    <string name="guide_div_16">Et les 4 bonbons qui restent ?</string>
+    <string name="guide_div_17">Pareil ! La partie qu\'on divise est le 4, donc <b>2 tiges à gauche du 4</b>.</string>
+    <string name="guide_div_18"><b>Diviser – Écrire</b> : 4\u00A0÷\u00A04\u00A0=\u00A01, pose 1 sur la tige de la flèche rouge.</string>
+    <string name="guide_div_19"><b>Multiplier – Retirer</b> : 1\u00A0×\u00A04\u00A0=\u00A04, retire 4 sur la tige de la flèche marron.</string>
+    <string name="guide_div_20">Exactement ! Chacun reçoit 21 bonbons.</string>
+    <string name="guide_div_21">Mais s\'il y a 156 bonbons pour 3 amis et que le premier chiffre n\'est que 1 ? On ne peut pas partager 1 bonbon entre 3 !</string>
+    <string name="guide_div_22">Bonne question ! D\'abord, pose 156 sur les 3 tiges de droite.</string>
+    <string name="guide_div_23">1 ne suffit pas pour diviser par 3, alors on <b>prend aussi le chiffre suivant</b> pour faire 15. Le dernier chiffre de la partie qu\'on divise est maintenant le 5, donc <b>2 tiges à gauche du 5</b>.</string>
+    <string name="guide_div_24"><b>Diviser – Écrire</b> : 15\u00A0÷\u00A03\u00A0=\u00A05, pose 5 sur la tige de la flèche rouge.</string>
+    <string name="guide_div_25"><b>Multiplier – Retirer</b> : 5\u00A0×\u00A03\u00A0=\u00A015, retire 15.</string>
+    <string name="guide_div_26">Laisse-moi faire ! Il reste le 6 : le 6 se divise par 3 tout de suite, donc 2 tiges à gauche du 6 !</string>
+    <string name="guide_div_27">Exactement ! <b>Diviser – Écrire</b> : 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>Multiplier – Retirer</b> : 2\u00A0×\u00A03\u00A0=\u00A06, retire 6.</string>
+    <string name="guide_div_29">Super ! Chacun reçoit 52 bonbons.</string>
+    <string name="guide_div_30">Petite astuce : après chaque retrait, <b>ce qui reste doit être plus petit que le diviseur</b>. Si c\'est encore plus grand ou égal, le quotient était trop petit !</string>
+    <string name="guide_div_31">À toi maintenant : 741\u00A0÷\u00A03 ! Pose 741 sur les 3 tiges de droite, puis suis la formule tout seul !</string>
+    <string name="guide_div_est" formatted="true"><b>Diviser – Écrire</b> : %s</string>
+    <string name="guide_div_back" formatted="true"><b>Multiplier – Retirer</b> : %s</string>
+    <string name="guide_div_hint_1">Indice : le 7 se divise par 3, donc 2 tiges à gauche du 7 ; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">Indice : 2\u00A0×\u00A03\u00A0=\u00A06, retire 6 (il reste 1, plus petit que 3, c\'est bon)</string>
+    <string name="guide_div_hint_3">Indice : 1 ne suffit pas, prends aussi le 4 pour faire 14, 2 tiges à gauche du 4 ; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">Indice : 4\u00A0×\u00A03\u00A0=\u00A012, retire 12 de 14 (il reste 2)</string>
+    <string name="guide_div_hint_5">Indice : 2 ne suffit pas, prends aussi le 1 pour faire 21, 2 tiges à gauche du 1 ; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">Indice : 7\u00A0×\u00A03\u00A0=\u00A021, retire 21</string>
+    <string name="guide_div_32">Tu es trop fort ! Partager des bonbons comme ça, je pourrais le faire toute la journée !</string>
+    <string name="guide_div_33">Terminé ! Retiens : <b>Diviser – Écrire – Multiplier – Retirer</b>, et le quotient va toujours <b>2 tiges à gauche</b> du dernier chiffre de la partie qu\'on divise.</string>
+    <string name="guide_mul2_1">Re-bienvenue dans la multiplication ! Aujourd\'hui, essayons de multiplier par un nombre à 2 chiffres !</string>
+    <string name="guide_mul2_2">Deux chiffres ? Alors il y a plus de produits partiels à poser, c\'est ça ?</string>
+    <string name="guide_mul2_3">C\'est ça ! Mais on fait comme avant : on laisse le boulier vide, on multiplie chaque paire de chiffres et on <b>les additionne dans le cadre à 2 cases</b>.</string>
+    <string name="guide_mul2_4">Calculons 23\u00A0×\u00A012 ! Compte les chiffres : 23 en a 2, 12 en a 2, soit 4 au total.</string>
+    <string name="guide_mul2_5">Le produit commence donc sur la <b>4e tige en partant de la droite</b>.</string>
+    <string name="guide_mul2_6"><b>Tour 1</b> : prends le chiffre 2 de 23 et multiplie-le par chaque chiffre de 12 (1, puis 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002 : garde 0 dans la case de gauche et pose 2 dans celle de droite.</string>
+    <string name="guide_mul2_8">Le cadre se décale d\'une tige vers la droite. 2\u00A0×\u00A02\u00A0=\u00A004 : garde 0 à gauche et pose 4 à droite.</string>
+    <string name="guide_mul2_9">Au tour 2, avec le chiffre 3, où va le cadre ? Il revient sur la 4e tige ?</string>
+    <string name="guide_mul2_10">Non ! Le 3 est un rang après le 2, donc <b>le tour 2 commence une tige plus à droite</b> que le tour 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003 : garde 0 à gauche et ajoute 3 à droite (4\u00A0+\u00A03 : avec le Petit Compagnon, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">Le cadre se décale d\'une tige vers la droite. 3\u00A0×\u00A02\u00A0=\u00A006 : garde 0 à gauche et pose 6 à droite.</string>
+    <string name="guide_mul2_13">Exactement ! Bravo !</string>
+    <string name="guide_mul2_14">Ah, je vois ! Chaque tour se décale d\'une tige vers la droite, et les produits partiels s\'additionnent tout seuls !</string>
+    <string name="guide_mul2_15">À toi maintenant : 32\u00A0×\u00A013 ! 4 chiffres au total, donc le cadre commence sur la 4e tige.</string>
+    <string name="guide_mul2_add" formatted="true">Calcule <b>%s</b> et ajoute-le dans le cadre !</string>
+    <string name="guide_mul2_hint_1">Indice : 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">Indice : 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">Indice : 2\u00A0×\u00A01\u00A0=\u00A002 (la case de droite affiche 9, donc pour ajouter 2 il faut le Grand Compagnon)</string>
+    <string name="guide_mul2_hint_4">Indice : 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">Tu es trop fort ! Multiplier par 2 chiffres, ce n\'est pas si dur que je le pensais !</string>
+    <string name="guide_mul2_17">Terminé ! Retiens : chaque paire de chiffres donne un produit partiel, et quand on passe au chiffre suivant du premier nombre, le cadre se décale d\'une tige vers la droite.</string>
+    <string name="guide_div2_1">Re-bienvenue dans la division ! Aujourd\'hui, essayons de diviser par un nombre à 2 chiffres !</string>
+    <string name="guide_div2_2">Deux chiffres ? C\'est toujours Diviser – Écrire – Multiplier – Retirer ?</string>
+    <string name="guide_div2_3">La même formule ! Il n\'y a que <b>3 petites différences</b>, voyons-les une par une.</string>
+    <string name="guide_div2_4">Imaginons qu\'Écureuil ait 768 bonbons à ranger dans des boîtes de 32. Combien de boîtes ça fera ? D\'abord, pose 768 sur les 3 tiges de droite.</string>
+    <string name="guide_div2_5">7 bonbons, ça ne remplit pas une boîte de 32 !</string>
+    <string name="guide_div2_6">C\'est ça, alors on prend aussi le chiffre suivant pour faire 76.</string>
+    <string name="guide_div2_7">Voici la <b>première différence</b> : le diviseur a 2 chiffres, donc le quotient va <b>3 tiges à gauche</b> (au lieu de 2) du dernier chiffre de la partie qu\'on divise, le 6. Pourquoi 3 tiges ? Tu vas le voir toi-même dans un instant !</string>
+    <string name="guide_div2_8">76 divisé par 32… rien que d\'y penser, j\'en ai le tournis… !</string>
+    <string name="guide_div2_9"><b>Deuxième différence</b> : pas besoin de diviser le nombre entier ! On <b>regarde juste le premier chiffre</b> de chacun : 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>Diviser – Écrire</b> : pose 2 sur la tige de la flèche rouge.</string>
+    <string name="guide_div2_11">Et Multiplier – Retirer ? Je ne sais pas calculer 2\u00A0×\u00A032 de tête !</string>
+    <string name="guide_div2_12"><b>Troisième différence</b> : pas besoin du nombre entier ! On multiplie par <b>chaque chiffre</b> de 32 et on retire avec le <b>cadre à 2 cases</b>, comme pour la multiplication. Le cadre commence juste à droite du quotient.</string>
+    <string name="guide_div2_13"><b>Multiplier – Retirer</b> : 2\u00A0×\u00A03\u00A0=\u00A006, retire dans le cadre : 0 à gauche, 6 à droite.</string>
+    <string name="guide_div2_14"><b>Multiplier – Retirer</b> : le cadre se décale d\'une tige vers la droite. 2\u00A0×\u00A02\u00A0=\u00A004, retire 04.</string>
+    <string name="guide_div2_15">Ah ! Je comprends pourquoi c\'est 3 tiges ! Le cadre fait 2 tours (parce que 32 a 2 chiffres) et tombe pile sur le 6 !</string>
+    <string name="guide_div2_16">Exactement ! Pour un diviseur à 1 chiffre, le cadre ne fait qu\'1 tour, donc c\'est 2 tiges. Un chiffre de plus au diviseur, c\'est une tige de plus.</string>
+    <string name="guide_div2_17">Il reste 12 sur 76, plus petit que 32, donc c\'est bon. Tu te souviens de la vérification de la leçon d\'avant ?</string>
+    <string name="guide_div2_18">Laisse-moi faire ! 12 ne remplit pas une boîte, je prends aussi le 8 pour faire 128, 3 tiges à gauche du 8. Premiers chiffres : 12\u00A0÷\u00A03\u00A0=\u00A04 !</string>
+    <string name="guide_div2_19">Exactement ! <b>Diviser – Écrire</b> : pose 4 sur la tige de la flèche rouge.</string>
+    <string name="guide_div2_20"><b>Multiplier – Retirer</b> : 4\u00A0×\u00A03\u00A0=\u00A012, retire dans le cadre.</string>
+    <string name="guide_div2_21"><b>Multiplier – Retirer</b> : le cadre se décale vers la droite. 4\u00A0×\u00A02\u00A0=\u00A008, retire 08.</string>
+    <string name="guide_div2_22">Plus de bonbons ! Lis le quotient à gauche : 24 boîtes.</string>
+    <string name="guide_div2_23">Si on regarde seulement le premier chiffre, on peut se tromper en estimant ?</string>
+    <string name="guide_div2_24">Oui, mais <b>seulement trop grand, jamais trop petit</b>. Regardons 116\u00A0÷\u00A029. Pose 116 sur les 3 tiges de droite.</string>
+    <string name="guide_div2_25">11 ne remplit pas une boîte de 29, donc on prend 116, 3 tiges à gauche du 6. Premiers chiffres : 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>Diviser – Écrire</b> : pose 5.</string>
+    <string name="guide_div2_27"><b>Multiplier – Retirer</b> : 5\u00A0×\u00A02\u00A0=\u00A010, retire dans le cadre.</string>
+    <string name="guide_div2_28"><b>Multiplier – Retirer</b> : le cadre se décale vers la droite. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">Hein ! Le cadre n\'a que 16, ça ne suffit pas pour retirer 45 !</string>
+    <string name="guide_div2_30">Pas de panique ! Ça veut dire qu\'on a <b>estimé trop grand</b>. On utilise l\'astuce du <b>quotient rendu</b> : on enlève 1 au quotient (5 devient 4)…</string>
+    <string name="guide_div2_31">…puis on rend ce qu\'on a retiré en trop pour cette boîte : 1\u00A0×\u00A02\u00A0=\u00A002, ajoute-le dans le premier cadre : 2 de plus dans la case de droite.</string>
+    <string name="guide_div2_32"><b>Multiplier – Retirer</b> : maintenant avec le nouveau quotient : 4\u00A0×\u00A09\u00A0=\u00A036, retire 36.</string>
+    <string name="guide_div2_33">Super ! 116\u00A0÷\u00A029\u00A0=\u00A04 boîtes. Corrigé directement sur les boules, sans tout recommencer !</string>
+    <string name="guide_div2_34">Petite astuce : quand le diviseur finit par <b>7, 8 ou 9</b> (comme 29, 38), on estime souvent trop grand, alors fais attention !</string>
+    <string name="guide_div2_35">À toi maintenant : 672\u00A0÷\u00A021 ! Pose 672 sur les 3 tiges de droite.</string>
+    <string name="guide_div2_hint_1">Indice : 67 suffit, 3 tiges à gauche du 7 ; premiers chiffres : 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">Indice : 3\u00A0×\u00A02\u00A0=\u00A006, retire 06 dans le cadre juste à droite du quotient</string>
+    <string name="guide_div2_hint_3">Indice : le cadre se décale d\'une tige vers la droite ; 3\u00A0×\u00A01\u00A0=\u00A003, retire 03 (il reste 42)</string>
+    <string name="guide_div2_hint_4">Indice : 4 ne suffit pas, prends 42, 3 tiges à gauche du 2 ; premiers chiffres : 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">Indice : 2\u00A0×\u00A02\u00A0=\u00A004, retire 04 dans le cadre juste à droite du quotient</string>
+    <string name="guide_div2_hint_6">Indice : le cadre se décale vers la droite ; 2\u00A0×\u00A01\u00A0=\u00A002, retire 02</string>
+    <string name="guide_div2_36">Tu es trop fort ! Ranger des bonbons dans des boîtes comme ça, moi aussi j\'y arrive !</string>
+    <string name="guide_div2_37">Terminé ! Retiens 3 choses : <b>3 tiges à gauche</b> ; <b>regarder le premier chiffre pour estimer</b> ; <b>pas assez pour retirer ? On rend le quotient</b>.</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">Sommaire</string>
+    <string name="guide_sec_add">Addition directe</string>
+    <string name="guide_sec_sub">Soustraction directe</string>
+    <string name="guide_sec_little">Petit Compagnon (complément à 5)</string>
+    <string name="guide_sec_big">Grand Compagnon (complément à 10)</string>
+    <string name="guide_sec_mul">Où placer le produit</string>
+    <string name="guide_sec_mul_zero">Produits partiels inférieurs à 10</string>
+    <string name="guide_sec_div">Diviser – Écrire – Multiplier – Retirer</string>
+    <string name="guide_sec_div_more">Pas assez\u00A0? Prends le chiffre suivant</string>
+    <string name="guide_sec_div2">3 tiges en arrière, regarde le premier chiffre</string>
+    <string name="guide_sec_div2_back">Estimé trop grand\u00A0? Rends le quotient</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">Partager</string>
+    <string name="share_text">Entraîne-toi au calcul mental avec %s !</string>
+    <string name="answer_soroban">Boulier</string>
+    <string name="play">Jouer</string>
+    <string name="chart">Graphique</string>
+    <string name="no_results">Aucun résultat</string>
+    <string name="best_scores_title">Tes records</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">Pas encore de données.</string>
+    <string name="chart_empty_line2">Joue quelques parties !</string>
+    <string name="chart_best">Mon record : %s</string>
+    <string name="chart_average">Moyenne : %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">Entraînement</string>
+    <string name="write_answer">Écrire la réponse</string>
+    <string name="key_delete">Suppr</string>
+    <string name="question_no">N° %d</string>
+    <string name="question_no_of">N° %1$d/%2$d</string>
+    <string name="question_no_correct">N° %1$d · Correct : %2$d</string>
+    <string name="time_up_toast">Temps écoulé !</string>
+    <string name="feedback_correct">Bravo !</string>
+    <string name="feedback_wrong">Raté…</string>
+    <string name="feedback_answer_is">La réponse est %1$s</string>
+    <string name="feedback_retry">Réessayer</string>
+    <string name="feedback_next">Continuer</string>
+    <string name="pause_title">Pause</string>
+    <string name="pause_message">La question est masquée et le chrono est arrêté.</string>
+    <string name="pause_resume">Reprendre</string>
+    <string name="pause_quit">Quitter</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">Terminé !</string>
+    <string name="summary_result">Résultats</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">Boulier libre</string>
+    <string name="home_games">Mini-jeux</string>
+    <string name="home_achievements">Succès</string>
+    <string name="coming_soon">Bientôt disponible !</string>
+    <string name="back">Retour</string>
+    <string name="abacus_menu">Options</string>
+    <string name="abacus_columns">Colonnes</string>
+    <string name="abacus_show_digits">Afficher les nombres</string>
+    <string name="abacus_clear">Effacer</string>
+    <string name="practice_abacus_answer">Répondre avec le boulier</string>
+    <string name="practice_abacus_answer_hint">La case réponse affiche le nombre du boulier</string>
+    <string name="submit_answer">Valider la réponse</string>
+    <string name="abacus_not_supported">Boulier non pris en charge</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">Détective du boulier</string>
+    <string name="game_soi_desc">Lis les boules pour trouver le nombre, ou trouve le boulier qui montre un nombre. Idéal pour débuter.</string>
+    <string name="soi_new">NOUVEAU</string>
+    <string name="soi_mode_label">Mode de jeu</string>
+    <string name="soi_mode_read">Lire le boulier</string>
+    <string name="soi_mode_read_desc">Regarde les boules et choisis le bon nombre.</string>
+    <string name="soi_mode_find">Trouver le boulier</string>
+    <string name="soi_mode_find_desc">Regarde le nombre et touche le boulier qui le montre.</string>
+    <string name="soi_mode_mixed">Les deux mélangés</string>
+    <string name="soi_mode_mixed_desc">5 de lecture, 5 de recherche, dans le désordre.</string>
+    <string name="soi_columns_label">Tiges</string>
+    <string name="soi_range">Nombres de %1$s à %2$s · %3$d questions</string>
+    <string name="soi_record_label">Record · %1$s · %2$d tiges</string>
+    <string name="soi_record_value">%1$d/%2$d bonnes réponses · %3$s</string>
+    <string name="soi_record_none">Pas encore. Fais une partie !</string>
+    <string name="soi_start">Commencer</string>
+    <string name="soi_progress">Question %1$d / %2$d</string>
+    <string name="soi_read_prompt">Quel nombre est sur le boulier ?</string>
+    <string name="soi_find_prompt">Touche le boulier qui montre ce nombre</string>
+    <string name="soi_next">Suivant</string>
+    <string name="soi_exit">Quitter la partie</string>
+    <string name="soi_choice_abacus">Boulier %1$d</string>
+    <string name="soi_you_picked">Le boulier que tu as choisi montre %1$s.</string>
+    <string name="soi_hint_count">La boule du haut vaut 5, pas 1 !</string>
+    <string name="soi_hint_upper">Regarde bien la boule du haut : elle ne vaut 5 que si elle touche la barre.</string>
+    <string name="soi_hint_idle">Compte seulement les boules qui touchent la barre. Celles qui en sont loin ne comptent pas.</string>
+    <string name="soi_hint_one">Recompte les boules du bas qui touchent la barre.</string>
+    <string name="soi_hint_other">Lis chaque tige de gauche à droite.</string>
+    <string name="soi_done">Terminé !</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">bonnes réponses</string>
+    <string name="soi_by_read">Lire %1$d/%2$d</string>
+    <string name="soi_by_find">Trouver %1$d/%2$d</string>
+    <string name="soi_time">Temps</string>
+    <string name="soi_best_streak">Meilleure série</string>
+    <string name="soi_focus">À surveiller : %1$s (erreurs : %2$d)</string>
+    <string name="soi_focus_count">boule du haut = 5</string>
+    <string name="soi_focus_upper">la boule du haut</string>
+    <string name="soi_focus_idle">boules qui touchent la barre</string>
+    <string name="soi_focus_one">compter les boules du bas</string>
+    <string name="soi_focus_other">lire tige par tige</string>
+    <string name="soi_new_record">Nouveau record !</string>
+    <string name="soi_play_again">Rejouer</string>
+    <string name="soi_change_mode">Changer de mode</string>
+    <string name="pairs_title">Meilleurs Amis</string>
+    <string name="game_pairs_desc">Entraîne tes réflexes avec le Petit Ami (complément à 5) et le Grand Ami (complément à 10).</string>
+    <string name="pairs_pick_label">Choisis l\'un ou les deux</string>
+    <string name="pairs_small">Petit Ami</string>
+    <string name="pairs_small_desc">Font 5 : −1 = −5 + …</string>
+    <string name="pairs_big">Grand Ami</string>
+    <string name="pairs_big_desc">Font 10 : −4 = −10 + …</string>
+    <string name="pairs_both">Les deux</string>
+    <string name="pairs_range">%1$d questions par partie</string>
+    <string name="pairs_pick_one">Choisis-en au moins un pour commencer</string>
+    <string name="pairs_record_label">Record · %1$s</string>
+    <string name="pairs_hint">%1$s et %2$s forment une paire : %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">Paires à travailler encore</string>
+    <string name="game_flash_desc">Les nombres s\'affichent l\'un après l\'autre. Additionne-les sur un boulier imaginaire dans ta tête.</string>
+    <string name="flash_ladder">Grades japonais</string>
+    <string name="flash_ladder_desc">28 grades du 20e kyu au 8e dan, d\'après l\'examen japonais de Flash Anzan. 7/10 bonnes réponses pour réussir.</string>
+    <string name="flash_custom">Personnalisé</string>
+    <string name="flash_custom_desc">Choisis les chiffres, le nombre de nombres et la vitesse.</string>
+    <string name="flash_level_label">Grade</string>
+    <string name="flash_kyu">%1$d kyu</string>
+    <string name="flash_shodan">Shodan</string>
+    <string name="flash_dan">%1$d dan</string>
+    <string name="flash_level_info">%1$d chiffres · %2$d nombres · %3$s s</string>
+    <string name="flash_status_none">Pas encore essayé</string>
+    <string name="flash_status_passed">Réussi · meilleur %1$d/%2$d</string>
+    <string name="flash_status_tried">Meilleur %1$d/%2$d · %3$d pour réussir</string>
+    <string name="flash_prev_level">Grade précédent</string>
+    <string name="flash_next_level">Grade suivant</string>
+    <string name="flash_digits_label">Chiffres par nombre</string>
+    <string name="flash_terms_label">Nombres par question</string>
+    <string name="flash_time_label">Temps total</string>
+    <string name="flash_seconds">%1$s s</string>
+    <string name="flash_per_number">%1$s s par nombre</string>
+    <string name="flash_ops_label">Opérations</string>
+    <string name="flash_add_only">Addition seule</string>
+    <string name="flash_add_sub">Addition et soustraction</string>
+    <string name="flash_less">Moins</string>
+    <string name="flash_more">Plus</string>
+    <string name="flash_note">%1$d questions par partie. Regarde les nombres, additionne-les de tête, puis tape le total.</string>
+    <string name="flash_right">Correct !</string>
+    <string name="flash_answer_was">Réponse : %1$s</string>
+    <string name="flash_replay">Revoir</string>
+    <string name="flash_pass">Réussi !</string>
+    <string name="flash_near">Presque !</string>
+    <string name="flash_fail">Continue à t\'entraîner</string>
+    <string name="flash_pass_detail">Tu as réussi le %1$s.</string>
+    <string name="flash_near_detail">Il faut %1$d/%2$d pour réussir. Encore un essai !</string>
+    <string name="flash_fail_detail">Essaie un grade plus facile, ou retravaille celui-ci.</string>
+    <string name="flash_go_next">Passer au %1$s</string>
+    <string name="flash_countdown_start">Partez !</string>
+    <string name="flash_custom_detail">%1$d chiffres · %2$d nombres · %3$s s</string>
+    <string name="flash_change">Changer les réglages</string>
+    <string name="guide_replay">↻ Revoir</string>
+    <string name="guide_reset">↺ Recommencer</string>
+    <string name="guide_intro_title">Introduction</string>
+    <string name="guide_intro_desc">Ce qu\'est le Soroban et ce qui le distingue du calcul habituel</string>
+    <string name="guide_sec_intro_origin">Les origines du Soroban</string>
+    <string name="guide_sec_intro_diff">Ce qui change du calcul habituel</string>
+    <string name="guide_sec_intro_anzan">L\'Anzan et l\'entraînement du cerveau</string>
+    <string name="guide_intro_1">Bonjour ! Bienvenue dans ma forêt ! Des secrets de calcul super amusants t\'attendent ici, prêts à être découv--</string>
+    <string name="guide_intro_2">Oh ! Mais c\'est Écureuil ! Qu\'est-ce que tu fabriques ?</string>
+    <string name="guide_intro_3">Hein ? Qu\'est-ce que tu tiens dans tes mains ? C\'est à manger ?</string>
+    <string name="guide_intro_4">Ah, c\'est toi, Hérisson. Tout ce que tu vois n\'est pas à manger ! C\'est un Soroban, le boulier japonais.</string>
+    <string name="guide_intro_5">Il vient du boulier chinois Suanpan, que les Japonais ont ensuite simplifié pour le rendre plus léger et plus efficace.</string>
+    <string name="guide_intro_6">Simplifié ? En regardant bien, c\'est vrai que le Suanpan a plus de boules que le Soroban !</string>
+    <string name="guide_intro_7">Tu as caché des boules pour te faire une réserve de nourriture ?</string>
+    <string name="guide_intro_8">Il a vraiment été simplifié ! Les Japonais ont retiré les boules en trop : de 2 boules en haut et 5 en bas, on est passé à 1 en haut et 4 en bas, comme aujourd\'hui.</string>
+    <string name="guide_intro_9">Et je te le répète : ce n\'est pas à manger !</string>
+    <string name="guide_intro_10">Si ce n\'est pas à manger, ça te sert à quoi ?</string>
+    <string name="guide_intro_11">Héhé, tu veux savoir ? Pour cette fois seulement, je te le dis : ce boulier me sert à calculer et à entraîner un calcul mental ultra-rapide !</string>
+    <string name="guide_intro_12">À notre époque, qui a le temps de s\'asseoir pour déplacer des boules ? Même moi, je sais qu\'on prend une calculatrice, tac-tac, et voilà la réponse !</string>
+    <string name="guide_intro_13">En plus, personne ne se promène avec un boulier aussi encombrant juste pour faire des calculs. Au pire, on prend un bâton et on écrit le calcul par terre !</string>
+    <string name="guide_intro_14">Allez, dis-moi la vérité, promis, je n\'essaierai pas de manger les boules !</string>
+    <string name="guide_intro_15">Tu ne penses qu\'à manger ! Je vais te montrer à quel point calculer avec le Soroban est différent du calcul habituel !</string>
+    <string name="guide_intro_key">Mais d\'abord, comment le lire : la boule du haut vaut 5, chaque boule du bas vaut 1, et seules les boules qui touchent la barre comptent. Ici, la tige des unités affiche 5 + 3 = 8. La tige des dizaines a 3 boules du bas, donc 3. Le boulier affiche donc 38.</string>
+    <string name="guide_intro_16">Première différence : quand tu poses une addition, une soustraction ou une multiplication sur papier ou par terre, tu calcules de droite à gauche, non ?</string>
+    <string name="guide_intro_17">Exactement ! Les unités d\'abord, puis les dizaines, puis les centaines.</string>
+    <string name="guide_intro_18">Mais sur le Soroban, c\'est l\'inverse ! Addition, soustraction, multiplication ou division, on travaille toujours de GAUCHE à DROITE, dans le sens où nos yeux lisent !</string>
+    <string name="guide_intro_19">Hmm… mais qu\'est-ce que ça change d\'aller de droite à gauche, si la réponse est juste ?</string>
+    <string name="guide_intro_20">Pense à quand quelqu\'un te dicte un calcul : « trente-huit plus vingt-cinq ». Tu entends les dizaines en premier, non ?</string>
+    <string name="guide_intro_21">En partant de la gauche, tu peux déplacer les boules pendant que tu écoutes, au lieu d\'attendre le nombre entier puis de revenir aux unités.</string>
+    <string name="guide_intro_22">Et tu sais à peu près combien ça fait avant même d\'avoir fini !</string>
+    <string name="guide_intro_23">Donc avec le Soroban, je peux aller tout droit de gauche à droite, aussi simplement que ça ?</string>
+    <string name="guide_intro_24">Exactement ! Tu déplaces les boules dans l\'ordre où tu entends le nombre, sans rien inverser !</string>
+    <string name="guide_intro_25">Incroyable !</string>
+    <string name="guide_intro_26">Mais ce n\'est pas tout !</string>
+    <string name="guide_intro_27">Deuxièmement, le calcul habituel oblige ton cerveau à garder les retenues en tête : je retiens 1, j\'emprunte 1.</string>
+    <string name="guide_intro_28">C\'est vrai ! Comme 38 + 25 tout à l\'heure : 8 + 5 = 13, j\'écris 3 et je retiens 1. Puis 3 + 2 = 5, plus la retenue de 1, ça fait 6, donc 63.</string>
+    <string name="guide_intro_29">Alors c\'est parce qu\'il faut retenir ces nombres intermédiaires que le calcul habituel nous fait aller de droite à gauche ?</string>
+    <string name="guide_intro_30">Tout juste ! Sur papier, un chiffre écrit est difficile à changer, alors on fait d\'abord les petits rangs pour savoir s\'il y a une retenue.</string>
+    <string name="guide_intro_31">Il n\'y a donc pas de retenue sur le Soroban ? Tout à l\'heure, avec 38 + 25, j\'ai vu la tige des dizaines passer de 5 à 6 !</string>
+    <string name="guide_intro_32">Bien vu ! Il y a bien une retenue, mais quand je retiens 1, j\'ajoute simplement 1 boule sur la tige de gauche. <b>Les boules la gardent pour moi</b>, ma tête n\'a rien à retenir !</string>
+    <string name="guide_intro_33">En plus, chaque addition sur le Soroban est un <b>geste de la main fixe</b>. La tige affiche 8 et tu dois ajouter 5 ? Ta main le sait déjà : ajouter 1 boule sur la tige de gauche, retirer la boule de 5 sur celle-ci. Pas besoin de calculer combien font 8 + 5 !</string>
+    <string name="guide_intro_34">C\'est comme taper au clavier sans regarder : les doigts trouvent les lettres tout seuls.</string>
+    <string name="guide_intro_35">Comment une façon de calculer aussi rusée peut-elle exister !</string>
+    <string name="guide_intro_36">Donc pas besoin de se creuser la tête à retenir des nombres intermédiaires, il suffit de faire les bons gestes et le résultat apparaît !</string>
+    <string name="guide_intro_37">Exactement ! Un calcul à plusieurs chiffres peut même être plus facile qu\'un calcul à 1 chiffre. Pour 13 + 31, tu montes les boules d\'un seul coup…</string>
+    <string name="guide_intro_38">mais pour 4 + 6, il ne reste plus assez de boules sur la tige des unités pour ajouter 6 : il faut une petite astuce que la leçon Addition va t\'apprendre !</string>
+    <string name="guide_intro_39">Bon, ça a l\'air bien, mais il reste un problème ! Admettons que tu ne veuilles pas dépendre d\'une calculatrice…</string>
+    <string name="guide_intro_40">…mais comme je l\'ai dit tout à l\'heure : tu ne peux pas trimballer un truc aussi encombrant partout juste pour faire quelques calculs, si ?</string>
+    <string name="guide_intro_41">Tu as mis le doigt pile dessus !</string>
+    <string name="guide_intro_42">C\'est le plus passionnant du Soroban : l\'ANZAN, le calcul mental avec un boulier imaginaire !</string>
+    <string name="guide_intro_43">Une fois que tes mains sont habituées, ton cerveau prend une « photo » du boulier. Quand tu calcules de tête, tu n\'as qu\'à imaginer les boules qui dansent dans ton esprit !</string>
+    <string name="guide_intro_44">Je n\'apprends donc pas le Soroban pour remplacer la calculatrice, je m\'en sers comme d\'une « salle de sport » pour le cerveau !</string>
+    <string name="guide_intro_45">Beaucoup de gens qui s\'entraînent régulièrement constatent qu\'ils se concentrent plus longtemps, retiennent les nombres sous forme d\'images et réagissent aux nombres bien plus vite.</string>
+    <string name="guide_intro_46">Ça a l\'air amusant ! Imagine finir un calcul de tête avant que l\'autre ait eu le temps de sortir sa calculatrice, trop classe ! Héhéhé !</string>
+    <string name="guide_intro_47">Écureuil ! Apprends-moi à me servir de ce boulier tout de suite !</string>
+    <string name="guide_intro_48">Prêt ? Voici notre parcours : Les bases → Addition, Soustraction → Multiplication, Division → entraînement au calcul mental. Commençons par Les bases !</string>
+</resources>

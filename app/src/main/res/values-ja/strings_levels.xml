@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mô tả level 3 phép nhân (QuestionTexts.MUL_LEVEL_DESC) -->
+    <string name="level_mul_3">かける数が2桁</string>
+</resources>

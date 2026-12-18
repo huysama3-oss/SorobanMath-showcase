@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soi Bàn Tính: lựa chọn còn lại sau khi đã chọn (mờ) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#F8F2E4" />
+    <stroke
+        android:width="2dp"
+        android:color="#E2D6BC" />
+    <corners android:radius="20dp" />
+</shape>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Soi Bàn Tính (games/soi/SoiStartFragment): chọn cách chơi (Đọc bàn tính, Tìm bàn tính, Trộn cả hai)
+     và số cột 1–4, xem kỷ lục của lựa chọn đó, bấm Bắt đầu. Thẻ đang chọn viền xanh, gán trong code -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1ECDF">
+
+    <include
+        layout="@layout/layout_sub_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_soi_start"
+        app:layout_constraintTop_toBottomOf="@id/top_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                style="@style/SoiSectionLabel"
+                android:text="@string/soi_mode_label" />
+
+            <!-- Đọc bàn tính: hình bàn tính 1 cột → ? -->
+            <LinearLayout
+                android:id="@+id/card_soi_read"
+                style="@style/SoiModeCard">
+
+                <LinearLayout
+                    style="@style/SoiModeIcon"
+                    android:orientation="horizontal">
+
+                    <com.nguyenvanhuy.sorobanmath.abacus.AbacusView
+                        android:id="@+id/abacus_soi_icon"
+                        android:layout_width="34dp"
+                        android:layout_height="60dp"
+                        app:columns="1"
+                        app:showDigits="false" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:fontFamily="serif"
+                        android:text="→?"
+                        android:textColor="#8B5A2B"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/soi_mode_read" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/soi_mode_read_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_soi_read"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_check" />
+            </LinearLayout>
+
+            <!-- Tìm bàn tính: số 48 → kính lúp -->
+            <LinearLayout
+                android:id="@+id/card_soi_find"
+                style="@style/SoiModeCard">
+
+                <LinearLayout
+                    style="@style/SoiModeIcon"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="serif"
+                        android:text="48"
+                        android:textColor="#8B5A2B"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText" />
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginStart="2dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_soi_lens" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/soi_mode_find" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/soi_mode_find_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_soi_find"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <!-- Trộn cả hai -->
+            <LinearLayout
+                android:id="@+id/card_soi_mixed"
+                style="@style/SoiModeCard">
+
+                <FrameLayout style="@style/SoiModeIcon">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_soi_mixed" />
+                </FrameLayout>
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/soi_mode_mixed" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/soi_mode_mixed_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_soi_mixed"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/SoiSectionLabel"
+                android:layout_marginTop="10dp"
+                android:text="@string/soi_columns_label" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_soi_cols_1"
+                    style="@style/SoiColumnButton"
+                    android:layout_marginEnd="10dp"
+                    android:text="1"
+                    tools:ignore="HardcodedText" />
+
+                <TextView
+                    android:id="@+id/btn_soi_cols_2"
+                    style="@style/SoiColumnButton"
+                    android:layout_marginEnd="10dp"
+                    android:text="2"
+                    tools:ignore="HardcodedText" />
+
+                <TextView
+                    android:id="@+id/btn_soi_cols_3"
+                    style="@style/SoiColumnButton"
+                    android:layout_marginEnd="10dp"
+                    android:text="3"
+                    tools:ignore="HardcodedText" />
+
+                <TextView
+                    android:id="@+id/btn_soi_cols_4"
+                    style="@style/SoiColumnButton"
+                    android:text="4"
+                    tools:ignore="HardcodedText" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_soi_range"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textColor="#6E6550"
+                android:textSize="14sp"
+                tools:text="Số từ 10 đến 99 · 10 câu một ván" />
+
+            <!-- Kỷ lục của cách chơi × số cột đang chọn -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_soi_note"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="10dp">
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_soi_trophy" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txt_soi_record_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#6E6550"
+                        android:textSize="13sp"
+                        tools:text="Kỷ lục · Đọc bàn tính · 2 cột" />
+
+                    <TextView
+                        android:id="@+id/txt_soi_record"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#5C3A1E"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        tools:text="9/10 câu đúng · 0:38" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/btn_soi_start"
+        style="@style/SoiBigButton"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_guide_btn_green"
+        android:text="@string/soi_start"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

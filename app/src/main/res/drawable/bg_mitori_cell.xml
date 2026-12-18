@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ô kết quả tính chuỗi: thẻ kem bo góc viền gỗ như các thẻ khác của app (bg_home_tile) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFFBF0"/>
+    <corners android:radius="14dp"/>
+    <stroke android:width="2dp" android:color="#D9C3A0"/>
+</shape>

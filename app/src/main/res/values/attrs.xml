@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bàn tính abacus/AbacusView -->
+    <declare-styleable name="AbacusView">
+        <!-- board: Bàn tính tự do; practice: màn Luyện tập (viền gỗ trên/dưới, nền trong suốt) -->
+        <attr name="abacusStyle" format="enum">
+            <enum name="board" value="0" />
+            <enum name="practice" value="1" />
+        </attr>
+        <attr name="columns" format="integer" />
+        <attr name="showDigits" format="boolean" />
+    </declare-styleable>
+</resources>

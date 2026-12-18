@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kích thước theo cỡ màn hình. Bản này cho máy thấp (dưới 680dp): màn chọn cấp độ phải vừa khoảng 540dp. Xem thêm values-h680dp, values-h800dp, values-sw600dp-h1040dp -->
+<resources>
+    <dimen name="level_best_text">15sp</dimen>
+    <dimen name="level_side_button">56dp</dimen>
+    <dimen name="level_play_button">64dp</dimen>
+    <dimen name="level_bottom_padding">10dp</dimen>
+    <dimen name="soroban_height">190dp</dimen>
+    <dimen name="home_round_button">48dp</dimen>
+    <dimen name="home_title_text">44sp</dimen>
+    <dimen name="home_practice_width">200dp</dimen>
+    <dimen name="home_practice_height">56dp</dimen>
+    <dimen name="home_practice_text">22sp</dimen>
+    <dimen name="home_small_button_width">170dp</dimen>
+    <dimen name="home_small_button_height">44dp</dimen>
+    <dimen name="home_small_button_text">15sp</dimen>
+</resources>

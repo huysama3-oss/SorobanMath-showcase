@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Nhật của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">OK</string>
+    <string name="close">閉じる</string>
+    <string name="save">保存</string>
+    <string name="on">オン</string>
+    <string name="off">オフ</string>
+    <string name="time">タイム</string>
+    <string name="correct_answers">正解</string>
+    <string name="question_count">問題数</string>
+
+    <plurals name="questions">
+        <item quantity="other">%d問</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <string name="chain_length">口数</string>
+    <plurals name="chain_numbers">
+        <item quantity="other">%d口</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="other">%d桁</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">ミックス</string>
+    <string name="op_add">たし算</string>
+    <string name="op_sub">ひき算</string>
+    <string name="op_mul">かけ算</string>
+    <string name="op_div">わり算</string>
+    <string name="op_mitori">見取り算</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">入門</string>
+    <string name="level_elementary">初級</string>
+    <string name="level_intermediate">中級</string>
+    <string name="level_advanced">上級</string>
+    <string name="level_difficulty">難易度:</string>
+    <string name="level_abacus_on_hint">オフ：数字キーで答えます</string>
+    <string name="level_custom">カスタム</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">カスタム %1$d×%2$d</string>
+    <string name="level_custom_div_short">カスタム %1$d:%2$d</string>
+    <string name="level_custom_chain">カスタム %1$d桁</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">技能</string>
+    <string name="skill_all">すべての技能</string>
+    <string name="skill_direct">直接</string>
+    <string name="skill_small">5の補数</string>
+    <string name="skill_big">10の補数</string>
+    <string name="skill_combo">5と10の補数</string>
+    <string name="skill_mul_1">部分積が2桁</string>
+    <string name="skill_mul_2">06の部分積あり</string>
+    <string name="skill_mul_3">0を含む数</string>
+    <string name="skill_div_1">仮商がそのまま正しい</string>
+    <string name="skill_div_2">商に0あり</string>
+    <string name="skill_div_3">仮商を1修正</string>
+    <string name="skill_div_4">仮商を2以上修正</string>
+    <string name="level_div_3">2桁の除数</string>
+    <string name="level_div_4">仮商の修正</string>
+    <string name="mixed_ops_need_one">計算を1つ以上選んでください</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>2桁の部分積</item>
+        <item>1桁の部分積（06）</item>
+        <item>途中の0（桁を飛ばす）</item>
+        <item>仮商がそのまま正しい</item>
+        <item>余りを次へ</item>
+        <item>商に0</item>
+        <item>仮商を下げる</item>
+        <item>仮商を上げる</item>
+        <item>仮商を2以上修正</item>
+        <item>余りのある割り算</item>
+        <item>末尾の0</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">余りあり</string>
+    <string name="worksheet_answer_remainder">%1$s あまり %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">スピード</string>
+    <string name="mode_time">タイム</string>
+    <string name="mode_streak">連続</string>
+    <string name="mode_custom">カスタム</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="other">%d問をどれだけ速く解けるか</item>
+    </plurals>
+    <string name="mode_desc_minutes">%d分で何問解けるか</string>
+    <string name="mode_desc_streak">何問連続で正解できるか（1問ごとに時間リセット）</string>
+    <string name="mode_desc_custom">問題数か時間を自分で選べます</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">印刷</string>
+    <string name="menu_guide">使い方</string>
+    <string name="menu_settings">設定</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">アプリを終了しますか？</string>
+    <string name="exit_message">本当に終了してもいいですか？</string>
+    <string name="exit_stay">続ける</string>
+    <string name="exit_confirm">終了</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">1つ目の数</string>
+    <string name="second_number">2つ目の数</string>
+    <string name="dividend">割られる数</string>
+    <string name="divisor">割る数</string>
+    <string name="digit_count">桁数</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">プリントを作る</string>
+    <string name="print_operator">計算</string>
+    <string name="print_level">レベル</string>
+    <string name="print_writing">問題の並べ方</string>
+    <string name="print_horizontal">横書き</string>
+    <string name="print_vertical">縦書き</string>
+    <string name="print_layout">用紙の向き</string>
+    <string name="print_portrait">縦</string>
+    <string name="print_landscape">横</string>
+    <string name="print_paper">用紙サイズ</string>
+    <string name="print_font_size">文字の大きさ</string>
+    <string name="print_with_answers">解答をつける</string>
+    <string name="print_preview">プレビュー</string>
+    <string name="print_export">PDFを書き出す</string>
+    <string-array name="print_size_names">
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+        <item>特大</item>
+    </string-array>
+    <string name="print_saved">プリントを保存しました</string>
+    <string name="print_save_failed">PDFを保存できませんでした</string>
+    <string name="print_no_viewer">PDFを開けるアプリがありません</string>
+    <string name="print_file_name">そろばんプリント_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">ピンチまたはダブルタップで拡大</string>
+    <string name="preview_regenerate">別の問題</string>
+    <string name="preview_download">ダウンロード</string>
+    <string name="preview_failed">プレビューを作成できませんでした</string>
+    <plurals name="preview_title_pages">
+        <item quantity="other">プレビュー（%dページ）</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">そろばん 練習プリント</string>
+    <string name="worksheet_info">計算：%1$s   •   レベル：%2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">カスタム（%1$d桁・%2$d桁）</string>
+    <string name="worksheet_level_custom_div">カスタム（割られる数%1$d桁、割る数%2$d桁）</string>
+    <string name="worksheet_level_custom_chain">カスタム（%1$d桁）</string>
+    <string name="worksheet_name">名前：</string>
+    <string name="worksheet_date">日付：</string>
+    <string name="worksheet_time">時間：</string>
+    <string name="worksheet_score">点数：</string>
+    <string name="worksheet_answers">解答</string>
+    <string name="worksheet_page">%1$d/%2$dページ</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">プレイ中</string>
+    <string name="settings_game_sound">ゲームの音</string>
+    <string name="settings_game_sound_desc">正解・不正解、完了、ミニゲームの音</string>
+    <string name="settings_tap_sound">タップ音</string>
+    <string name="settings_tap_sound_desc">ボタンとそろばんの珠の音</string>
+    <string name="settings_vibrate">キーを押したときに振動</string>
+    <string name="settings_vibrate_desc">キーを押すたびに軽く振動します</string>
+    <string name="settings_screen_on">画面をつけたままにする</string>
+    <string name="settings_screen_on_desc">ゲーム中は画面が消えません</string>
+    <string name="settings_section_language">言語</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_section_format">表示形式</string>
+    <string name="settings_format_hint">枠をタップすると表示のしかたを変えられます</string>
+    <string name="settings_version">Soroban Math · バージョン %s</string>
+    <string name="settings_saved">設定を保存しました</string>
+    <string name="settings_section_about">アプリについて</string>
+    <string name="settings_author">作者</string>
+    <string name="settings_designer">グラフィックデザイン</string>
+    <string name="settings_contact">お問い合わせ</string>
+    <string name="feedback_subject">Soroban Mathへのご意見</string>
+    <string name="no_email_app">メールアプリが見つかりません</string>
+    <string-array name="format_labels">
+        <item>小数点</item>
+        <item>日付</item>
+        <item>時刻</item>
+        <item>かけ算</item>
+        <item>わり算</item>
+        <item>正解／不正解</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">戻る</string>
+    <string name="guide_next">次へ</string>
+    <string name="guide_done">完了</string>
+    <string name="guide_show_me">お手本を見る</string>
+    <string name="guide_try">そろばんの珠を動かしましょう ↑</string>
+    <string name="guide_correct">✓ 正解！ › で次へ</string>
+    <string name="guide_basic_title">基本</string>
+    <string name="guide_basic_desc">そろばんの各部分と数の置き方</string>
+    <string name="guide_add_desc">そのまま足す・小さなお友だち（5の補数）・大きなお友だち（10の補数）</string>
+    <string name="guide_sub_desc">珠を減らす：足し算の逆</string>
+    <string name="guide_mul_desc">1桁ずつ掛けて、2マスの枠に足していく</string>
+    <string name="guide_div_desc">「割る – 立てる – 掛ける – 引く」でアメを分ける</string>
+    <string name="guide_mul2_title">2桁のかけ算</string>
+    <string name="guide_mul2_desc">1回ごとに右へ1桁ずらし、部分積を足していく</string>
+    <string name="guide_div2_title">2桁のわり算</string>
+    <string name="guide_div2_desc">アメを箱に詰める：左へ3桁、最初の数字、商を戻す</string>
+    <string name="guide_hand_thumb">親指</string>
+    <string name="guide_hand_thumb_job">一珠を上げる</string>
+    <string name="guide_hand_index">人さし指</string>
+    <string name="guide_hand_index_job">一珠を下げる\n五珠をはじく</string>
+    <string name="guide_basics_1">そろばんの世界へようこそ！ここでは基本と、そろばんの各部分の名前を一緒に学んでいこうね！</string>
+    <string name="guide_basics_2">そろばんに名前なんて覚える必要ある？木の枠に珠がいくつか付いてるだけじゃん！</string>
+    <string name="guide_basics_3">シンプルだからこそ、どの部分にもちゃんと役目があるんだ。まわりを囲む木の縁は<b>枠</b>。全体を固定しておくためのものだよ。</string>
+    <string name="guide_basics_4">真ん中を横切って、そろばんを上下2段に分けている木の棒が<b>梁</b>。ここがいちばん大事な部分！</string>
+    <string name="guide_basics_5">黄金ルール：<b>梁にくっついている珠だけを数える</b>。梁から離れている珠はお休み中で、何の値もないんだ。</string>
+    <string name="guide_basics_6">サッカーみたいなもの？ピッチにいる選手だけが試合に出てて、ベンチの選手は数えないってこと？</string>
+    <string name="guide_basics_7">その通り！今はどの珠も梁にくっついていないから、そろばんは0を表しているよ。</string>
+    <string name="guide_basics_8">珠が通っている縦の棒1本1本が<b>桁</b>。1つの桁には0から9までの数字がちょうど1つ入るよ。</string>
+    <string name="guide_basics_9">梁の下には珠が4つあって、<b>一珠</b>っていうんだ。梁にくっついた一珠は1つにつき1。</string>
+    <string name="guide_basics_11">一珠を3つ上にはじいて梁にくっつけると、3になるよ。</string>
+    <string name="guide_basics_12">そろばんを0に戻すことを<b>ご破算</b>っていうんだ。珠を全部梁から離せばいいだけだよ。</string>
+    <string name="guide_basics_14">梁の上には珠が1つだけ。これが<b>五珠</b>で、1つで5の値があるんだ。</string>
+    <string name="guide_basics_15">1つで一珠5つ分？桁に一珠を9つ付ければ数えやすいのに、なんでそうしないの？</string>
+    <string name="guide_basics_16">9つもあると目で1つずつ数えないといけないけど、五珠1つと一珠いくつかなら、ぱっと見ただけでわかるからね。だから1つの桁は珠5つだけで、0から9まで全部表せるんだ！</string>
+    <string name="guide_basics_17">五珠を下にはじいて梁にくっつけ、5を置いてみよう。</string>
+    <string name="guide_basics_18">これで5のできあがり！</string>
+    <string name="guide_basics_19">今度は一珠をあと2つ上にはじいて、7（5 + 2）を置こう。</string>
+    <string name="guide_basics_20">次は自分だけでやってみて！</string>
+    <string name="guide_basics_21">ご破算して0にしてから、8を置いてみよう。</string>
+    <string name="guide_basics_22">すごい！これで1つの桁に0から9までどの数でも置けるようになったね！</string>
+    <string name="guide_basics_30">でも1つの桁は9までだよね。11とか51とか151を置きたいときは？</string>
+    <string name="guide_basics_31">そのときは隣の桁も使うんだ！</string>
+    <string name="guide_basics_32">いちばん右の桁が<b>一の位</b>を受け持つよ。</string>
+    <string name="guide_basics_33">左へ1つずれるごとに、10倍大きな位になる。十の位、</string>
+    <string name="guide_basics_34">百の位、</string>
+    <string name="guide_basics_35">千の位。</string>
+    <string name="guide_basics_39">あれ、梁に小さな黒い点があるよ。何のためにあるの？</string>
+    <string name="guide_basics_40">それは<b>定位点</b>。いちばん右の桁の点が一の位の目印。そこから3桁ごとにまた点があって、千、百万…を表すんだ。</string>
+    <string name="guide_basics_41">1,000,000と書くときのカンマと同じだね。点を見ればすぐ千や百万の位置がわかって、1桁ずつ数えなくていいんだ。</string>
+    <string name="guide_basics_42">例えば14を置いてみよう！</string>
+    <string name="guide_basics_43">十の位の桁で一珠を1つ、次に一の位の桁で一珠を4つはじこう。</string>
+    <string name="guide_basics_44">最後のチャレンジ！258を左から右へ置いてみよう：</string>
+    <string name="guide_basics_45">まず百の位の桁、次に十の位の桁、最後に一の位の桁。</string>
+    <string name="guide_basics_46">できた！</string>
+    <string name="guide_basics_47">これでそろばんの部品の名前、はじき方、数の置き方、ご破算がわかったね。たし算のレッスンに進んで、計算を始めよう！</string>
+    <string name="guide_basic_14_via">（0に払う）</string>
+    <string name="guide_basic_14_target">（8を置く）</string>
+    <string name="guide_note_bar">梁</string>
+    <string name="guide_note_lower">一珠 = 1</string>
+    <string name="guide_note_upper">五珠 = 5</string>
+    <string name="guide_place_ones">一の位</string>
+    <string name="guide_place_tens">十の位</string>
+    <string name="guide_place_hundreds">百の位</string>
+    <string name="guide_place_thousands">千の位</string>
+    <string name="guide_name_soc">リス</string>
+    <string name="guide_name_nhim">ハリネズミ</string>
+    <string name="guide_add_1">足し算へようこそ！これから一緒に、そろばんでの足し方を学びましょう！</string>
+    <string name="guide_add_2">まず1つ目の数をそろばんに置き、次に2つ目の数を左から右へ（上の位が先、一の位が後）足していきます。</string>
+    <string name="guide_add_3">イメージしやすいように、一緒に例をやってみましょう！</string>
+    <string name="guide_add_4">21 + 13を計算してみましょう！</string>
+    <string name="guide_add_5">まず、21を置きます。</string>
+    <string name="guide_add_6">次に、13を足します。</string>
+    <string name="guide_add_7">最初に、十の位の一珠を1つ上げます（+10）。</string>
+    <string name="guide_add_8">次に、一の位の一珠を3つ上げます（+3）。</string>
+    <string name="guide_add_9">これで計算の答えは34になりました。</string>
+    <string name="guide_add_10">なるほど！けっこう簡単だね！</string>
+    <string name="guide_add_try_1">簡単でしょう！では、この問題をやってみてください！</string>
+    <string name="guide_add_try_2">32 + 11を計算してみましょう！</string>
+    <string name="guide_add_try_3">まず、32を置いてください。</string>
+    <string name="guide_add_try_4">次に11を足します：十の位の一珠を1つ上げて（+10）、</string>
+    <string name="guide_add_try_5">一の位の一珠を1つ上げます（+1）。</string>
+    <string name="guide_add_try_6">正解です！よくできました！</string>
+    <string name="guide_add_11">あれ！この計算だと、十の位（2 + 1）も一の位（1 + 3）も、上げられる珠がちゃんと残っていたね。</string>
+    <string name="guide_add_12">でも、その桁に足せる一珠がもう残っていなかったらどうするの？</string>
+    <string name="guide_add_13">ふふ！そう聞かれると思って、例を用意しておきましたよ！</string>
+    <string name="guide_add_14">まず、そろばんに4を置きます。</string>
+    <string name="guide_add_15">次に3を足したいのですが、一の位にはもう上げられる一珠がありません。</string>
+    <string name="guide_add_16">ここで五珠（5）を借ります。これを<b>小さなお友だち（5の補数）</b>と呼びます：</string>
+    <string name="guide_add_little_1">そろばんでは、足して5になる2つの数を、お互いの「<b>小さなお友だち</b>」と呼びます。</string>
+    <string name="guide_add_little_2">小さなお友だちの組は（2 - 3）と（1 - 4）です。</string>
+    <string name="guide_add_little_3">ある桁に（1〜4の数を）足したいのに、そのまま動かせる<b>一珠</b>（1の値）が足りず、<b>五珠</b>（5の値）はまだ空いていて使えるとき。</string>
+    <string name="guide_add_little_4">そのときは<b>五珠</b>を下ろし（+5）、足す数の「<b>小さなお友だち</b>」の分だけ<b>一珠</b>を下ろします。</string>
+    <string name="guide_add_little_5">わかりやすいように、さっきの問題に戻りましょう！</string>
+    <string name="guide_add_little_6">いま、そろばんには一珠が4つ上がっています。ここに3を足したいのですが、一珠はもう足りないので、上を見て五珠がまだ使われていないか確かめます。</string>
+    <string name="guide_add_17">五珠はまだ使われていませんね。なので、五珠を下ろします（+5）。</string>
+    <string name="guide_add_18">次に、足す数の「<b>小さなお友だち</b>」の分だけ一珠を下ろします。3の小さなお友だちは2なので、一珠を2つ下ろします（+3 = (+5) − 2）。</string>
+    <string name="guide_add_19">もっとわかりやすいように、もう1つ例をやってみましょう：3 + 4！</string>
+    <string name="guide_add_20">まず、1つ目の数の3を置いてください。</string>
+    <string name="guide_add_21">次に4を足します。でも一の位には一珠が1つしか残っていなくて足りないので、<b>五珠</b>（5）を借ります：<b>五珠</b>を下ろしてください。</string>
+    <string name="guide_add_22">いいですね！でも覚えていますか？4の小さなお友だちは1なので、今度は一珠を1つ減らします（+4 = (+5) − 1）。</string>
+    <string name="guide_add_23"><b>一珠</b>を1つ下ろしてください（−1）。</string>
+    <string name="guide_add_24">すばらしい！これで、一珠が足りないときの足し方がわかりましたね！</string>
+    <string name="guide_add_25">ちょっと頭がくらくらしてきたよ！</string>
+    <string name="guide_add_26">でもこの方法は、答えが10より小さいときしか使えないよね？</string>
+    <string name="guide_add_27">もっと大きな計算で、1つの桁だけじゃどうにもならないときはどうするの？</string>
+    <string name="guide_add_28">そのときは左の桁の力を借ります。もっと親しみやすい名前で言うと<b>大きなお友だち（10の補数）</b>です！</string>
+    <string name="guide_add_big_1">そろばんでは、足して10になる2つの数を、お互いの「<b>大きなお友だち</b>」と呼びます。</string>
+    <string name="guide_add_big_2"><b>大きなお友だち</b>の組は（1 - 9）、（2 - 8）、（3 - 7）、（4 - 6）、（5 - 5）です。</string>
+    <string name="guide_add_big_3">いまの桁に動かせる珠が足りないとき（足して9を超えるとき）は、左の桁（1つ上の位）から10を借りるしかありません。</string>
+    <string name="guide_add_big_4">足すとき：左の桁の珠を1つ上げ（+10）、いまの桁から足す数の「<b>大きなお友だち</b>」を減らします。</string>
+    <string name="guide_add_29">例えば9 + 6：そろばんは9です。一の位には6を足す余裕がないので、</string>
+    <string name="guide_add_30">左の桁（十の位）の一珠を1つ上げます（+10）。</string>
+    <string name="guide_add_31">6の<b>大きなお友だち</b>は4です。</string>
+    <string name="guide_add_33">次に、いまの桁から珠を4つ減らします（+6 = (+10) − 4）。</string>
+    <string name="guide_add_34">では、もう1問やってみましょう！</string>
+    <string name="guide_add_35">そろばんは8です。自分で7を足してみましょう！</string>
+    <string name="guide_add_36">完成です！足し算の3つの基本、そのまま足す、5の補数（小さなお友だち）、10の補数（大きなお友だち）を身につけましたね。</string>
+    <string name="guide_sub_1">引き算へようこそ！これから一緒に、そろばんでの引き方を学びましょう！</string>
+    <string name="guide_sub_2">引き算は足し算の逆です。引くときは珠を梁から離します。順番は同じく左から右へ（上の位が先、一の位が後）。</string>
+    <string name="guide_sub_3">足し算の逆？じゃあ一珠は下ろして、五珠は上げるってこと？</string>
+    <string name="guide_sub_4">その通り！のみこみが早いですね！イメージしやすいように、一緒に例をやってみましょう！</string>
+    <string name="guide_sub_5">36 − 15を計算してみましょう！</string>
+    <string name="guide_sub_6">まず、36を置きます。</string>
+    <string name="guide_sub_7">次に、15を引きます。</string>
+    <string name="guide_sub_8">最初に、十の位の一珠を1つ下ろします（−10）。</string>
+    <string name="guide_sub_9">次に、一の位で5を引きます：五珠を上げます（−5）。</string>
+    <string name="guide_sub_10">これで計算の答えは21になりました。</string>
+    <string name="guide_sub_11">引き算も足し算と同じくらい簡単なんだね！どの桁にも引ける珠がちゃんとあったよ。</string>
+    <string name="guide_sub_12">でも、引ける一珠が足りない桁だったらどうするの？</string>
+    <string name="guide_sub_13">ふふ！そう聞かれると思っていましたよ！7 − 3の例を見てみましょう！</string>
+    <string name="guide_sub_14">まず、そろばんに7を置きます。</string>
+    <string name="guide_sub_15">次に3を引きたいのですが、一の位には一珠が2つしかありません。</string>
+    <string name="guide_sub_16">ここでまた<b>小さなお友だち（5の補数）</b>の出番です！実は、前の授業で説明した使い方は<b>小さなお友だち</b>の力のほんの一部なんです！</string>
+    <string name="guide_sub_little_1">説明する前に、前の授業を少しおさらいしましょう！</string>
+    <string name="guide_sub_little_2">そろばんでは、足して5になる2つの数を、お互いの「<b>小さなお友だち</b>」と呼びます。</string>
+    <string name="guide_sub_little_3">小さなお友だちの組は（2 - 3）と（1 - 4）です。</string>
+    <string name="guide_sub_little_4">ある桁で（1〜4の数を）足す<b>または引く</b>とき、そのまま動かせる<b>一珠</b>が足りなければ<b>五珠</b>の力を借ります。足すときは五珠が空いていること、引くときは五珠が使われていること（梁まで下ろしてあること）が条件です。</string>
+    <string name="guide_sub_little_5">引くとき：<b>五珠</b>を上げ（−5）、引く数の「<b>小さなお友だち</b>」の分だけ<b>一珠</b>を上げます。</string>
+    <string name="guide_sub_little_6">わかりやすいように、さっきの例に戻りましょう！</string>
+    <string name="guide_sub_little_7">いま、そろばんは7です（五珠1つと一珠2つ）。ここから3を引きたいのですが、一珠は2つしかなくて足りません。そこで、上を見て五珠が使われているか確かめます。</string>
+    <string name="guide_sub_17"><b>五珠</b>は使われていますね（下ろしてあります）。なので、五珠を上げます（−5）。</string>
+    <string name="guide_sub_18">次に、引く数の「<b>小さなお友だち</b>」の分だけ一珠を上げます。3の小さなお友だちは2なので、一珠を2つ上げます（−3 = (−5) + 2）。</string>
+    <string name="guide_sub_19">ほら！簡単でしょう？</string>
+    <string name="guide_sub_20">あっ！足し算とまったく同じで、符号が逆になるだけだね！</string>
+    <string name="guide_sub_21">今度はあなたの番です：そろばんは6です。自分で2を引いてみましょう！</string>
+    <string name="guide_sub_hint_5">ヒント：−2 = −5 + 3</string>
+    <string name="guide_sub_22">正解です！これで、一珠が足りないときの引き方がわかりましたね！</string>
+    <string name="guide_sub_23">じゃあ157 − 71は？十の位は5しかないのに、7なんて引けないよ！</string>
+    <string name="guide_sub_24">そのときは左の桁の力を借ります。それが<b>大きなお友だち（10の補数）</b>です！</string>
+    <string name="guide_sub_big_1"><b>小さなお友だち</b>と同じように、<b>大きなお友だち</b>の本当の力もいまから明らかになります！</string>
+    <string name="guide_sub_big_2">ついでに、前の授業も少しおさらいしましょう！</string>
+    <string name="guide_sub_big_3">そろばんでは、足して10になる2つの数を、お互いの「<b>大きなお友だち</b>」と呼びます。</string>
+    <string name="guide_sub_big_4"><b>大きなお友だち</b>の組は（1 - 9）、（2 - 8）、（3 - 7）、（4 - 6）、（5 - 5）です。</string>
+    <string name="guide_sub_big_5">いまの桁に動かせる珠が足りないとき（足して9を超えるとき、または引ききれないとき）は、左の桁（1つ上の位）から10を借りるしかありません。</string>
+    <string name="guide_sub_big_6">引くとき：左の桁の珠を1つ減らし、いまの桁に引く数の「<b>大きなお友だち</b>」を足します。</string>
+    <string name="guide_sub_big_7">さっそく157 − 71の例から始めましょう！</string>
+    <string name="guide_sub_big_8">71には百の位の数字がない（0とみなす）ので、百の位は1のままです。</string>
+    <string name="guide_sub_big_9">次は十の位：5 − 7。ここでいまの桁は<b>引ける珠が足りません</b>。<b>大きなお友だち</b>の出番です！</string>
+    <string name="guide_sub_25">百の位の一珠を1つ下ろします（−100）。</string>
+    <string name="guide_sub_26">7の大きなお友だちは3なので、十の位に3を足します（+30）。</string>
+    <string name="guide_sub_27">最後は一の位：7 − 1。この桁は一珠が足りているので、一珠を1つ下ろすだけです（−1）。できあがり！</string>
+    <string name="guide_sub_28">どうですか？わかりやすいでしょう？</string>
+    <string name="guide_sub_more">もう1つ例をやってみましょう！</string>
+    <string name="guide_sub_29">そろばんは12です。自分で4を引いてみましょう！</string>
+    <string name="guide_sub_hint_10">ヒント：−4 = −10 + 6</string>
+    <string name="guide_sub_30">わかった！引き算は足し算を逆にやるだけなんだね！</string>
+    <string name="guide_sub_yes">その通りです！</string>
+    <string name="guide_sub_31">これで引き算の3つの基本、そのまま引く、5の補数（小さなお友だち）、10の補数（大きなお友だち）を身につけましたね。足し算とちょうど逆の動きです。</string>
+    <string name="guide_mul_1">掛け算へようこそ！そろばんでの掛け算を一緒に学びましょう！</string>
+    <string name="guide_mul_2">はいはい！最初はいつも通り、まず1つ目の数を置くんだよね？！へへっ、わかってるもん！</string>
+    <string name="guide_mul_3">よく復習しているね！でも今日はちょっと違います。掛け算ではそろばんを空のままにして、<b>問題の数は置かず</b>、<b>部分積を順に足して</b>いきます。</string>
+    <string name="guide_mul_4">へえ、じゃあ答えはどの桁に置くの？</string>
+    <string name="guide_mul_5">34\u00A0×\u00A04を見てみましょう！まず、桁数を数えます。34は2桁、4は1桁、合わせて3桁です。</string>
+    <string name="guide_mul_6">だから積は<b>右から3番目の桁</b>から始めます。</string>
+    <string name="guide_mul_7">1回掛けるごとに2桁の部分積ができます。それをこの<b>2マスの光る枠</b>に置きます。十の位は左のマス、一の位は右のマスです。</string>
+    <string name="guide_mul_8">左から掛けます：3\u00A0×\u00A04\u00A0=\u00A012。左のマスに1、右のマスに2を置きましょう。</string>
+    <string name="guide_mul_9">1回目ができました！珠はそのままにして、枠を右に1桁ずらします。</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016：左のマスに1、右のマスに6を足します。</string>
+    <string name="guide_mul_11">正解！よくできました！</string>
+    <string name="guide_mul_12">なるほど！1桁ずつ掛けて、枠に足していけばいいんだね！</string>
+    <string name="guide_mul_13">でも、2\u00A0×\u00A04\u00A0=\u00A08みたいに積が1桁だったら、どっちのマスに置くの？</string>
+    <string name="guide_mul_14">いい質問だね！23\u00A0×\u00A04を見てみよう！</string>
+    <string name="guide_mul_15">10より小さい積は、いつも<b>前に0をつけて</b>2桁と考えます：2\u00A0×\u00A04\u00A0=\u00A008。</string>
+    <string name="guide_mul_16">左のマスは0のまま、右のマスに8を置きます。</string>
+    <string name="guide_mul_17">枠を右に1桁ずらします。3\u00A0×\u00A04\u00A0=\u00A012：左のマスに1、右のマスに2を足します。</string>
+    <string name="guide_mul_18">すばらしい！前に0をつけたおかげで、8がちゃんと正しい場所に入りました。</string>
+    <string name="guide_mul_19">あっ！0をつければ桁がずれないんだね！</string>
+    <string name="guide_mul_20">今度はあなたの番です：42\u00A0×\u00A03！全部で3桁なので、枠は3番目の桁から始まります。1回目（4\u00A0×\u00A03）を自分で計算して枠に置きましょう！</string>
+    <string name="guide_mul_hint_1">ヒント：4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">枠が右に1桁ずれました。2回目（2\u00A0×\u00A03）も自分で計算して、そろばんに足しましょう！</string>
+    <string name="guide_mul_hint_2">ヒント：2\u00A0×\u00A03\u00A0=\u00A006（左のマスは0のまま、右のマスに6）</string>
+    <string name="guide_mul_22">すごいね！掛け算って思ったほど難しくないんだね！</string>
+    <string name="guide_mul_23">完成！1桁の数を掛ける3つのステップを覚えました：桁数の合計で始める位置を決める、10より小さい積は前に0をつける、枠を右にずらして足していく。</string>
+    <string name="guide_div_1">割り算へようこそ！四則計算の最後です。一緒にがんばりましょう！</string>
+    <string name="guide_div_2">わかった！掛け算と同じで、そろばんは空のままだよね？！</string>
+    <string name="guide_div_3">今度は逆なんです！割り算は<b>アメを分ける</b>のと同じ。アメがないと分けられませんよね。だから<b>アメの数</b>（割られる数）を先に右側の桁に置き、左側の桁には<b>1人何個もらえるか</b>（商）を置きます。</string>
+    <string name="guide_div_4">毎回、4拍子の呪文を覚えておこう：<b>割る – 立てる – 掛ける – 引く！</b></string>
+    <string name="guide_div_5">まずは簡単に：リスはアメを8個持っていて、4人の友だちで同じ数ずつ分けます。いちばん右の桁に8を置きましょう。</string>
+    <string name="guide_div_6">1人2個だね！でも、2はどの桁に置くの？</string>
+    <string name="guide_div_7">覚えるのは<b>ルール1つだけ</b>：商はいつも、割っている部分の最後の数字から<b>左へ2桁</b>の所に立てます。赤い矢印（商）はいつも茶色の矢印からちょうど2桁です。</string>
+    <string name="guide_div_8"><b>割る – 立てる</b>：8\u00A0÷\u00A04\u00A0=\u00A02、赤い矢印の桁に2を置きます。</string>
+    <string name="guide_div_9"><b>掛ける – 引く</b>：4人に2個ずつ、全部で2\u00A0×\u00A04\u00A0=\u00A08個配りました。茶色の矢印の桁から8を引きます。</string>
+    <string name="guide_div_10">アメがなくなりました！左で商を読みます：1人2個です。</string>
+    <string name="guide_div_11">割る – 立てる – 掛ける – 引く！かんたん！</string>
+    <string name="guide_div_12">今度はアメが84個、やっぱり4人で分けます。右の2桁に84を置きましょう。</string>
+    <string name="guide_div_13">十の位から。8だけで4で割れるので、<b>8から左へ2桁</b>です。</string>
+    <string name="guide_div_15"><b>掛ける – 引く</b>：2\u00A0×\u00A04\u00A0=\u00A08、茶色の矢印の桁から8を引きます。</string>
+    <string name="guide_div_16">残りの4個はどうするの？</string>
+    <string name="guide_div_17">同じようにやります！割っている部分は4なので、<b>4から左へ2桁</b>です。</string>
+    <string name="guide_div_18"><b>割る – 立てる</b>：4\u00A0÷\u00A04\u00A0=\u00A01、赤い矢印の桁に1を置きます。</string>
+    <string name="guide_div_19"><b>掛ける – 引く</b>：1\u00A0×\u00A04\u00A0=\u00A04、茶色の矢印の桁から4を引きます。</string>
+    <string name="guide_div_20">正解！1人21個です。</string>
+    <string name="guide_div_21">でも、アメが156個で3人で分けるとき、最初の数字が1だったら？1個を3人では分けられないよ！</string>
+    <string name="guide_div_22">いい質問！まず右の3桁に156を置きましょう。</string>
+    <string name="guide_div_23">1では3で割れないので、<b>次の数字もあわせて</b>15にします。割っている部分の最後の数字は5なので、<b>5から左へ2桁</b>です。</string>
+    <string name="guide_div_24"><b>割る – 立てる</b>：15\u00A0÷\u00A03\u00A0=\u00A05、赤い矢印の桁に5を置きます。</string>
+    <string name="guide_div_25"><b>掛ける – 引く</b>：5\u00A0×\u00A03\u00A0=\u00A015、15を引きます。</string>
+    <string name="guide_div_26">ぼくにやらせて！残りは6：6はそのまま3で割れるから、6から左へ2桁！</string>
+    <string name="guide_div_27">正解！<b>割る – 立てる</b>：6\u00A0÷\u00A03\u00A0=\u00A02。</string>
+    <string name="guide_div_28"><b>掛ける – 引く</b>：2\u00A0×\u00A03\u00A0=\u00A06、6を引きます。</string>
+    <string name="guide_div_29">すばらしい！1人52個です。</string>
+    <string name="guide_div_30">ちょっとしたコツ：引いたあと、<b>残りは必ず割る数より小さく</b>なります。まだ同じか大きければ、商が小さすぎたということです！</string>
+    <string name="guide_div_31">今度はあなたの番です：741\u00A0÷\u00A03！右の3桁に741を置いて、呪文どおりに自分でやってみましょう！</string>
+    <string name="guide_div_est" formatted="true"><b>割る – 立てる</b>：%s</string>
+    <string name="guide_div_back" formatted="true"><b>掛ける – 引く</b>：%s</string>
+    <string name="guide_div_hint_1">ヒント：7は3で割れるので7から左へ2桁；7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">ヒント：2\u00A0×\u00A03\u00A0=\u00A06、6を引く（残り1、3より小さいのでOK）</string>
+    <string name="guide_div_hint_3">ヒント：1では割れないので4もあわせて14、4から左へ2桁；14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">ヒント：4\u00A0×\u00A03\u00A0=\u00A012、14から12を引く（残り2）</string>
+    <string name="guide_div_hint_5">ヒント：2では割れないので1もあわせて21、1から左へ2桁；21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">ヒント：7\u00A0×\u00A03\u00A0=\u00A021、21を引く</string>
+    <string name="guide_div_32">すごいね！こんなふうにアメを分けるなら、一日中でもできるよ！</string>
+    <string name="guide_div_33">完成！覚えておこう：<b>割る – 立てる – 掛ける – 引く</b>、そして商はいつも割っている部分の最後の数字から<b>左へ2桁</b>です。</string>
+    <string name="guide_mul2_1">掛け算におかえりなさい！今日は2桁の数を掛けてみましょう！</string>
+    <string name="guide_mul2_2">2桁？じゃあ置く部分積がもっと増えるってこと？</string>
+    <string name="guide_mul2_3">その通り！でもやり方は前と同じです。そろばんを空にしたまま、数字を1組ずつ掛けて<b>2マスの枠に足して</b>いきます。</string>
+    <string name="guide_mul2_4">23\u00A0×\u00A012を計算しましょう！桁数を数えます。23は2桁、12は2桁、合わせて4桁です。</string>
+    <string name="guide_mul2_5">だから積は<b>右から4番目の桁</b>から始めます。</string>
+    <string name="guide_mul2_6"><b>1回目</b>：23の2を取り、12の各数字（1、次に2）に順に掛けます。</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002：左のマスは0のまま、右のマスに2を置きます。</string>
+    <string name="guide_mul2_8">枠を右に1桁ずらします。2\u00A0×\u00A02\u00A0=\u00A004：左のマスは0のまま、右のマスに4を置きます。</string>
+    <string name="guide_mul2_9">2回目の3のときは、枠はどこに置くの？また4番目の桁に戻るの？</string>
+    <string name="guide_mul2_10">違うよ！3は2の1つ右の位にあるから、<b>2回目は1回目より1桁右から始めます</b>。</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003：左のマスは0のまま、右のマスに3を足します（4\u00A0+\u00A03：小さなお友だちで +5\u00A0−2）。</string>
+    <string name="guide_mul2_12">枠を右に1桁ずらします。3\u00A0×\u00A02\u00A0=\u00A006：左のマスは0のまま、右のマスに6を置きます。</string>
+    <string name="guide_mul2_13">正解！よくできました！</string>
+    <string name="guide_mul2_14">なるほど！1回ごとに1桁右にずれて、部分積が自然に足されていくんだね！</string>
+    <string name="guide_mul2_15">今度はあなたの番です：32\u00A0×\u00A013！全部で4桁なので、枠は4番目の桁から始まります。</string>
+    <string name="guide_mul2_add" formatted="true"><b>%s</b>を計算して枠に足しましょう！</string>
+    <string name="guide_mul2_hint_1">ヒント：3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">ヒント：3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">ヒント：2\u00A0×\u00A01\u00A0=\u00A002（右のマスは9なので、2を足すには大きなお友だち）</string>
+    <string name="guide_mul2_hint_4">ヒント：2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">すごいね！2桁の掛け算も思ったほど難しくないんだね！</string>
+    <string name="guide_mul2_17">完成！覚えておこう：数字1組ごとに部分積が1つでき、1つ目の数の次の数字に進むときは枠を1桁右にずらします。</string>
+    <string name="guide_div2_1">割り算におかえりなさい！今日は2桁の数で割ってみましょう！</string>
+    <string name="guide_div2_2">2桁？やっぱり割る – 立てる – 掛ける – 引くなの？</string>
+    <string name="guide_div2_3">同じ呪文だよ！違うのは<b>小さな3つ</b>だけ。1つずつ見ていきましょう。</string>
+    <string name="guide_div2_4">たとえばリスがアメを768個持っていて、1箱に32個ずつ詰めるとします。何箱できるでしょう？まず右の3桁に768を置きましょう。</string>
+    <string name="guide_div2_5">7個じゃ32個入りの箱は作れないよ！</string>
+    <string name="guide_div2_6">その通り。だから次の数字もあわせて76にします。</string>
+    <string name="guide_div2_7">ここで<b>違い その1</b>：割る数が2桁なので、商は割っている部分の最後の数字（6）から<b>左へ3桁</b>（2桁ではなく）の所に立てます。どうして3桁なのか？このあと自分で気づけますよ！</string>
+    <string name="guide_div2_8">76÷32……考えただけで目が回りそう……！</string>
+    <string name="guide_div2_9"><b>違い その2</b>：数全体で割らなくていいんです！<b>それぞれの最初の数字</b>だけを見ます：7\u00A0÷\u00A03\u00A0=\u00A02。</string>
+    <string name="guide_div2_10"><b>割る – 立てる</b>：赤い矢印の桁に2を置きます。</string>
+    <string name="guide_div2_11">掛ける – 引くはどうするの？2\u00A0×\u00A032なんて暗算できないよ！</string>
+    <string name="guide_div2_12"><b>違い その3</b>：数全体を計算しなくていいんです！32の<b>1桁ずつ</b>に掛けて、掛け算のときと同じ<b>2マスの枠</b>で引きます。枠は商のすぐ右から始まります。</string>
+    <string name="guide_div2_13"><b>掛ける – 引く</b>：2\u00A0×\u00A03\u00A0=\u00A006、枠で引きます：左のマス0、右のマス6。</string>
+    <string name="guide_div2_14"><b>掛ける – 引く</b>：枠を右に1桁ずらします。2\u00A0×\u00A02\u00A0=\u00A004、04を引きます。</string>
+    <string name="guide_div2_15">あっ！どうして3桁なのかわかった！枠が2回動く（32が2桁だから）と、ちょうど6に届くんだ！</string>
+    <string name="guide_div2_16">正解！1桁の数で割るときは枠が1回だけなので2桁。割る数が1桁増えるごとに、1桁ずつ増えます。</string>
+    <string name="guide_div2_17">76から引いて残りは12、32より小さいのでOK。前の課のチェックのコツ、覚えてる？</string>
+    <string name="guide_div2_18">ぼくにやらせて！12じゃ1箱にならないから、8もあわせて128、8から左へ3桁。最初の数字で：12\u00A0÷\u00A03\u00A0=\u00A04！</string>
+    <string name="guide_div2_19">正解！<b>割る – 立てる</b>：赤い矢印の桁に4を置きます。</string>
+    <string name="guide_div2_20"><b>掛ける – 引く</b>：4\u00A0×\u00A03\u00A0=\u00A012、枠で引きます。</string>
+    <string name="guide_div2_21"><b>掛ける – 引く</b>：枠を右にずらします。4\u00A0×\u00A02\u00A0=\u00A008、08を引きます。</string>
+    <string name="guide_div2_22">アメがなくなりました！左で商を読みます：24箱です。</string>
+    <string name="guide_div2_23">最初の数字だけ見ていたら、見積もりを間違えることはないの？</string>
+    <string name="guide_div2_24">あります。でも<b>大きすぎることはあっても、小さすぎることはありません</b>。116\u00A0÷\u00A029を見てみよう。右の3桁に116を置きましょう。</string>
+    <string name="guide_div2_25">11では29個の箱にならないので116、6から左へ3桁。最初の数字で：11\u00A0÷\u00A02\u00A0=\u00A05。</string>
+    <string name="guide_div2_26"><b>割る – 立てる</b>：5を置きます。</string>
+    <string name="guide_div2_27"><b>掛ける – 引く</b>：5\u00A0×\u00A02\u00A0=\u00A010、枠で引きます。</string>
+    <string name="guide_div2_28"><b>掛ける – 引く</b>：枠を右にずらします。5\u00A0×\u00A09\u00A0=\u00A045……</string>
+    <string name="guide_div2_29">あれ！枠には16しかないよ、45なんて引けない！</string>
+    <string name="guide_div2_30">大丈夫！それは<b>大きく見積もりすぎた</b>しるし。<b>商を戻す</b>技を使います：商から1を引いて（5を4に）……</string>
+    <string name="guide_div2_31">……その1箱分で引きすぎた分を返します：1\u00A0×\u00A02\u00A0=\u00A002、最初の枠に戻して：右のマスに2を足します。</string>
+    <string name="guide_div2_32"><b>掛ける – 引く</b>：新しい商でもう一度：4\u00A0×\u00A09\u00A0=\u00A036、36を引きます。</string>
+    <string name="guide_div2_33">すばらしい！116\u00A0÷\u00A029\u00A0=\u00A04箱。珠の上でそのまま直せるので、やり直さなくていいんです！</string>
+    <string name="guide_div2_34">ちょっとしたコツ：割る数の一の位が<b>7、8、9</b>（29、38など）だと大きく見積もりがちなので、気をつけてね！</string>
+    <string name="guide_div2_35">今度はあなたの番です：672\u00A0÷\u00A021！右の3桁に672を置きましょう。</string>
+    <string name="guide_div2_hint_1">ヒント：67で割れるので7から左へ3桁；最初の数字で：6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">ヒント：3\u00A0×\u00A02\u00A0=\u00A006、商のすぐ右の枠で06を引く</string>
+    <string name="guide_div2_hint_3">ヒント：枠を右に1桁ずらす；3\u00A0×\u00A01\u00A0=\u00A003、03を引く（残り42）</string>
+    <string name="guide_div2_hint_4">ヒント：4では足りないので42、2から左へ3桁；最初の数字で：4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">ヒント：2\u00A0×\u00A02\u00A0=\u00A004、商のすぐ右の枠で04を引く</string>
+    <string name="guide_div2_hint_6">ヒント：枠を右にずらす；2\u00A0×\u00A01\u00A0=\u00A002、02を引く</string>
+    <string name="guide_div2_36">すごいね！こうやってアメを箱に詰めるなら、ぼくにもできるよ！</string>
+    <string name="guide_div2_37">完成！3つを覚えよう：<b>左へ3桁</b>、<b>最初の数字で見積もる</b>、<b>引けなければ商を戻す</b>。</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">目次</string>
+    <string name="guide_sec_add">そのまま足す</string>
+    <string name="guide_sec_sub">そのまま引く</string>
+    <string name="guide_sec_little">小さなお友だち（5の補数）</string>
+    <string name="guide_sec_big">大きなお友だち（10の補数）</string>
+    <string name="guide_sec_mul">積をどこに置く？</string>
+    <string name="guide_sec_mul_zero">10より小さい部分積</string>
+    <string name="guide_sec_div">割る – 立てる – 掛ける – 引く</string>
+    <string name="guide_sec_div_more">足りないときは次の数字も</string>
+    <string name="guide_sec_div2">左へ3桁、最初の数字を見る</string>
+    <string name="guide_sec_div2_back">大きすぎたら商を戻す</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">シェア</string>
+    <string name="share_text">%sで暗算を練習しよう！</string>
+    <string name="answer_soroban">そろばん</string>
+    <string name="play">プレイ</string>
+    <string name="chart">グラフ</string>
+    <string name="no_results">まだ結果がありません</string>
+    <string name="best_scores_title">自己ベスト</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">まだデータがありません。</string>
+    <string name="chart_empty_line2">何回か遊んでみよう！</string>
+    <string name="chart_best">自己ベスト : %s</string>
+    <string name="chart_average">平均 : %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">練習</string>
+    <string name="write_answer">答えを書く</string>
+    <string name="key_delete">消す</string>
+    <string name="question_no">%d問目</string>
+    <string name="question_no_of">%1$d/%2$d問目</string>
+    <string name="question_no_correct">%1$d問目 · 正解：%2$d</string>
+    <string name="time_up_toast">時間切れ！</string>
+    <string name="feedback_correct">せいかい！</string>
+    <string name="feedback_wrong">ざんねん…</string>
+    <string name="feedback_answer_is">せいかいは %1$s</string>
+    <string name="feedback_retry">やり直す</string>
+    <string name="feedback_next">つぎへ</string>
+    <string name="pause_title">いちじていし</string>
+    <string name="pause_message">もんだいはかくれていて、タイマーもとまっています。</string>
+    <string name="pause_resume">つづける</string>
+    <string name="pause_quit">やめる</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">完了！</string>
+    <string name="summary_result">結果</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">フリーそろばん</string>
+    <string name="home_games">ミニゲーム</string>
+    <string name="home_achievements">実績</string>
+    <string name="coming_soon">近日公開！</string>
+    <string name="back">戻る</string>
+    <string name="abacus_menu">オプション</string>
+    <string name="abacus_columns">桁数</string>
+    <string name="abacus_show_digits">数字を表示</string>
+    <string name="abacus_clear">クリア</string>
+    <string name="practice_abacus_answer">そろばんで答える</string>
+    <string name="practice_abacus_answer_hint">そろばんの数が答えの欄に出ます</string>
+    <string name="submit_answer">答えを送る</string>
+    <string name="abacus_not_supported">そろばんは対応していません</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">そろばん探偵</string>
+    <string name="game_soi_desc">珠を見て数を当てたり、数を見てそろばんを探したり。そろばんに慣れたい初心者にぴったり。</string>
+    <string name="soi_new">NEW</string>
+    <string name="soi_mode_label">遊び方</string>
+    <string name="soi_mode_read">そろばんを読む</string>
+    <string name="soi_mode_read_desc">珠を見て、正しい数を選ぼう。</string>
+    <string name="soi_mode_find">そろばんを探す</string>
+    <string name="soi_mode_find_desc">数を見て、その数のそろばんをタッチしよう。</string>
+    <string name="soi_mode_mixed">ミックス</string>
+    <string name="soi_mode_mixed_desc">読む問題5問、探す問題5問をランダムに。</string>
+    <string name="soi_columns_label">桁数</string>
+    <string name="soi_range">%1$s〜%2$sの数 · 全%3$d問</string>
+    <string name="soi_record_label">ベスト · %1$s · %2$d桁</string>
+    <string name="soi_record_value">%1$d/%2$d問正解 · %3$s</string>
+    <string name="soi_record_none">まだ記録がありません。遊んでみよう！</string>
+    <string name="soi_start">スタート</string>
+    <string name="soi_progress">第%1$d問 / %2$d</string>
+    <string name="soi_read_prompt">そろばんの数はいくつ？</string>
+    <string name="soi_find_prompt">この数のそろばんをタッチしよう</string>
+    <string name="soi_next">次へ</string>
+    <string name="soi_exit">ゲームをやめる</string>
+    <string name="soi_choice_abacus">そろばん %1$d</string>
+    <string name="soi_you_picked">選んだそろばんは %1$s です。</string>
+    <string name="soi_hint_count">五珠は1ではなく5だよ！</string>
+    <string name="soi_hint_upper">五珠をよく見て：梁についているときだけ5と数えるよ。</string>
+    <string name="soi_hint_idle">梁についている珠だけを数えよう。離れている珠は数えないよ。</string>
+    <string name="soi_hint_one">梁についている一珠をもう一度数えよう。</string>
+    <string name="soi_hint_other">左の桁から順に読もう。</string>
+    <string name="soi_done">クリア！</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">問正解</string>
+    <string name="soi_by_read">読む %1$d/%2$d</string>
+    <string name="soi_by_find">探す %1$d/%2$d</string>
+    <string name="soi_time">タイム</string>
+    <string name="soi_best_streak">最長連続正解</string>
+    <string name="soi_focus">要チェック：%1$s（%2$d回ミス）</string>
+    <string name="soi_focus_count">五珠 = 5</string>
+    <string name="soi_focus_upper">五珠</string>
+    <string name="soi_focus_idle">梁についた珠</string>
+    <string name="soi_focus_one">一珠の数え方</string>
+    <string name="soi_focus_other">桁ごとの読み方</string>
+    <string name="soi_new_record">新記録！</string>
+    <string name="soi_play_again">もう一度</string>
+    <string name="soi_change_mode">遊び方を変える</string>
+    <string name="pairs_title">なかよしペア</string>
+    <string name="game_pairs_desc">5の補数と10の補数の組み合わせを、反射的に答えられるように練習しよう。</string>
+    <string name="pairs_pick_label">1つまたは両方を選ぶ</string>
+    <string name="pairs_small">5の補数</string>
+    <string name="pairs_small_desc">合わせて5：−1 = −5 + …</string>
+    <string name="pairs_big">10の補数</string>
+    <string name="pairs_big_desc">合わせて10：−4 = −10 + …</string>
+    <string name="pairs_both">両方</string>
+    <string name="pairs_range">1回 %1$d 問</string>
+    <string name="pairs_pick_one">始めるには少なくとも1つ選んでね</string>
+    <string name="pairs_record_label">ベスト · %1$s</string>
+    <string name="pairs_hint">%1$s と %2$s はペア：%1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">もっと練習したいペア</string>
+    <string name="game_flash_desc">数字が次々に光って表示されます。頭の中のそろばんで足し合わせよう。</string>
+    <string name="flash_ladder">日本の級・段</string>
+    <string name="flash_ladder_desc">日本のフラッシュ暗算検定にならった20級から8段までの28段階。10問中7問正解で合格。</string>
+    <string name="flash_custom">自由設定</string>
+    <string name="flash_custom_desc">桁数、口数、速さを自分で決める。</string>
+    <string name="flash_level_label">級・段</string>
+    <string name="flash_kyu">%1$d級</string>
+    <string name="flash_shodan">初段</string>
+    <string name="flash_dan">%1$d段</string>
+    <string name="flash_level_info">%1$d桁 · %2$d口 · %3$s秒</string>
+    <string name="flash_status_none">未挑戦</string>
+    <string name="flash_status_passed">合格 · 最高 %1$d/%2$d</string>
+    <string name="flash_status_tried">最高 %1$d/%2$d · 合格まで %3$d問</string>
+    <string name="flash_prev_level">前の級</string>
+    <string name="flash_next_level">次の級</string>
+    <string name="flash_digits_label">桁数</string>
+    <string name="flash_terms_label">口数（1問の数の個数）</string>
+    <string name="flash_time_label">合計時間</string>
+    <string name="flash_seconds">%1$s秒</string>
+    <string name="flash_per_number">1口あたり %1$s秒</string>
+    <string name="flash_ops_label">計算</string>
+    <string name="flash_add_only">たし算のみ</string>
+    <string name="flash_add_sub">たし算とひき算</string>
+    <string name="flash_less">減らす</string>
+    <string name="flash_more">増やす</string>
+    <string name="flash_note">1回 %1$d 問。光る数字を見て頭の中で足し、合計を入力しよう。</string>
+    <string name="flash_right">正解！</string>
+    <string name="flash_answer_was">答え：%1$s</string>
+    <string name="flash_replay">もう一度見る</string>
+    <string name="flash_pass">合格！</string>
+    <string name="flash_near">あと少し</string>
+    <string name="flash_fail">もっと練習しよう</string>
+    <string name="flash_pass_detail">%1$sに合格しました。</string>
+    <string name="flash_near_detail">合格には %1$d/%2$d 問正解が必要。もう一度挑戦！</string>
+    <string name="flash_fail_detail">やさしい級に挑戦するか、この級をもう一度練習しよう。</string>
+    <string name="flash_go_next">%1$sに進む</string>
+    <string name="flash_countdown_start">スタート！</string>
+    <string name="flash_custom_detail">%1$d桁 · %2$d口 · %3$s秒</string>
+    <string name="flash_change">設定を変える</string>
+    <string name="guide_replay">↻ もう一度</string>
+    <string name="guide_reset">↺ やり直す</string>
+    <string name="guide_intro_title">はじめに</string>
+    <string name="guide_intro_desc">そろばんとは何か、ふつうの計算とどう違うのか</string>
+    <string name="guide_sec_intro_origin">そろばんのルーツ</string>
+    <string name="guide_sec_intro_diff">ふつうの計算との違い</string>
+    <string name="guide_sec_intro_anzan">暗算と脳のトレーニング</string>
+    <string name="guide_intro_1">こんにちは！ぼくの森へようこそ！ここにはすごく楽しい計算の秘密が、きみに見つけてもらうのを待って--</string>
+    <string name="guide_intro_2">あっ！リスじゃない！何してるの？</string>
+    <string name="guide_intro_3">ん？手に持ってるそれ、何？食べもの？</string>
+    <string name="guide_intro_4">ハリネズミか。目の前にあるものが全部食べものってわけじゃないよ！これは日本のそろばんなんだ。</string>
+    <string name="guide_intro_5">中国のそろばん「算盤（スワンパン）」から来ていて、そのあと日本人がもっと軽くて使いやすいように簡単にしたんだよ。</string>
+    <string name="guide_intro_6">簡単にした？よく見ると、たしかにスワンパンのほうがそろばんより珠が多いね！</string>
+    <string name="guide_intro_7">珠をこっそり隠して、食べものの貯金にしたんでしょ？</string>
+    <string name="guide_intro_8">本当に簡単にしたんだってば！日本人は余分な珠をなくして、上2つ・下5つから、今の上1つ・下4つにしたんだ。</string>
+    <string name="guide_intro_9">それにもう一度言うけど、これは食べものじゃない！</string>
+    <string name="guide_intro_10">食べものじゃないなら、何に使うの？</string>
+    <string name="guide_intro_11">へへ、知りたい？今回だけ特別に教えてあげる。このそろばんで計算したり、超高速の暗算を練習したりしてるんだ！</string>
+    <string name="guide_intro_12">今どき珠をパチパチはじいてる暇なんてある？ぼくだって、電卓をポチポチすれば答えが出るって知ってるよ！</string>
+    <string name="guide_intro_13">それに、ちょっと計算するためにこんなかさばるものを持ち歩く人なんていないよ。せいぜい棒で地面に式を書くくらいでしょ！</string>
+    <string name="guide_intro_14">ねえ、本当のこと教えてよ。珠を取って食べたりしないって約束するから！</string>
+    <string name="guide_intro_15">食べることしか頭にないんだから！そろばんの計算がふつうの計算とどれだけ違うか、見せてあげる！</string>
+    <string name="guide_intro_key">でもその前に読み方を。五珠は5、一珠は1つにつき1、そして梁にくっついている珠だけを数える。ここの一の位の桁は5 + 3 = 8。十の位の桁は一珠が3つで3。つまり、そろばんは38を表しているんだ。</string>
+    <string name="guide_intro_16">1つ目の違い：ふつう紙や地面にたし算・ひき算・かけ算の式を書くときは、右から左へ計算するよね？</string>
+    <string name="guide_intro_17">そうそう！まず一の位、それから十の位、百の位。</string>
+    <string name="guide_intro_18">でもそろばんは逆なんだ！たし算でもひき算でも、かけ算でもわり算でも、いつも左から右へ計算する。目が文字を読むのと同じ向きだよ！</string>
+    <string name="guide_intro_19">うーん…でも答えが合っていれば、右から計算したっていいんじゃない？</string>
+    <string name="guide_intro_20">誰かが問題を読み上げるときを考えてみて。「さんじゅうはち たす にじゅうご」。先に聞こえるのは十の位でしょ？</string>
+    <string name="guide_intro_21">左から計算すれば、聞きながらどんどん珠をはじける。数を全部聞き終わってから一の位に戻る必要はないんだ。</string>
+    <string name="guide_intro_22">しかも、計算し終わる前に答えがだいたいどれくらいかわかっちゃう！</string>
+    <string name="guide_intro_23">じゃあそろばんなら、左から右へそのまままっすぐ計算できるってこと？</string>
+    <string name="guide_intro_24">その通り！数を聞いた順番のまま珠をはじけばいい。順番をひっくり返す必要なんてないんだ！</string>
+    <string name="guide_intro_25">信じられない！</string>
+    <string name="guide_intro_26">でも、それだけじゃないよ！</string>
+    <string name="guide_intro_27">2つ目。ふつうの計算だと、繰り上がりや繰り下がりを頭で覚えておかないといけないよね。</string>
+    <string name="guide_intro_28">そうだね！さっきの38 + 25なら、8 + 5 = 13で、3を書いて1繰り上がり。次に3 + 2 = 5に繰り上がりの1を足して6、答えは63。</string>
+    <string name="guide_intro_29">途中の数を覚えておかなきゃいけないから、ふつうの計算は右から左にやるしかないってこと？</string>
+    <string name="guide_intro_30">その通り！紙に一度書いた数字は直しにくいから、小さい位から計算して、繰り上がりがあるか確かめるんだ。</string>
+    <string name="guide_intro_31">じゃあそろばんには繰り上がりがないの？さっきの38 + 25で、十の位の桁が5から6に変わったのを見たよ！</string>
+    <string name="guide_intro_32">よく見てるね！繰り上がりはあるよ。でも1繰り上がるときは、左の桁に珠を1つはじくだけ。<b>珠が代わりに覚えてくれる</b>から、頭で覚えておく必要はないんだ！</string>
+    <string name="guide_intro_33">それに、そろばんのたし算はどれも<b>決まった指の動き</b>なんだ。桁が8で、5を足したい？手はもう知ってる。左の桁に1を入れて、この桁の五珠を払う。8 + 5がいくつか考えなくていいんだよ！</string>
+    <string name="guide_intro_34">タッチタイピングと同じで、キーボードを見なくても指が勝手に文字を見つけるんだ。</string>
+    <string name="guide_intro_35">そんなズルい計算方法があっていいの！</string>
+    <string name="guide_intro_36">じゃあ頑張って途中の数を覚えなくても、正しい動きをすれば答えが出てくるってこと！</string>
+    <string name="guide_intro_37">その通り！何桁もある計算のほうが1桁より簡単なことだってある。13 + 31なら一気に珠を上げるだけ…</string>
+    <string name="guide_intro_38">でも4 + 6だと、一の位の桁には6を足すだけの珠が残ってない。そこでちょっとしたコツが必要なんだけど、それはたし算のレッスンで教えるね！</string>
+    <string name="guide_intro_39">ふーん、いい話だけど、まだ1つ問題があるよ！電卓に頼りたくないとしても…</string>
+    <string name="guide_intro_40">…さっきも言ったけど、ちょっと計算するためだけに、こんなかさばるものをどこへでも持ち歩けないでしょ？</string>
+    <string name="guide_intro_41">ちょうどいいところを突いてくれたね！</string>
+    <string name="guide_intro_42">それがそろばんのいちばんおもしろいところ、「暗算」。頭の中のそろばんで計算するんだ！</string>
+    <string name="guide_intro_43">手が慣れてくると、脳がそろばんを「写真」に撮って頭の中にしまうんだ。暗算するときは、珠が頭の中で踊るのを思い浮かべるだけ！</string>
+    <string name="guide_intro_44">だからぼくがそろばんを習うのは電卓の代わりにするためじゃなくて、脳の「ジム」みたいなものなんだ！</string>
+    <string name="guide_intro_45">続けて練習している人の多くが、集中が長く続くようになった、数を映像で覚えられるようになった、数への反応がずっと速くなった、と感じているよ。</string>
+    <string name="guide_intro_46">おもしろそう！相手が電卓を取り出す前に暗算で終わらせちゃうなんて、かっこいい！へへへ！</string>
+    <string name="guide_intro_47">リス！今すぐこのそろばんの使い方を教えて！</string>
+    <string name="guide_intro_48">準備はいい？これからの道のりは、基本 → たし算・ひき算 → かけ算・わり算 → 暗算の練習。まずは基本から始めよう！</string>
+</resources>

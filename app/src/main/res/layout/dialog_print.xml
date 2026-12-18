@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dialog In phiếu bài tập ra PDF (nút In ở trang chủ, xem print/PrintDialog): chọn phép toán, cấp độ,
+     kiểu viết (hàng ngang / hàng dọc), bố cục giấy, khổ giấy, số câu và có kèm đáp án hay không -->
+<!-- Khung ngoài chừa lề trên/phải để nút X tròn đỏ nằm đè lên góc trên bên phải của khung gỗ -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_print_dialog"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:text="@string/print_title"
+                android:textColor="#5A3A1E"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+
+            <!-- Phép toán -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/print_operator"
+                    android:textColor="#4A2F1A"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_print_operator"
+                    android:layout_width="160dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_dialog_spinner"
+                    android:popupBackground="#FFF6E0"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <!-- Tổng hợp: các phép được trộn trên phiếu (bật/tắt), chỉ hiện khi phép toán là Tổng hợp -->
+            <LinearLayout
+                android:id="@+id/layout_print_mixed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_print_mix_add"
+                        style="@style/MixedOpToggle"
+                        android:layout_marginEnd="6dp"
+                        android:text="@string/op_add"/>
+
+                    <TextView
+                        android:id="@+id/btn_print_mix_sub"
+                        style="@style/MixedOpToggle"
+                        android:text="@string/op_sub"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_print_mix_mul"
+                        style="@style/MixedOpToggle"
+                        android:layout_marginEnd="6dp"
+                        android:text="@string/op_mul"/>
+
+                    <TextView
+                        android:id="@+id/btn_print_mix_div"
+                        style="@style/MixedOpToggle"
+                        android:text="@string/op_div"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Phép chia có dư (đáp án ghi "thương dư số dư"): chỉ hiện khi phép toán là Chia hoặc Tổng hợp -->
+            <TextView
+                android:id="@+id/btn_print_remainder"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_dialog_toggle"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="@string/print_remainder"
+                android:textColor="@color/text_dialog_toggle"
+                android:textSize="15sp"
+                android:visibility="gone"/>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Cấp độ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/print_level"
+                    android:textColor="#4A2F1A"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_print_level"
+                    android:layout_width="160dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_dialog_spinner"
+                    android:popupBackground="#FFF6E0"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+
+            <!-- Số chữ số: chỉ hiện khi cấp độ là Tùy chỉnh, nhãn đổi theo phép toán -->
+            <LinearLayout
+                android:id="@+id/layout_print_digits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Vạch ngăn với mục Cấp độ, ẩn cùng khối Số chữ số -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="#335A3A1E"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_print_digit1_label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/first_number"
+                        android:textColor="#4A2F1A"
+                        android:textSize="15sp"/>
+
+                    <Spinner
+                        android:id="@+id/spinner_print_digit1"
+                        android:layout_width="160dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_dialog_spinner"
+                        android:popupBackground="#FFF6E0"
+                        android:spinnerMode="dropdown"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_print_digit2_label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/second_number"
+                        android:textColor="#4A2F1A"
+                        android:textSize="15sp"/>
+
+                    <Spinner
+                        android:id="@+id/spinner_print_digit2"
+                        android:layout_width="160dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_dialog_spinner"
+                        android:popupBackground="#FFF6E0"
+                        android:spinnerMode="dropdown"/>
+                </LinearLayout>
+
+                <!-- Kỹ năng: chỉ các kỹ năng dùng được với số chữ số đang chọn (CustomDigitPicker); ẩn với Tổng hợp -->
+                <LinearLayout
+                    android:id="@+id/layout_print_skill"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/skill_label"
+                        android:textColor="#4A2F1A"
+                        android:textSize="15sp"/>
+
+                    <Spinner
+                        android:id="@+id/spinner_print_skill"
+                        android:layout_width="160dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_dialog_spinner"
+                        android:popupBackground="#FFF6E0"
+                        android:spinnerMode="dropdown"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Kiểu viết phép tính -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/print_writing"
+                android:textColor="#4A2F1A"
+                android:textSize="15sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_print_horizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_dialog_toggle"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:text="@string/print_horizontal"
+                    android:textColor="@color/text_dialog_toggle"
+                    android:textSize="15sp"/>
+
+                <TextView
+                    android:id="@+id/btn_print_vertical"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_dialog_toggle"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:text="@string/print_vertical"
+                    android:textColor="@color/text_dialog_toggle"
+                    android:textSize="15sp"/>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Bố cục giấy -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/print_layout"
+                android:textColor="#4A2F1A"
+                android:textSize="15sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_print_portrait"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_dialog_toggle"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:text="@string/print_portrait"
+                    android:textColor="@color/text_dialog_toggle"
+                    android:textSize="15sp"/>
+
+                <TextView
+                    android:id="@+id/btn_print_landscape"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_dialog_toggle"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:text="@string/print_landscape"
+                    android:textColor="@color/text_dialog_toggle"
+                    android:textSize="15sp"/>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Khổ giấy -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/print_paper"
+                    android:textColor="#4A2F1A"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_print_paper"
+                    android:layout_width="160dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_dialog_spinner"
+                    android:popupBackground="#FFF6E0"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Cỡ chữ câu hỏi: chữ càng to thì các câu càng giãn rộng -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/print_font_size"
+                    android:textColor="#4A2F1A"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_print_size"
+                    android:layout_width="160dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_dialog_spinner"
+                    android:popupBackground="#FFF6E0"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Số câu -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/question_count"
+                    android:textColor="#4A2F1A"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_print_count"
+                    android:layout_width="160dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_dialog_spinner"
+                    android:popupBackground="#FFF6E0"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+
+            <!-- Vạch ngăn mờ giữa các mục -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="10dp"
+                android:background="#335A3A1E"/>
+
+            <!-- Kèm trang đáp án ở cuối file -->
+            <TextView
+                android:id="@+id/btn_print_answers"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_dialog_toggle"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="@string/print_with_answers"
+                android:textColor="@color/text_dialog_toggle"
+                android:textSize="15sp"/>
+
+            <!-- Xem trước phiếu / Xuất file PDF -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btn_print_preview"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_dialog_toggle"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="serif"
+                    android:gravity="center"
+                    android:text="@string/print_preview"
+                    android:textColor="#4A2F1A"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/btn_print_ok"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_dialog_ok_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="serif"
+                    android:gravity="center"
+                    android:text="@string/print_export"
+                    android:textColor="#FFF6E0"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Nút X tròn đỏ: tâm nút trùng góc trên bên phải khung, không cuộn theo nội dung -->
+    <ImageView
+        android:id="@+id/btn_print_close"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/bg_close_red"
+        android:clickable="true"
+        android:contentDescription="@string/close"
+        android:elevation="4dp"
+        android:focusable="true"
+        android:padding="8dp"
+        android:src="@drawable/ic_close" />
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ô chọn dạng viên thuốc nền kem viền gỗ, mũi tên tròn bên phải -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFBF0"/>
+            <corners android:radius="24dp"/>
+            <stroke android:width="2dp" android:color="#8B5A2B"/>
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_dropdown_circle"
+        android:gravity="end|center_vertical"
+        android:right="8dp"/>
+</layer-list>

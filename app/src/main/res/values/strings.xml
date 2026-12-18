@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chữ hiển thị của app (tiếng Anh, ngôn ngữ mặc định: máy dùng ngôn ngữ app chưa hỗ trợ thì hiện file này).
+         Thêm ngôn ngữ mới: chép file này sang res/values-<mã>/strings.xml (ví dụ values-vi) rồi dịch phần chữ,
+         giữ nguyên name và các chỗ %d, %s, %1$d… Thêm mã vào AppSettings.LANGUAGE_CODES để hiện trong Cài đặt. -->
+    <string name="app_name" translatable="false">Soroban Math</string>
+    <string name="home_title" translatable="false">Soroban\nMath</string>
+    <!-- Tác giả: hiện ở mục Giới thiệu trong Cài đặt, giống nhau ở mọi ngôn ngữ -->
+    <string name="author_name" translatable="false">Nguyễn Văn Huy</string>
+    <string name="designer_name" translatable="false">Passer</string>
+    <string name="author_email" translatable="false">toiodayne1@gmail.com</string>
+    <string name="app_copyright" translatable="false">© 2026 Nguyễn Văn Huy</string>
+
+    <!-- Dùng chung -->
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="time">Time</string>
+    <string name="correct_answers">Correct</string>
+    <string name="question_count">Questions</string>
+
+    <plurals name="questions">
+        <item quantity="one">%d question</item>
+        <item quantity="other">%d questions</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="chain_length">Numbers</string>
+    <plurals name="chain_numbers">
+        <item quantity="one">%d number</item>
+        <item quantity="other">%d numbers</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="one">%d digit</item>
+        <item quantity="other">%d digits</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">Mixed</string>
+    <string name="op_add">Addition</string>
+    <string name="op_sub">Subtraction</string>
+    <string name="op_mul">Multiplication</string>
+    <string name="op_div">Division</string>
+    <string name="op_mitori">Chain Sums</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">Starter</string>
+    <string name="level_elementary">Basic</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+    <string name="level_difficulty">Difficulty:</string>
+    <string name="level_abacus_on_hint">Off: answer with the number keypad</string>
+    <string name="level_custom">Custom</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">Custom %1$d×%2$d</string>
+    <string name="level_custom_div_short">Custom %1$d:%2$d</string>
+    <string name="level_custom_chain">Custom %1$d-digit</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">Skill</string>
+    <string name="skill_all">All skills</string>
+    <string name="skill_direct">Direct</string>
+    <string name="skill_small">Small friends</string>
+    <string name="skill_big">Big friends</string>
+    <string name="skill_combo">Big + small friends</string>
+    <string name="skill_mul_1">2-digit partial products</string>
+    <string name="skill_mul_2">With 06 products</string>
+    <string name="skill_mul_3">Factor with 0</string>
+    <string name="skill_div_1">Exact trial quotient</string>
+    <string name="skill_div_2">Quotient with 0</string>
+    <string name="skill_div_3">Adjust quotient by 1</string>
+    <string name="skill_div_4">Adjust quotient by 2+</string>
+    <string name="level_div_3">2-digit divisor</string>
+    <string name="level_div_4">Adjust the quotient</string>
+    <string name="mixed_ops_need_one">Choose at least one operation</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>2-digit partial product</item>
+        <item>1-digit partial product (06)</item>
+        <item>0 in the middle (skip a rod)</item>
+        <item>Exact trial quotient</item>
+        <item>Carrying a remainder</item>
+        <item>Quotient digit 0</item>
+        <item>Lower the trial quotient</item>
+        <item>Raise the trial quotient</item>
+        <item>Adjust quotient by 2+</item>
+        <item>Division with remainder</item>
+        <item>0 at the end of a factor</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">With remainder</string>
+    <string name="worksheet_answer_remainder">%1$s R%2$s</string>
+    <string-array name="skill_names_abacus">
+        <item>@string/skill_direct</item>
+        <item>@string/skill_small</item>
+        <item>@string/skill_big</item>
+        <item>@string/skill_combo</item>
+    </string-array>
+    <string-array name="skill_names_mul">
+        <item>@string/skill_mul_1</item>
+        <item>@string/skill_mul_2</item>
+        <item>@string/skill_mul_3</item>
+    </string-array>
+    <string-array name="skill_names_div">
+        <item>@string/skill_div_1</item>
+        <item>@string/skill_div_2</item>
+        <item>@string/skill_div_3</item>
+        <item>@string/skill_div_4</item>
+    </string-array>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">Speed</string>
+    <string name="mode_time">Time</string>
+    <string name="mode_streak">Streak</string>
+    <string name="mode_custom">Custom</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="one">how fast you can finish %d question</item>
+        <item quantity="other">how fast you can finish %d questions</item>
+    </plurals>
+    <string name="mode_desc_minutes">how many questions you can finish in %d min</string>
+    <string name="mode_desc_streak">how many in a row you get right, the timer resets each question</string>
+    <string name="mode_desc_custom">choose the number of questions or minutes yourself</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">Print</string>
+    <string name="menu_guide">Guide</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">Exit the app?</string>
+    <string name="exit_message">Are you sure you want to exit?</string>
+    <string name="exit_stay">Stay</string>
+    <string name="exit_confirm">Exit</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">First number</string>
+    <string name="second_number">Second number</string>
+    <string name="dividend">Dividend</string>
+    <string name="divisor">Divisor</string>
+    <string name="digit_count">Digits</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">Print worksheet</string>
+    <string name="print_operator">Operation</string>
+    <string name="print_level">Level</string>
+    <string name="print_writing">Problem layout</string>
+    <string name="print_horizontal">Horizontal</string>
+    <string name="print_vertical">Vertical</string>
+    <string name="print_layout">Orientation</string>
+    <string name="print_portrait">Portrait</string>
+    <string name="print_landscape">Landscape</string>
+    <string name="print_paper">Paper size</string>
+    <string name="print_font_size">Font size</string>
+    <string name="print_with_answers">Include answer key</string>
+    <string name="print_preview">Preview</string>
+    <string name="print_export">Export PDF</string>
+    <string-array name="print_size_names">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Extra large</item>
+    </string-array>
+    <string name="print_saved">Worksheet saved</string>
+    <string name="print_save_failed">Couldn\'t save the PDF</string>
+    <string name="print_no_viewer">No app found to open PDFs</string>
+    <string name="print_file_name">Worksheet_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">Pinch or double-tap to zoom</string>
+    <string name="preview_regenerate">New set</string>
+    <string name="preview_download">Download</string>
+    <string name="preview_failed">Couldn\'t create the preview</string>
+    <plurals name="preview_title_pages">
+        <item quantity="one">Preview (%d page)</item>
+        <item quantity="other">Preview (%d pages)</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">SOROBAN WORKSHEET</string>
+    <string name="worksheet_info">Operation: %1$s   •   Level: %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">Custom (%1$d &amp; %2$d digits)</string>
+    <string name="worksheet_level_custom_div">Custom (%1$d-digit dividend, %2$d-digit divisor)</string>
+    <string name="worksheet_level_custom_chain">Custom (%1$d-digit numbers)</string>
+    <string name="worksheet_name">Name:</string>
+    <string name="worksheet_date">Date:</string>
+    <string name="worksheet_time">Time:</string>
+    <string name="worksheet_score">Score:</string>
+    <string name="worksheet_answers">ANSWER KEY</string>
+    <string name="worksheet_page">Page %1$d/%2$d</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">WHILE PLAYING</string>
+    <string name="settings_game_sound">Game sounds</string>
+    <string name="settings_game_sound_desc">Right/wrong, finishing a set and mini games</string>
+    <string name="settings_tap_sound">Tap sounds</string>
+    <string name="settings_tap_sound_desc">Button clicks and abacus beads</string>
+    <string name="settings_vibrate">Vibrate on key press</string>
+    <string name="settings_vibrate_desc">Light vibration on each keypad tap</string>
+    <string name="settings_screen_on">Keep screen on</string>
+    <string name="settings_screen_on_desc">The screen won\'t turn off during a game</string>
+    <string name="settings_section_language">LANGUAGE</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_section_format">FORMAT</string>
+    <string name="settings_format_hint">Tap a box to change how it\'s shown</string>
+    <string name="settings_version">Soroban Math · version %s</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_author">Author</string>
+    <string name="settings_designer">Graphic designer</string>
+    <string name="settings_contact">Contact</string>
+    <string name="feedback_subject">Soroban Math feedback</string>
+    <string name="no_email_app">No email app found</string>
+    <string-array name="format_labels">
+        <item>Decimal</item>
+        <item>Date</item>
+        <item>Time</item>
+        <item>Multiply</item>
+        <item>Divide</item>
+        <item>Right / Wrong</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <!-- Dòng trên cùng bài Hướng dẫn: tên bài · bước / số bước -->
+    <string name="guide_progress_titled" translatable="false">%1$s · %2$d / %3$d</string>
+    <!-- Chữ trên nút hàng dưới bài Hướng dẫn: mũi tên quanh chữ Quay lại / Tiếp / Xong đã dịch -->
+    <string name="guide_lesson_back" translatable="false">‹  %1$s</string>
+    <string name="guide_lesson_next" translatable="false">%1$s  ›</string>
+    <string name="guide_lesson_done" translatable="false">%1$s  ✓</string>
+    <string name="guide_back">Back</string>
+    <string name="guide_next">Next</string>
+    <string name="guide_done">Done</string>
+    <string name="guide_show_me">Show me</string>
+    <string name="guide_try">Move the beads on the abacus ↑</string>
+    <string name="guide_correct">✓ Correct! Tap › to continue</string>
+    <string name="guide_basic_title">Basics</string>
+    <string name="guide_basic_desc">Parts of the abacus and how to set numbers</string>
+    <string name="guide_add_desc">Direct, Little Friend (5\'s complement), Big Friend (10\'s complement)</string>
+    <string name="guide_sub_desc">Take beads away — the reverse of addition</string>
+    <string name="guide_mul_desc">Multiply digit by digit, add partial products in the 2-cell box</string>
+    <string name="guide_div_desc">Sharing candy with the chant Divide – Write – Multiply – Subtract</string>
+    <string name="guide_mul2_title">Multiply by 2 digits</string>
+    <string name="guide_mul2_desc">Each round moves 1 rod right, partial products add up</string>
+    <string name="guide_div2_title">Divide by 2 digits</string>
+    <string name="guide_div2_desc">Packing candy into boxes: 3 rods back, first digit, give back</string>
+    <!-- Bài Cơ bản: hội thoại Sóc (dạy) và Nhím (hỏi), mỗi dòng một câu (guide/GuideLessons) -->
+    <!-- Bài Cơ bản (viết lại có thuật ngữ) -->
+    <string name="guide_hand_thumb">Thumb</string>
+    <string name="guide_hand_thumb_job">Pushes lower beads up</string>
+    <string name="guide_hand_index">Index finger</string>
+    <string name="guide_hand_index_job">Pulls lower beads down\nFlicks the upper bead</string>
+    <string name="guide_basics_1">Welcome to Soroban! Here we\'ll learn the basics together, and the names of all the parts of the abacus!</string>
+    <string name="guide_basics_2">Why learn names for an abacus? It\'s just a wooden frame with some beads!</string>
+    <string name="guide_basics_3">It\'s simple, which is exactly why every part has its own job. The wooden border around it is the <b>frame</b>, and it just holds everything in place.</string>
+    <string name="guide_basics_4">The wooden bar across the middle that splits the abacus into two levels is the <b>beam</b>. It\'s the most important part!</string>
+    <string name="guide_basics_5">The golden rule: <b>only beads touching the beam count</b>. Beads away from the beam are resting and are worth nothing.</string>
+    <string name="guide_basics_6">Like football? Only the players on the pitch count as playing, not the ones on the bench?</string>
+    <string name="guide_basics_7">Exactly! Right now no bead is touching the beam, so the abacus shows 0.</string>
+    <string name="guide_basics_8">Each vertical stick that the beads slide on is a <b>rod</b>. Each rod holds exactly one digit, from 0 to 9.</string>
+    <string name="guide_basics_9">Below the beam there are 4 beads, called <b>lower beads</b>. Each lower bead touching the beam is worth 1.</string>
+    <string name="guide_basics_11">Flick 3 lower beads up to the beam to set the number 3.</string>
+    <string name="guide_basics_12">Bringing the abacus back to 0 is called <b>clearing the abacus</b>: just flick all the beads away from the beam.</string>
+    <string name="guide_basics_14">Above the beam there is just 1 bead, the <b>upper bead</b>. On its own it is worth 5.</string>
+    <string name="guide_basics_15">One bead worth as much as 5 lower beads? Why not just put 9 lower beads on the rod, so they\'re easy to count?</string>
+    <string name="guide_basics_16">Because with 9 beads your eyes would have to count them one by one, but 1 upper bead and a few lower beads you can read at a glance. That way each rod needs only 5 beads and still shows every number from 0 to 9!</string>
+    <string name="guide_basics_17">Flick the upper bead down to the beam to set the number 5.</string>
+    <string name="guide_basics_18">And there\'s your 5!</string>
+    <string name="guide_basics_19">Now flick 2 more lower beads up to set the number 7 (5\u00A0+\u00A02).</string>
+    <string name="guide_basics_20">Your turn to do it on your own!</string>
+    <string name="guide_basics_21">Clear the abacus to 0, then set the number 8.</string>
+    <string name="guide_basics_22">Great! Now you can set any number from 0 to 9 on one rod!</string>
+    <string name="guide_basics_30">But one rod only goes up to 9. What if I want 11, 51 or 151?</string>
+    <string name="guide_basics_31">Then you use the rods next to it!</string>
+    <string name="guide_basics_32">The rightmost rod holds the <b>ones place</b>.</string>
+    <string name="guide_basics_33">Each rod to the left is a place 10 times bigger: the tens,</string>
+    <string name="guide_basics_34">the hundreds,</string>
+    <string name="guide_basics_35">the thousands.</string>
+    <string name="guide_basics_39">Hey, there are little black dots on the beam. What are they for?</string>
+    <string name="guide_basics_40">Those are <b>unit dots</b>. The dot on the rightmost rod marks the ones place. Every 3 rods there\'s another dot: thousands, millions…</string>
+    <string name="guide_basics_41">Like the commas when you write 1,000,000: one look at the dots tells you where the thousands and millions are, no counting rod by rod.</string>
+    <string name="guide_basics_42">For example, let\'s set the number 14!</string>
+    <string name="guide_basics_43">Flick 1 lower bead on the tens rod, then 4 lower beads on the ones rod.</string>
+    <string name="guide_basics_44">Final challenge! Set the number 258 from left to right:</string>
+    <string name="guide_basics_45">the hundreds rod first, then the tens rod, and the ones rod last.</string>
+    <string name="guide_basics_46">Done!</string>
+    <string name="guide_basics_47">Now you know the parts of the abacus, how to flick, how to set numbers and how to clear the abacus. On to the Addition lesson to start calculating!</string>
+    <string name="guide_basic_14_via">(clear to 0)</string>
+    <string name="guide_basic_14_target">(set 8)</string>
+    <!-- Nhãn chú thích trên bàn tính, tên hàng dưới cột, tên nhân vật trong bài Hướng dẫn -->
+    <string name="guide_note_bar">Bar</string>
+    <string name="guide_note_lower">Lower bead = 1</string>
+    <string name="guide_note_upper">Upper bead = 5</string>
+    <string name="guide_place_ones">Ones</string>
+    <string name="guide_place_tens">Tens</string>
+    <string name="guide_place_hundreds">Hundreds</string>
+    <string name="guide_place_thousands">Thousands</string>
+    <string name="guide_name_soc">Squirrel</string>
+    <string name="guide_name_nhim">Hedgehog</string>
+    <string name="guide_add_1">Welcome to addition! Now let\'s learn how to add on the abacus together!</string>
+    <string name="guide_add_2">First, we set the first number on the abacus, then add the second number from left to right (higher places first, ones last).</string>
+    <string name="guide_add_3">To make it easier to picture, let\'s work through an example together!</string>
+    <string name="guide_add_4">Let\'s try 21 + 13!</string>
+    <string name="guide_add_5">First, we set the number 21.</string>
+    <string name="guide_add_6">Next, add 13.</string>
+    <string name="guide_add_7">Step one: push 1 more lower bead up on the tens rod (+10).</string>
+    <string name="guide_add_8">Next step: push 3 more lower beads up on the ones rod (+3).</string>
+    <string name="guide_add_9">And that gives us the result: 34.</string>
+    <string name="guide_add_10">Oh, so that\'s how it works! Pretty simple!</string>
+    <string name="guide_add_try_1">Simple, right? Now you try this one!</string>
+    <string name="guide_add_try_2">Let\'s try 32 + 11!</string>
+    <string name="guide_add_try_3">First, set the number 32.</string>
+    <string name="guide_add_try_4">Next, add 11: move 1 more lower bead up on the tens rod (+10),</string>
+    <string name="guide_add_try_5">then 1 lower bead on the ones rod (+1).</string>
+    <string name="guide_add_try_6">Exactly! Well done!</string>
+    <string name="guide_add_11">Oh! I noticed that in this problem, the tens (2 + 1) and the ones (1 + 3) both still had enough free beads to move up.</string>
+    <string name="guide_add_12">But what if a rod runs out of lower beads to add?</string>
+    <string name="guide_add_13">Hehe! I knew you\'d ask that, so I\'ve got an example ready for you!</string>
+    <string name="guide_add_14">First, set 4 on the abacus.</string>
+    <string name="guide_add_15">Next we need to add 3, but the ones rod has no lower beads left to move up.</string>
+    <string name="guide_add_16">This is when we borrow the upper bead (5), also known as the <b>Little Friend (5\'s complement)</b>:</string>
+    <string name="guide_add_little_1">In Soroban, two numbers that add up to 5 are each other\'s \"<b>little friend</b>\".</string>
+    <string name="guide_add_little_2">The little friend pairs are (2 - 3) and (1 - 4).</string>
+    <string name="guide_add_little_3">It\'s for when you want to add a number from 1 to 4 on a rod but don\'t have enough <b>lower beads</b> (worth 1) to move directly, while the <b>upper bead</b> (worth 5) is still free to use.</string>
+    <string name="guide_add_little_4">Then we move the <b>upper bead</b> down (+5) and take away the \"<b>little friend</b>\" of the number being added from the <b>lower beads</b>.</string>
+    <string name="guide_add_little_5">To make it clearer, let\'s go back to the earlier question!</string>
+    <string name="guide_add_little_6">The abacus now has 4 lower beads up, and we want to add 3 more. There aren\'t enough lower beads left, so we look up to see whether the upper bead has been used yet.</string>
+    <string name="guide_add_17">The upper bead hasn\'t been used yet, so we move it down (+5).</string>
+    <string name="guide_add_18">Next, take away the \"<b>little friend</b>\" of the number being added. The little friend of 3 is 2, so we move 2 lower beads down (+3 = (+5) − 2).</string>
+    <string name="guide_add_19">To make it even clearer, let\'s do one more example: 3 + 4!</string>
+    <string name="guide_add_20">First, set the first number, 3.</string>
+    <string name="guide_add_21">Next, add 4. But the ones rod has only 1 lower bead left — not enough — so we borrow the <b>upper bead</b> (5): move the <b>upper bead</b> down.</string>
+    <string name="guide_add_22">Great! But remember, the little friend of 4 is 1, so now we take away 1 from the lower beads (+4 = (+5) − 1).</string>
+    <string name="guide_add_23">Move 1 <b>lower bead</b> down (−1).</string>
+    <string name="guide_add_24">Excellent! Now you know how to add when a rod doesn\'t have enough lower beads!</string>
+    <string name="guide_add_25">My brain is starting to hurt a little!</string>
+    <string name="guide_add_26">But this only works when the result is under 10, right?</string>
+    <string name="guide_add_27">What if we get a bigger problem that one rod can\'t handle?</string>
+    <string name="guide_add_28">That\'s when we call on the rod to the left — known by a friendlier name, the <b>Big Friend (10\'s complement)</b>!</string>
+    <string name="guide_add_big_1">In Soroban, two numbers that add up to 10 are each other\'s \"<b>big friend</b>\".</string>
+    <string name="guide_add_big_2">The <b>big friend</b> pairs are (1 - 9), (2 - 8), (3 - 7), (4 - 6) and (5 - 5).</string>
+    <string name="guide_add_big_3">When the current rod doesn\'t have enough beads left (the total goes past 9 when adding), we have to borrow 10 from the rod on the left (the next higher place).</string>
+    <string name="guide_add_big_4">When adding: move 1 bead up on the rod to the left (+10), then take away the \"<b>big friend</b>\" of the number being added on the current rod.</string>
+    <string name="guide_add_29">Example 9 + 6: the abacus shows 9. The ones rod doesn\'t have room to add 6,</string>
+    <string name="guide_add_30">so we move 1 lower bead up on the rod to the left (the tens rod) (+10).</string>
+    <string name="guide_add_31">The <b>big friend</b> of 6 is 4.</string>
+    <string name="guide_add_33">Next, take 4 beads away from the current rod (+6 = (+10) − 4).</string>
+    <string name="guide_add_34">Now let\'s try one more!</string>
+    <string name="guide_add_35">The abacus shows 8. Add 7 on your own!</string>
+    <string name="guide_add_36">Done! You now know the 3 basic ways to add: direct addition, the 5\'s complement (Little Friend) and the 10\'s complement (Big Friend).</string>
+    <string name="guide_sub_1">Welcome to subtraction! Now let\'s learn how to subtract on the abacus together!</string>
+    <string name="guide_sub_2">Subtracting is the reverse of adding: to take away, we move beads away from the bar, still going from left to right (higher places first, ones last).</string>
+    <string name="guide_sub_3">The reverse of adding? So the lower beads move down and the upper bead moves up, right?</string>
+    <string name="guide_sub_4">That\'s right! You\'re quick! To make it easier to picture, let\'s work through an example together!</string>
+    <string name="guide_sub_5">Let\'s try 36 − 15!</string>
+    <string name="guide_sub_6">First, we set the number 36.</string>
+    <string name="guide_sub_7">Next, subtract 15.</string>
+    <string name="guide_sub_8">Step one: move 1 lower bead down on the tens rod (−10).</string>
+    <string name="guide_sub_9">Next step: take away 5 on the ones rod by moving the upper bead up (−5).</string>
+    <string name="guide_sub_10">And that gives us the result: 21.</string>
+    <string name="guide_sub_11">So subtracting is as easy as adding! Every rod had beads ready to take away.</string>
+    <string name="guide_sub_12">But what if a rod doesn\'t have enough lower beads to take away?</string>
+    <string name="guide_sub_13">Hehe! I knew you\'d ask! Let\'s look at the example 7 − 3!</string>
+    <string name="guide_sub_14">First, set 7 on the abacus.</string>
+    <string name="guide_sub_15">Next we need to take away 3, but the ones rod has only 2 lower beads.</string>
+    <string name="guide_sub_16">This is where the <b>Little Friend (5\'s complement)</b> steps in again! Actually, what I explained in the last lesson wasn\'t the <b>Little Friend</b>\'s full power!</string>
+    <string name="guide_sub_little_1">Before I explain, let me quickly recap the last lesson!</string>
+    <string name="guide_sub_little_2">In Soroban, two numbers that add up to 5 are each other\'s \"<b>little friend</b>\".</string>
+    <string name="guide_sub_little_3">The little friend pairs are (2 - 3) and (1 - 4).</string>
+    <string name="guide_sub_little_4">When you want to add <b>or subtract</b> a number from 1 to 4 on a rod but don\'t have enough <b>lower beads</b> to move directly, we call on the <b>upper bead</b>: when adding, the upper bead must be free; when subtracting, it must be in use (already moved down against the bar).</string>
+    <string name="guide_sub_little_5">When subtracting: move the <b>upper bead</b> up (−5) and push up the \"<b>little friend</b>\" of the number being subtracted on the <b>lower beads</b>.</string>
+    <string name="guide_sub_little_6">To make it clearer, let\'s go back to the example we just saw!</string>
+    <string name="guide_sub_little_7">The abacus now shows 7 (1 upper bead and 2 lower beads). We want to subtract 3, but there are only 2 lower beads — not enough to take away. So we look up to see whether the upper bead is in use.</string>
+    <string name="guide_sub_17">The <b>upper bead</b> is in use (it has been moved down), so we move it up (−5).</string>
+    <string name="guide_sub_18">Next, add the \"<b>little friend</b>\" of the number being subtracted. The little friend of 3 is 2, so we push 2 more lower beads up (−3 = (−5) + 2).</string>
+    <string name="guide_sub_19">There! Simple, right?</string>
+    <string name="guide_sub_20">Ah! Just like addition, only with the signs flipped!</string>
+    <string name="guide_sub_21">Now it\'s your turn: the abacus shows 6. Subtract 2 on your own!</string>
+    <string name="guide_sub_hint_5">Hint: −2 = −5 + 3</string>
+    <string name="guide_sub_22">Exactly! Now you know how to subtract when a rod doesn\'t have enough lower beads!</string>
+    <string name="guide_sub_23">So what about 157 − 71? The tens rod only has 5 — how can it take away 7?</string>
+    <string name="guide_sub_24">Then we call on the rod to the left — the <b>Big Friend (10\'s complement)</b>!</string>
+    <string name="guide_sub_big_1">Just like the <b>Little Friend</b>, the true power of the <b>Big Friend</b> is about to be revealed!</string>
+    <string name="guide_sub_big_2">While we\'re at it, let me quickly recap the last lesson too!</string>
+    <string name="guide_sub_big_3">In Soroban, two numbers that add up to 10 are each other\'s \"<b>big friend</b>\".</string>
+    <string name="guide_sub_big_4">The <b>big friend</b> pairs are (1 - 9), (2 - 8), (3 - 7), (4 - 6) and (5 - 5).</string>
+    <string name="guide_sub_big_5">When the current rod doesn\'t have enough beads (the total goes past 9 when adding, or there aren\'t enough to subtract), we have to borrow 10 from the rod on the left (the next higher place).</string>
+    <string name="guide_sub_big_6">When subtracting: take away 1 bead on the rod to the left, then add the \"<b>big friend</b>\" of the number being subtracted on the current rod.</string>
+    <string name="guide_sub_big_7">Let\'s jump right into the example 157 − 71!</string>
+    <string name="guide_sub_big_8">71 has no hundreds digit (count it as 0), so the hundreds rod stays at 1.</string>
+    <string name="guide_sub_big_9">Next, the tens rod: 5 − 7. Now the current rod <b>doesn\'t have enough beads to subtract</b>. This is when the <b>Big Friend</b> steps in!</string>
+    <string name="guide_sub_25">We move 1 lower bead down on the hundreds rod (−100),</string>
+    <string name="guide_sub_26">The big friend of 7 is 3, so we add 3 on the tens rod (+30).</string>
+    <string name="guide_sub_27">Finally, the ones rod: 7 − 1. This rod has enough lower beads, so we just move 1 lower bead down (−1). Done!</string>
+    <string name="guide_sub_28">What do you think? Easy to follow?</string>
+    <string name="guide_sub_more">Let\'s try one more example!</string>
+    <string name="guide_sub_29">The abacus shows 12. Subtract 4 on your own!</string>
+    <string name="guide_sub_hint_10">Hint: −4 = −10 + 6</string>
+    <string name="guide_sub_30">I get it! Subtraction is just addition done in reverse!</string>
+    <string name="guide_sub_yes">That\'s right!</string>
+    <string name="guide_sub_31">Now you know the 3 basic ways to subtract: direct subtraction, the 5\'s complement (Little Friend) and the 10\'s complement (Big Friend) — the exact reverse of addition.</string>
+    <string name="guide_mul_1">Welcome to multiplication! Let\'s learn how to multiply on the abacus!</string>
+    <string name="guide_mul_2">Me! Me! The first step is the same as always: set the first number first, right?! Hehe, I knew it!</string>
+    <string name="guide_mul_3">You\'ve been reviewing well! But today is a little different: when multiplying, we leave the abacus empty, <b>don\'t set the problem</b>, and just <b>add up each partial product</b> as we go.</string>
+    <string name="guide_mul_4">Oh, so which rod does the result go on?</string>
+    <string name="guide_mul_5">Let\'s look at 34\u00A0×\u00A04! First, count the digits: 34 has 2 digits, 4 has 1 digit, that\'s 3 in total.</string>
+    <string name="guide_mul_6">So the product starts on the <b>3rd rod from the right</b>.</string>
+    <string name="guide_mul_7">Each step gives a 2-digit partial product. We place it in this <b>2-cell box</b>: the tens digit in the left cell, the ones digit in the right cell.</string>
+    <string name="guide_mul_8">Multiply from left to right: 3\u00A0×\u00A04\u00A0=\u00A012. Set 1 in the left cell and 2 in the right cell.</string>
+    <string name="guide_mul_9">First step done! Now keep the beads where they are, and the box shifts one rod to the right.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016: add 1 to the left cell and 6 to the right cell.</string>
+    <string name="guide_mul_11">Exactly! Well done!</string>
+    <string name="guide_mul_12">Oh, I see! Just multiply each digit and add it into the box!</string>
+    <string name="guide_mul_13">But what if the product has only 1 digit, like 2\u00A0×\u00A04\u00A0=\u00A08? Which cell does it go in?</string>
+    <string name="guide_mul_14">Good question! Let\'s look at 23\u00A0×\u00A04!</string>
+    <string name="guide_mul_15">A product under 10 is always treated as 2 digits, with a <b>0 in front</b>: 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">Keep 0 in the left cell and set 8 in the right cell.</string>
+    <string name="guide_mul_17">The box shifts one rod to the right. 3\u00A0×\u00A04\u00A0=\u00A012: add 1 to the left cell and 2 to the right cell.</string>
+    <string name="guide_mul_18">Great! Thanks to the 0 in front, the 8 lands in the right place.</string>
+    <string name="guide_mul_19">Oh! With the extra 0, nothing ends up on the wrong rod!</string>
+    <string name="guide_mul_20">Now it\'s your turn: 42\u00A0×\u00A03! 3 digits in total, so the box starts on the 3rd rod. Work out the first step (4\u00A0×\u00A03) and set it in the box!</string>
+    <string name="guide_mul_hint_1">Hint: 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">The box has shifted one rod to the right. Work out the second step (2\u00A0×\u00A03) and add it on the abacus!</string>
+    <string name="guide_mul_hint_2">Hint: 2\u00A0×\u00A03\u00A0=\u00A006 (keep 0 in the left cell, set 6 in the right cell)</string>
+    <string name="guide_mul_22">You\'re so good! Multiplying isn\'t as hard as I thought!</string>
+    <string name="guide_mul_23">All done! You\'ve learned the 3 steps for multiplying by a 1-digit number: find the start from the total digits, put a 0 in front of products under 10, and shift the box right to add up.</string>
+    <string name="guide_div_1">Welcome to division! It\'s the last of the four operations, let\'s give it our best!</string>
+    <string name="guide_div_2">I know! Just like multiplication, we leave the abacus empty, right?!</string>
+    <string name="guide_div_3">This time it\'s the opposite! Dividing is like <b>sharing candy</b>: you need the candy before you can share it. So we <b>set the candy</b> (the dividend) on the rods on the right, and keep the rods on the left for <b>how many each friend gets</b> (the quotient).</string>
+    <string name="guide_div_4">For each round, remember the 4-beat chant: <b>Divide – Write – Multiply – Subtract!</b></string>
+    <string name="guide_div_5">Let\'s start easy: Squirrel has 8 candies to share equally among 4 friends. Set 8 on the rod at the far right.</string>
+    <string name="guide_div_6">Each friend gets 2! But which rod do we write the 2 on?</string>
+    <string name="guide_div_7">Just remember <b>one single rule</b>: the quotient always goes <b>2 rods to the left</b> of the last digit of the part we\'re dividing. The red arrow (quotient) is always exactly 2 rods from the brown arrow.</string>
+    <string name="guide_div_8"><b>Divide – Write</b>: 8\u00A0÷\u00A04\u00A0=\u00A02, set 2 on the red arrow rod.</string>
+    <string name="guide_div_9"><b>Multiply – Subtract</b>: 4 friends got 2 candies each, so we gave away 2\u00A0×\u00A04\u00A0=\u00A08 candies. Take away 8 on the brown arrow rod.</string>
+    <string name="guide_div_10">All the candy is gone! Read the quotient on the left: each friend gets 2.</string>
+    <string name="guide_div_11">Divide – Write – Multiply – Subtract! So easy!</string>
+    <string name="guide_div_12">Now Squirrel has 84 candies, still for 4 friends. Set 84 on the 2 rods on the right.</string>
+    <string name="guide_div_13">Tens first. The 8 is already enough to divide by 4, so go <b>2 rods left of the 8</b>.</string>
+    <string name="guide_div_15"><b>Multiply – Subtract</b>: 2\u00A0×\u00A04\u00A0=\u00A08, take away 8 on the brown arrow rod.</string>
+    <string name="guide_div_16">What about the 4 loose candies?</string>
+    <string name="guide_div_17">Same thing! The part we\'re dividing is the 4, so go <b>2 rods left of the 4</b>.</string>
+    <string name="guide_div_18"><b>Divide – Write</b>: 4\u00A0÷\u00A04\u00A0=\u00A01, set 1 on the red arrow rod.</string>
+    <string name="guide_div_19"><b>Multiply – Subtract</b>: 1\u00A0×\u00A04\u00A0=\u00A04, take away 4 on the brown arrow rod.</string>
+    <string name="guide_div_20">Exactly! Each friend gets 21 candies.</string>
+    <string name="guide_div_21">But what if there are 156 candies for 3 friends, and the first digit is just 1? You can\'t share 1 among 3 friends!</string>
+    <string name="guide_div_22">Great question! First, set 156 on the 3 rods on the right.</string>
+    <string name="guide_div_23">1 isn\'t enough to divide by 3, so we <b>take the next digit too</b> to make 15. Now the last digit of the part we\'re dividing is the 5, so go <b>2 rods left of the 5</b>.</string>
+    <string name="guide_div_24"><b>Divide – Write</b>: 15\u00A0÷\u00A03\u00A0=\u00A05, set 5 on the red arrow rod.</string>
+    <string name="guide_div_25"><b>Multiply – Subtract</b>: 5\u00A0×\u00A03\u00A0=\u00A015, take away 15.</string>
+    <string name="guide_div_26">Let me! There\'s still the 6: 6 divides by 3 right away, so 2 rods left of the 6!</string>
+    <string name="guide_div_27">Exactly! <b>Divide – Write</b>: 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>Multiply – Subtract</b>: 2\u00A0×\u00A03\u00A0=\u00A06, take away 6.</string>
+    <string name="guide_div_29">Great! Each friend gets 52 candies.</string>
+    <string name="guide_div_30">A little tip: after each subtraction, <b>what\'s left must be smaller than the divisor</b>. If it\'s still bigger or equal, our quotient was too small!</string>
+    <string name="guide_div_31">Now it\'s your turn: 741\u00A0÷\u00A03! Set 741 on the 3 rods on the right, then follow the chant on your own!</string>
+    <string name="guide_div_est" formatted="true"><b>Divide – Write</b>: %s</string>
+    <string name="guide_div_back" formatted="true"><b>Multiply – Subtract</b>: %s</string>
+    <string name="guide_div_hint_1">Hint: 7 divides by 3, so 2 rods left of the 7; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">Hint: 2\u00A0×\u00A03\u00A0=\u00A06, take away 6 (1 is left, smaller than 3, good)</string>
+    <string name="guide_div_hint_3">Hint: 1 isn\'t enough, take the 4 too to make 14, 2 rods left of the 4; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">Hint: 4\u00A0×\u00A03\u00A0=\u00A012, take 12 away from 14 (2 is left)</string>
+    <string name="guide_div_hint_5">Hint: 2 isn\'t enough, take the 1 too to make 21, 2 rods left of the 1; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">Hint: 7\u00A0×\u00A03\u00A0=\u00A021, take away 21</string>
+    <string name="guide_div_32">You\'re so good! I could share candy like this all day!</string>
+    <string name="guide_div_33">All done! Remember: <b>Divide – Write – Multiply – Subtract</b>, and the quotient always goes <b>2 rods left</b> of the last digit of the part we\'re dividing.</string>
+    <string name="guide_mul2_1">Welcome back to multiplication! Today let\'s try multiplying by a 2-digit number!</string>
+    <string name="guide_mul2_2">Two digits? So there are more partial products to set, right?</string>
+    <string name="guide_mul2_3">That\'s right! But it works just like before: leave the abacus empty, multiply each pair of digits, and <b>add them up in the 2-cell box</b>.</string>
+    <string name="guide_mul2_4">Let\'s calculate 23\u00A0×\u00A012! Count the digits: 23 has 2 digits, 12 has 2 digits, that\'s 4 in total.</string>
+    <string name="guide_mul2_5">So the product starts on the <b>4th rod from the right</b>.</string>
+    <string name="guide_mul2_6"><b>Round 1</b>: take the digit 2 of 23 and multiply it by each digit of 12 in turn (1, then 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002: keep 0 in the left cell and set 2 in the right cell.</string>
+    <string name="guide_mul2_8">The box shifts one rod to the right. 2\u00A0×\u00A02\u00A0=\u00A004: keep 0 in the left cell and set 4 in the right cell.</string>
+    <string name="guide_mul2_9">For round 2 with the digit 3, where does the box go? Back to the 4th rod?</string>
+    <string name="guide_mul2_10">Nope! The digit 3 sits one place after the 2, so <b>round 2 starts one rod further right</b> than round 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003: keep 0 in the left cell and add 3 to the right cell (4\u00A0+\u00A03: use the Little Friend, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">The box shifts one rod to the right. 3\u00A0×\u00A02\u00A0=\u00A006: keep 0 in the left cell and set 6 in the right cell.</string>
+    <string name="guide_mul2_13">Exactly! Well done!</string>
+    <string name="guide_mul2_14">Oh, I see! Each round moves one rod right, and the partial products just add up by themselves!</string>
+    <string name="guide_mul2_15">Now it\'s your turn: 32\u00A0×\u00A013! 4 digits in total, so the box starts on the 4th rod.</string>
+    <string name="guide_mul2_add" formatted="true">Work out <b>%s</b> and add it in the box!</string>
+    <string name="guide_mul2_hint_1">Hint: 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">Hint: 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">Hint: 2\u00A0×\u00A01\u00A0=\u00A002 (the right cell shows 9, so adding 2 needs the Big Friend)</string>
+    <string name="guide_mul2_hint_4">Hint: 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">You\'re so good! Multiplying by 2 digits isn\'t as hard as I thought!</string>
+    <string name="guide_mul2_17">All done! Remember: each pair of digits gives a partial product, and for the next digit of the first number, the box moves one rod to the right.</string>
+    <string name="guide_div2_1">Welcome back to division! Today let\'s try dividing by a 2-digit number!</string>
+    <string name="guide_div2_2">Two digits? Is it still Divide – Write – Multiply – Subtract?</string>
+    <string name="guide_div2_3">Same chant! There are just <b>3 small differences</b>, let\'s go through them one at a time.</string>
+    <string name="guide_div2_4">Say Squirrel has 768 candies to pack into boxes of 32. How many boxes will that make? First, set 768 on the 3 rods on the right.</string>
+    <string name="guide_div2_5">7 candies aren\'t enough for a box of 32!</string>
+    <string name="guide_div2_6">Right, so we take the next digit too, making 76.</string>
+    <string name="guide_div2_7">Here comes <b>difference one</b>: the divisor has 2 digits, so the quotient goes <b>3 rods left</b> (instead of 2) of the last digit of the part we\'re dividing, the 6. Why 3 rods? You\'ll see for yourself in a moment!</string>
+    <string name="guide_div2_8">76 divided by 32… just thinking about it makes my head spin…!</string>
+    <string name="guide_div2_9"><b>Difference two</b>: no need to divide the whole number! Just <b>look at the first digit</b> of each: 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>Divide – Write</b>: set 2 on the red arrow rod.</string>
+    <string name="guide_div2_11">What about Multiply – Subtract? I can\'t work out 2\u00A0×\u00A032 in my head!</string>
+    <string name="guide_div2_12"><b>Difference three</b>: no need for the whole number! Multiply by <b>each digit</b> of 32 and subtract with the <b>2-cell box</b>, just like in multiplication. The box starts right next to the quotient, on its right.</string>
+    <string name="guide_div2_13"><b>Multiply – Subtract</b>: 2\u00A0×\u00A03\u00A0=\u00A006, subtract in the box: 0 in the left cell, 6 in the right cell.</string>
+    <string name="guide_div2_14"><b>Multiply – Subtract</b>: the box shifts one rod right. 2\u00A0×\u00A02\u00A0=\u00A004, subtract 04.</string>
+    <string name="guide_div2_15">Oh! Now I get why it\'s 3 rods! The box takes 2 turns (because 32 has 2 digits) and lands right on the 6!</string>
+    <string name="guide_div2_16">Exactly! Dividing by a 1-digit number, the box takes just 1 turn, so it\'s 2 rods. One more digit in the divisor means one more rod.</string>
+    <string name="guide_div2_17">76 minus that leaves 12, smaller than 32, so it\'s right. Remember the check from last lesson?</string>
+    <string name="guide_div2_18">Let me! 12 isn\'t a full box, so take the 8 too to make 128, 3 rods left of the 8. First digits: 12\u00A0÷\u00A03\u00A0=\u00A04!</string>
+    <string name="guide_div2_19">Exactly! <b>Divide – Write</b>: set 4 on the red arrow rod.</string>
+    <string name="guide_div2_20"><b>Multiply – Subtract</b>: 4\u00A0×\u00A03\u00A0=\u00A012, subtract in the box.</string>
+    <string name="guide_div2_21"><b>Multiply – Subtract</b>: the box shifts right. 4\u00A0×\u00A02\u00A0=\u00A008, subtract 08.</string>
+    <string name="guide_div2_22">No candy left! Read the quotient on the left: 24 boxes.</string>
+    <string name="guide_div2_23">If we only look at the first digit, can the guess ever be wrong?</string>
+    <string name="guide_div2_24">It can, but <b>only too big, never too small</b>. Let\'s look at 116\u00A0÷\u00A029. Set 116 on the 3 rods on the right.</string>
+    <string name="guide_div2_25">11 isn\'t a full box of 29, so take 116, 3 rods left of the 6. First digits: 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>Divide – Write</b>: set 5.</string>
+    <string name="guide_div2_27"><b>Multiply – Subtract</b>: 5\u00A0×\u00A02\u00A0=\u00A010, subtract in the box.</string>
+    <string name="guide_div2_28"><b>Multiply – Subtract</b>: the box shifts right. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">Huh! The box only has 16, that\'s not enough to take away 45!</string>
+    <string name="guide_div2_30">Don\'t worry! That means we <b>guessed too big</b>. Time for the <b>give-back trick</b>: take 1 off the quotient (5 becomes 4)…</string>
+    <string name="guide_div2_31">…then give back what we took too much for that box: 1\u00A0×\u00A02\u00A0=\u00A002, add it back in the first box: 2 more in the right cell.</string>
+    <string name="guide_div2_32"><b>Multiply – Subtract</b>: now with the new quotient: 4\u00A0×\u00A09\u00A0=\u00A036, subtract 36.</string>
+    <string name="guide_div2_33">Great! 116\u00A0÷\u00A029\u00A0=\u00A04 boxes. Fixed right on the beads, no need to start over!</string>
+    <string name="guide_div2_34">A little tip: divisors ending in <b>7, 8, 9</b> (like 29, 38) often make the guess too big, so watch out!</string>
+    <string name="guide_div2_35">Now it\'s your turn: 672\u00A0÷\u00A021! Set 672 on the 3 rods on the right.</string>
+    <string name="guide_div2_hint_1">Hint: 67 is enough, 3 rods left of the 7; first digits: 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">Hint: 3\u00A0×\u00A02\u00A0=\u00A006, subtract 06 in the box right next to the quotient</string>
+    <string name="guide_div2_hint_3">Hint: the box shifts one rod right; 3\u00A0×\u00A01\u00A0=\u00A003, subtract 03 (42 is left)</string>
+    <string name="guide_div2_hint_4">Hint: 4 isn\'t enough, take 42, 3 rods left of the 2; first digits: 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">Hint: 2\u00A0×\u00A02\u00A0=\u00A004, subtract 04 in the box right next to the quotient</string>
+    <string name="guide_div2_hint_6">Hint: the box shifts right; 2\u00A0×\u00A01\u00A0=\u00A002, subtract 02</string>
+    <string name="guide_div2_36">You\'re so good! I could pack candy boxes like this too!</string>
+    <string name="guide_div2_37">All done! Remember 3 things: <b>3 rods left</b>; <b>look at the first digit to guess</b>; <b>not enough to subtract? Give back</b>.</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">Contents</string>
+    <string name="guide_sec_add">Direct addition</string>
+    <string name="guide_sec_sub">Direct subtraction</string>
+    <string name="guide_sec_little">Little Friend (5\'s complement)</string>
+    <string name="guide_sec_big">Big Friend (10\'s complement)</string>
+    <string name="guide_sec_mul">Where the product goes</string>
+    <string name="guide_sec_mul_zero">Partial products under 10</string>
+    <string name="guide_sec_div">Divide – Write – Multiply – Subtract</string>
+    <string name="guide_sec_div_more">Not enough? Take the next digit</string>
+    <string name="guide_sec_div2">3 rods back, look at the first digit</string>
+    <string name="guide_sec_div2_back">Guessed too big? Give back</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">Share</string>
+    <string name="share_text">Practice mental math with %s!</string>
+    <string name="answer_soroban">Abacus</string>
+    <string name="play">Play</string>
+    <string name="chart">Chart</string>
+    <string name="no_results">No results yet</string>
+    <string name="best_scores_title">Your best</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">No data yet.</string>
+    <string name="chart_empty_line2">Play a few games!</string>
+    <string name="chart_best">My best : %s</string>
+    <string name="chart_average">Average : %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">Practice</string>
+    <string name="write_answer">Write answer</string>
+    <string name="key_delete">Del</string>
+    <string name="question_no">No.%d</string>
+    <string name="question_no_of">No.%1$d/%2$d</string>
+    <string name="question_no_correct">No.%1$d · Correct: %2$d</string>
+    <string name="time_up_toast">Time\'s up!</string>
+    <string name="feedback_correct">Correct!</string>
+    <string name="feedback_wrong">Oops…</string>
+    <string name="feedback_answer_is">The answer is %1$s</string>
+    <string name="feedback_retry">Try again</string>
+    <string name="feedback_next">Next</string>
+    <string name="pause_title">Paused</string>
+    <string name="pause_message">The question is hidden and the timer is stopped.</string>
+    <string name="pause_resume">Resume</string>
+    <string name="pause_quit">Quit</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">Completed!</string>
+    <string name="summary_result">Results</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">Free abacus</string>
+    <string name="home_games">Mini games</string>
+    <string name="home_achievements">Achievements</string>
+    <string name="coming_soon">Coming soon!</string>
+    <string name="back">Back</string>
+    <string name="abacus_menu">Options</string>
+    <string name="abacus_columns">Columns</string>
+    <string name="abacus_show_digits">Show numbers</string>
+    <string name="abacus_clear">Clear</string>
+    <string name="practice_abacus_answer">Answer with abacus</string>
+    <string name="practice_abacus_answer_hint">The answer box shows what you set on the abacus</string>
+    <string name="submit_answer">Submit answer</string>
+    <string name="abacus_not_supported">The abacus isn\'t supported</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">Abacus Spotter</string>
+    <string name="game_soi_desc">Read the beads to name the number, or find the abacus that shows a number. Great for beginners.</string>
+    <string name="soi_new">NEW</string>
+    <string name="soi_mode_label">How to play</string>
+    <string name="soi_mode_read">Read the abacus</string>
+    <string name="soi_mode_read_desc">Look at the beads and pick the right number.</string>
+    <string name="soi_mode_find">Find the abacus</string>
+    <string name="soi_mode_find_desc">Look at the number and tap the abacus that shows it.</string>
+    <string name="soi_mode_mixed">Mix both</string>
+    <string name="soi_mode_mixed_desc">5 reading, 5 finding, in random order.</string>
+    <string name="soi_columns_label">Rods</string>
+    <string name="soi_range">Numbers %1$s to %2$s · %3$d questions</string>
+    <string name="soi_record_label">Best · %1$s · %2$d rods</string>
+    <string name="soi_record_value">%1$d/%2$d correct · %3$s</string>
+    <string name="soi_record_none">None yet. Give it a try!</string>
+    <string name="soi_start">Start</string>
+    <string name="soi_progress">Question %1$d / %2$d</string>
+    <string name="soi_read_prompt">What number is on the abacus?</string>
+    <string name="soi_find_prompt">Tap the abacus that shows this number</string>
+    <string name="soi_next">Next</string>
+    <string name="soi_exit">Leave the game</string>
+    <string name="soi_choice_abacus">Abacus %1$d</string>
+    <string name="soi_you_picked">The abacus you picked shows %1$s.</string>
+    <string name="soi_hint_count">The upper bead is worth 5, not 1!</string>
+    <string name="soi_hint_upper">Look closely at the upper bead: it counts 5 only when it touches the bar.</string>
+    <string name="soi_hint_idle">Only count beads touching the bar. Beads far from it don\'t count.</string>
+    <string name="soi_hint_one">Count again the lower beads touching the bar.</string>
+    <string name="soi_hint_other">Read each rod from left to right.</string>
+    <string name="soi_done">Finished!</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">correct</string>
+    <string name="soi_by_read">Read %1$d/%2$d</string>
+    <string name="soi_by_find">Find %1$d/%2$d</string>
+    <string name="soi_time">Time</string>
+    <string name="soi_best_streak">Longest streak</string>
+    <string name="soi_focus">Look closer: %1$s (missed %2$d×)</string>
+    <string name="soi_focus_count">upper bead = 5</string>
+    <string name="soi_focus_upper">the upper bead</string>
+    <string name="soi_focus_idle">beads touching the bar</string>
+    <string name="soi_focus_one">counting lower beads</string>
+    <string name="soi_focus_other">reading rod by rod</string>
+    <string name="soi_new_record">New best!</string>
+    <string name="soi_play_again">Play again</string>
+    <string name="soi_change_mode">Change mode</string>
+    <!-- Mini game Cặp Bạn Thân (games/pairs): điền số thiếu trong phép đổi bù 5, bù 10; dùng chung nhiều chuỗi soi_ -->
+    <string name="pairs_title">Best Friends</string>
+    <string name="game_pairs_desc">Train your reflexes with the Little Friend (5\'s complement) and the Big Friend (10\'s complement).</string>
+    <string name="pairs_pick_label">Pick one or both</string>
+    <string name="pairs_small">Little Friend</string>
+    <string name="pairs_small_desc">Makes 5: −1 = −5 + …</string>
+    <string name="pairs_big">Big Friend</string>
+    <string name="pairs_big_desc">Makes 10: −4 = −10 + …</string>
+    <string name="pairs_both">Both</string>
+    <string name="pairs_range">%1$d questions per game</string>
+    <string name="pairs_pick_one">Pick at least one to start</string>
+    <string name="pairs_record_label">Best · %1$s</string>
+    <string name="pairs_hint">%1$s and %2$s are a pair: %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">Pairs to practice more</string>
+    <!-- Mini game Flash Anzan (games/flash): số chớp lần lượt, cộng nhẩm; dùng chung nhiều chuỗi soi_ -->
+    <string name="flash_title" translatable="false">Flash Anzan</string>
+    <string name="game_flash_desc">Numbers flash one after another. Add them up on an imaginary abacus in your head.</string>
+    <string name="flash_ladder">Japanese grades</string>
+    <string name="flash_ladder_desc">28 grades from 20 kyu to 8 dan, based on the Japanese Flash Anzan exam. Get 7/10 right to pass.</string>
+    <string name="flash_custom">Custom</string>
+    <string name="flash_custom_desc">Choose the digits, how many numbers, and the speed.</string>
+    <string name="flash_level_label">Grade</string>
+    <string name="flash_kyu">%1$d kyu</string>
+    <string name="flash_shodan">Shodan</string>
+    <string name="flash_dan">%1$d dan</string>
+    <string name="flash_level_info">%1$d-digit · %2$d numbers · %3$s s</string>
+    <string name="flash_status_none">Not tried yet</string>
+    <string name="flash_status_passed">Passed · best %1$d/%2$d</string>
+    <string name="flash_status_tried">Best %1$d/%2$d · %3$d to pass</string>
+    <string name="flash_prev_level">Previous grade</string>
+    <string name="flash_next_level">Next grade</string>
+    <string name="flash_digits_label">Digits per number</string>
+    <string name="flash_terms_label">Numbers per question</string>
+    <string name="flash_time_label">Total time</string>
+    <string name="flash_seconds">%1$s s</string>
+    <string name="flash_per_number">%1$s s per number</string>
+    <string name="flash_ops_label">Operations</string>
+    <string name="flash_add_only">Add only</string>
+    <string name="flash_add_sub">Add and subtract</string>
+    <string name="flash_less">Less</string>
+    <string name="flash_more">More</string>
+    <string name="flash_note">%1$d questions per game. Watch the numbers, add them up in your head, then type the total.</string>
+    <string name="flash_right">Correct!</string>
+    <string name="flash_answer_was">Answer: %1$s</string>
+    <string name="flash_replay">Watch again</string>
+    <string name="flash_pass">Passed!</string>
+    <string name="flash_near">Almost there</string>
+    <string name="flash_fail">Keep practicing</string>
+    <string name="flash_pass_detail">You passed %1$s.</string>
+    <string name="flash_near_detail">You need %1$d/%2$d to pass. One more try!</string>
+    <string name="flash_fail_detail">Try an easier grade, or practice this one again.</string>
+    <string name="flash_go_next">Go to %1$s</string>
+    <string name="flash_countdown_start">Start!</string>
+    <string name="flash_custom_detail">%1$d-digit · %2$d numbers · %3$s s</string>
+    <string name="flash_change">Change settings</string>
+    <!-- Introduction lesson -->
+    <string name="guide_replay">↻ Replay</string>
+    <string name="guide_reset">↺ Reset</string>
+    <string name="guide_intro_title">Introduction</string>
+    <string name="guide_intro_desc">What Soroban is and how it differs from the usual way</string>
+    <string name="guide_sec_intro_origin">Where Soroban comes from</string>
+    <string name="guide_sec_intro_diff">How it differs from the usual way</string>
+    <string name="guide_sec_intro_anzan">Anzan and brain training</string>
+    <string name="guide_intro_1">Hello! Welcome to my forest! There are super fun calculating secrets here waiting for you to discov--</string>
+    <string name="guide_intro_2">Oh! Isn\'t that Squirrel! What are you up to?</string>
+    <string name="guide_intro_3">Hmm? What\'s that in your hands? Is it food?</string>
+    <string name="guide_intro_4">Oh, it\'s you, Hedgehog. Not everything in front of you is food! This is a Soroban, the Japanese abacus.</string>
+    <string name="guide_intro_5">It comes from the Chinese Suanpan abacus, which the Japanese later simplified to make it lighter and more efficient.</string>
+    <string name="guide_intro_6">Simplified? Looking closely, the Suanpan does have more beads than the Soroban!</string>
+    <string name="guide_intro_7">Did you hide some beads as a food stash?</string>
+    <string name="guide_intro_8">It really was simplified! The Japanese removed the extra beads, going from 2 upper and 5 lower beads to 1 upper and 4 lower beads like today.</string>
+    <string name="guide_intro_9">And let me say it again: this is not food!</string>
+    <string name="guide_intro_10">If it\'s not food, what do you use it for?</string>
+    <string name="guide_intro_11">Hehe, want to know? Just this once I\'ll tell you: I use this abacus to calculate and to train super-fast mental math!</string>
+    <string name="guide_intro_12">In this day and age, who has time to sit flicking beads? Even I know you just grab a calculator, tap-tap, and there\'s the answer!</string>
+    <string name="guide_intro_13">Besides, nobody carries a bulky abacus around just to do sums. At most you grab a stick and write the sum in the dirt!</string>
+    <string name="guide_intro_14">Come on, tell me the truth, I promise I won\'t try to eat the beads!</string>
+    <string name="guide_intro_15">You only ever think about food! Let me show you how Soroban calculating is completely different from the usual way!</string>
+    <string name="guide_intro_key">But first, how to read it: the upper bead is worth 5, each lower bead is worth 1, and only beads touching the bar count. The ones rod here shows 5\u00A0+\u00A03\u00A0=\u00A08. The tens rod has 3 lower beads, so 3. That means the abacus shows 38.</string>
+    <string name="guide_intro_16">First difference: when you write out an addition, subtraction or multiplication on paper or in the dirt, you work from right to left, right?</string>
+    <string name="guide_intro_17">Exactly! Ones first, then tens, then hundreds.</string>
+    <string name="guide_intro_18">But on the Soroban it\'s the other way round! Whether adding, subtracting, multiplying or dividing, we always work from LEFT to RIGHT — the same way our eyes read!</string>
+    <string name="guide_intro_19">Hmm… but what\'s wrong with right to left, as long as the answer is right?</string>
+    <string name="guide_intro_20">Think about when someone reads a sum out to you: “thirty-eight plus twenty-five”. You hear the tens first, don\'t you?</string>
+    <string name="guide_intro_21">Working from the left, you can move the beads while you listen, instead of waiting for the whole number and then going back to the ones.</string>
+    <string name="guide_intro_22">And you know roughly what the answer is before you\'ve even finished!</string>
+    <string name="guide_intro_23">So with Soroban I can just go straight from left to right, easy as that?</string>
+    <string name="guide_intro_24">Exactly! You move the beads in the same order you hear the number — no turning things around!</string>
+    <string name="guide_intro_25">Unbelievable!</string>
+    <string name="guide_intro_26">But that\'s not all!</string>
+    <string name="guide_intro_27">Second, the usual way makes your brain hold the carries in your head: carry the 1, borrow the 1.</string>
+    <string name="guide_intro_28">Right! Like 38\u00A0+\u00A025 just now: 8\u00A0+\u00A05\u00A0=\u00A013, write 3 and carry 1. Then 3\u00A0+\u00A02\u00A0=\u00A05, plus the carried 1 makes 6, giving 63.</string>
+    <string name="guide_intro_29">So it\'s because we have to remember those in-between numbers that the usual way makes us work from right to left?</string>
+    <string name="guide_intro_30">Spot on! On paper, a digit is hard to change once it\'s written, so you do the small places first to know whether there\'s a carry.</string>
+    <string name="guide_intro_31">So there\'s no carrying on the Soroban? Earlier with 38\u00A0+\u00A025, I saw the tens rod jump from 5 to 6!</string>
+    <string name="guide_intro_32">Sharp eyes! There is a carry, but when I carry 1, I just add 1 bead on the rod to the left. <b>The beads hold it for me</b>, so my head doesn\'t have to!</string>
+    <string name="guide_intro_33">What\'s more, every addition on the Soroban is a <b>fixed hand movement</b>. The rod shows 8 and you need to add 5? Your hand already knows: add 1 bead on the left rod, take away the 5-bead on this one. No need to work out what 8\u00A0+\u00A05 is!</string>
+    <string name="guide_intro_34">It\'s like touch typing: your fingers find the letters without looking at the keyboard.</string>
+    <string name="guide_intro_35">How can there be such a sneaky way to calculate!</string>
+    <string name="guide_intro_36">So you don\'t have to strain your brain holding in-between numbers, you just make the right hand movements and the answer shows up!</string>
+    <string name="guide_intro_37">Exactly! A sum with many digits can even be easier than a 1-digit one. For 13\u00A0+\u00A031 you just push beads up in one go…</string>
+    <string name="guide_intro_38">but for 4\u00A0+\u00A06 the ones rod doesn\'t have enough beads left to add 6, so you need a little trick that the Addition lesson will teach you!</string>
+    <string name="guide_intro_39">Well, that sounds nice, but there\'s still one problem! Say you don\'t want to rely on a calculator…</string>
+    <string name="guide_intro_40">…but like I said earlier: you can\'t carry something this bulky everywhere just to do a few sums, can you?</string>
+    <string name="guide_intro_41">You\'ve hit exactly the right spot!</string>
+    <string name="guide_intro_42">That\'s the most exciting part of Soroban: ANZAN — mental math with an imaginary abacus!</string>
+    <string name="guide_intro_43">Once your hands get used to it, your brain takes a \'snapshot\' of the abacus. When you do mental math, you just picture the beads dancing in your mind!</string>
+    <string name="guide_intro_44">So I don\'t learn Soroban to replace a calculator, I treat it like a \'gym\' for the brain!</string>
+    <string name="guide_intro_45">Many people who practice regularly find they can focus longer, remember numbers as pictures and react to numbers much faster.</string>
+    <string name="guide_intro_46">Sounds fun! Imagine finishing a sum in your head before the other side can even pull out a calculator, so cool! Hehehe!</string>
+    <string name="guide_intro_47">Squirrel! Teach me how to use this abacus right now!</string>
+    <string name="guide_intro_48">Ready? Here\'s our path: Basics → Addition, Subtraction → Multiplication, Division → mental math practice. Let\'s start with Basics!</string>
+</resources>

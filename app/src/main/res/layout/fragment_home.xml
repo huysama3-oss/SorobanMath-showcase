@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Trang chủ:
+       khung tên app
+       nút lớn Luyện tập, dưới là các nút phụ Hướng dẫn · Mini game · Bàn tính tự do
+       hàng nút tròn Thành tích · Cài đặt · In
+       thanh dưới cùng
+     Thêm chức năng mới: thêm nút (style HomeSmallButton hoặc HomeRoundButton) rồi gán trong HomeFragment -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6A994E"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <!-- Phần nội dung nền kem; nền xanh của trang lộ ra ở thanh trạng thái và thanh dưới cùng -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#EAE3CD"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Tên app -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_title"
+            android:elevation="4dp"
+            android:gravity="center"
+            android:lineSpacingMultiplier="0.9"
+            android:paddingStart="32dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="32dp"
+            android:paddingBottom="24dp"
+            android:text="@string/home_title"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/home_title_text"
+            android:textStyle="bold" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Nút chính -->
+        <TextView
+            android:id="@+id/btn_home_practice"
+            android:layout_width="@dimen/home_practice_width"
+            android:layout_height="@dimen/home_practice_height"
+            android:background="@drawable/bg_dialog_ok_button"
+            android:clickable="true"
+            android:elevation="4dp"
+            android:focusable="true"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/practice"
+            android:textColor="#FFF6E0"
+            android:textSize="@dimen/home_practice_text"
+            android:textStyle="bold" />
+
+        <!-- Nút phụ -->
+        <TextView
+            android:id="@+id/btn_home_guide"
+            style="@style/HomeSmallButton"
+            android:layout_marginTop="16dp"
+            android:text="@string/menu_guide" />
+
+        <TextView
+            android:id="@+id/btn_home_games"
+            style="@style/HomeSmallButton"
+            android:text="@string/home_games" />
+
+        <TextView
+            android:id="@+id/btn_home_abacus"
+            style="@style/HomeSmallButton"
+            android:text="@string/home_abacus" />
+
+        <!-- Nút tròn dưới các nút phụ -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btn_home_achievements"
+                style="@style/HomeRoundButton"
+                android:contentDescription="@string/home_achievements"
+                android:src="@drawable/ic_award" />
+
+            <ImageView
+                android:id="@+id/btn_home_settings"
+                style="@style/HomeRoundButton"
+                android:contentDescription="@string/menu_settings"
+                android:src="@drawable/ic_settings" />
+
+            <ImageView
+                android:id="@+id/btn_home_print"
+                style="@style/HomeRoundButton"
+                android:contentDescription="@string/menu_print"
+                android:src="@drawable/ic_print" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.3" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

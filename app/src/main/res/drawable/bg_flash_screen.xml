@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Flash Anzan: màn chớp số (nền tối ấm, không đen tuyền để đỡ chói) và ô hình ở thẻ game -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#2B2620" />
+    <corners android:radius="16dp" />
+</shape>

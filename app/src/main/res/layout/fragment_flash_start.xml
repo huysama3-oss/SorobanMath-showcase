@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Flash Anzan (games/flash/FlashStartFragment): chọn Thang bậc Nhật Bản (chọn bậc bằng hai mũi tên)
+     hoặc Tự chọn (số chữ số, số lượng số, tổng thời gian, phép tính), bấm Bắt đầu. Thẻ đang chọn viền xanh, gán trong code -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1ECDF">
+
+    <include
+        layout="@layout/layout_sub_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_flash_start"
+        app:layout_constraintTop_toBottomOf="@id/top_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                style="@style/SoiSectionLabel"
+                android:text="@string/soi_mode_label" />
+
+            <LinearLayout
+                android:id="@+id/card_flash_ladder"
+                style="@style/SoiModeCard">
+
+                <TextView
+                    style="@style/SoiModeIcon"
+                    android:fontFamily="serif"
+                    android:text="級"
+                    android:textColor="#8B5A2B"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/flash_ladder" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/flash_ladder_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_flash_ladder"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_flash_custom"
+                style="@style/SoiModeCard">
+
+                <TextView
+                    style="@style/SoiModeIcon"
+                    android:fontFamily="serif"
+                    android:text="1–4"
+                    android:textColor="#8B5A2B"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <LinearLayout style="@style/SoiModeTexts">
+
+                    <TextView
+                        style="@style/SoiModeTitle"
+                        android:text="@string/flash_custom" />
+
+                    <TextView
+                        style="@style/SoiModeDesc"
+                        android:text="@string/flash_custom_desc" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/check_flash_custom"
+                    style="@style/SoiModeCheck"
+                    android:src="@drawable/ic_soi_uncheck" />
+            </LinearLayout>
+
+            <!-- Thang bậc: ‹ tên bậc + thông số + kết quả › -->
+            <LinearLayout
+                android:id="@+id/layout_flash_ladder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/SoiSectionLabel"
+                    android:text="@string/flash_level_label" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_soi_note"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:id="@+id/btn_flash_prev"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="52dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_prev_level"
+                        android:text="‹"
+                        android:textSize="28sp"
+                        tools:ignore="HardcodedText" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txt_flash_level_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#5C3A1E"
+                            android:textSize="26sp"
+                            android:textStyle="bold"
+                            tools:text="15 kyu" />
+
+                        <TextView
+                            android:id="@+id/txt_flash_level_info"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textColor="#6E6550"
+                            android:textSize="14sp"
+                            tools:text="1 chữ số · 12 số · 15 giây" />
+
+                        <TextView
+                            android:id="@+id/txt_flash_level_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:drawablePadding="4dp"
+                            android:gravity="center_vertical"
+                            android:textColor="#6E6550"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            tools:text="Đã đỗ · tốt nhất 9/10" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btn_flash_next"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="52dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_next_level"
+                        android:text="›"
+                        android:textSize="28sp"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Tự chọn -->
+            <LinearLayout
+                android:id="@+id/layout_flash_custom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    style="@style/SoiSectionLabel"
+                    android:text="@string/flash_digits_label" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_flash_digits_1"
+                        style="@style/SoiColumnButton"
+                        android:layout_marginEnd="8dp"
+                        android:text="1"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_digits_2"
+                        style="@style/SoiColumnButton"
+                        android:layout_marginEnd="8dp"
+                        android:text="2"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_digits_3"
+                        style="@style/SoiColumnButton"
+                        android:layout_marginEnd="8dp"
+                        android:text="3"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_digits_4"
+                        style="@style/SoiColumnButton"
+                        android:text="4"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/SoiSectionLabel"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/flash_terms_label" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_flash_terms_minus"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="64dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_less"
+                        android:text="−"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/txt_flash_terms"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:textColor="#5C3A1E"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        tools:text="5" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_terms_plus"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="64dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_more"
+                        android:text="+"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/SoiSectionLabel"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/flash_time_label" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_flash_time_minus"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="64dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_less"
+                        android:text="−"
+                        tools:ignore="HardcodedText" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txt_flash_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#5C3A1E"
+                            android:textSize="24sp"
+                            android:textStyle="bold"
+                            tools:text="5 giây" />
+
+                        <TextView
+                            android:id="@+id/txt_flash_per_number"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#6E6550"
+                            android:textSize="13sp"
+                            tools:text="1 giây mỗi số" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btn_flash_time_plus"
+                        style="@style/SoiColumnButton"
+                        android:layout_width="64dp"
+                        android:layout_weight="0"
+                        android:contentDescription="@string/flash_more"
+                        android:text="+"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/SoiSectionLabel"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/flash_ops_label" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_flash_add"
+                        style="@style/SoiColumnButton"
+                        android:layout_marginEnd="8dp"
+                        android:text="@string/flash_add_only"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_add_sub"
+                        style="@style/SoiColumnButton"
+                        android:text="@string/flash_add_sub"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_flash_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center"
+                android:textColor="#6E6550"
+                android:textSize="14sp"
+                tools:text="10 câu một ván. Nhìn các số chớp, cộng nhẩm trong đầu rồi nhập tổng." />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/btn_flash_start"
+        style="@style/SoiBigButton"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_guide_btn_green"
+        android:text="@string/soi_start"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

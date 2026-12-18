@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tuỳ chọn bàn tính màn Luyện tập (nút bánh răng): hiện số dưới cột, đáp án theo bàn tính -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_print_dialog"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:text="@string/abacus_menu"
+        android:textColor="#4A2F1A"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Bàn tính: Bật (trả lời bằng bàn tính) / Tắt (bàn phím số). Chỉ hiện khi mở từ nút Cài đặt
+         ở trang cấp độ (LevelFragment2.showSettings); lúc đang chơi thì ẩn vì không đổi được giữa ván -->
+    <LinearLayout
+        android:id="@+id/row_practice_abacus_on"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/answer_soroban"
+                android:textColor="#4A2F1A"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/level_abacus_on_hint"
+                android:textColor="#8A6E55"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btn_practice_abacus_on"
+            android:layout_width="96dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_dialog_toggle"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:textColor="@color/text_dialog_toggle"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Hiện số dưới mỗi cột: Bật / Tắt -->
+    <LinearLayout
+        android:id="@+id/row_practice_show_digits"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/abacus_show_digits"
+            android:textColor="#4A2F1A"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/btn_practice_show_digits"
+            android:layout_width="96dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_dialog_toggle"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:textColor="@color/text_dialog_toggle"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Đáp án theo bàn tính: gảy tới đâu ô đáp án hiện tới đó, bấm nút tích để nộp -->
+    <LinearLayout
+        android:id="@+id/row_practice_abacus_answer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/practice_abacus_answer"
+                android:textColor="#4A2F1A"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/practice_abacus_answer_hint"
+                android:textColor="#8A6E55"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btn_practice_abacus_answer"
+            android:layout_width="96dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_dialog_toggle"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:textColor="@color/text_dialog_toggle"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/btn_practice_menu_close"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_dialog_ok_button"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="@string/close"
+        android:textColor="#FFF6E0"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+</LinearLayout>

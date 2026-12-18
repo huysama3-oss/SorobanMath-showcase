@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Khoá ký bản release: không bao giờ đưa lên git
+keystore.properties
+*.jks
+*.keystore
+
+# Nháp thiết kế, nội dung (chỉ để trên máy)
+/art/
+
+# Cấu hình Firebase riêng của tác giả, không đưa lên bản public
+app/google-services.json
+/.idea/

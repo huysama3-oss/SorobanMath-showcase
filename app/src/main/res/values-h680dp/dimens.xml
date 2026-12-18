@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Máy cao vừa (680-800dp) -->
+<resources>
+    <dimen name="level_best_text">17sp</dimen>
+    <dimen name="level_side_button">64dp</dimen>
+    <dimen name="level_play_button">80dp</dimen>
+    <dimen name="level_bottom_padding">12dp</dimen>
+    <dimen name="soroban_height">250dp</dimen>
+    <dimen name="home_round_button">56dp</dimen>
+    <dimen name="home_title_text">52sp</dimen>
+    <dimen name="home_practice_width">230dp</dimen>
+    <dimen name="home_practice_height">64dp</dimen>
+    <dimen name="home_practice_text">26sp</dimen>
+    <dimen name="home_small_button_width">190dp</dimen>
+    <dimen name="home_small_button_height">48dp</dimen>
+    <dimen name="home_small_button_text">16sp</dimen>
+</resources>

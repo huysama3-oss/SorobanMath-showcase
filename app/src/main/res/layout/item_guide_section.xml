@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một đoạn của bài trên trang Hướng dẫn (GuideFragment): "1. Cộng trực tiếp" và ›, thụt vào dưới thẻ bài.
+     Bấm thì mở bài ở bước đầu của đoạn -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="28dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="4dp"
+    android:background="@drawable/bg_mitori_cell"
+    android:clickable="true"
+    android:elevation="1dp"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:minHeight="52dp"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="12dp">
+
+    <TextView
+        android:id="@+id/tv_guide_section"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:textColor="#5C3A1E"
+        android:textSize="16sp"
+        tools:text="1. Cộng trực tiếp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:importantForAccessibility="no"
+        android:text="›"
+        android:textColor="#8B5A2B"
+        android:textSize="24sp"
+        tools:ignore="HardcodedText" />
+</LinearLayout>

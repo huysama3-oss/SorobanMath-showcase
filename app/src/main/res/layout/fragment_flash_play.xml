@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mini game Flash Anzan (games/flash/FlashPlayFragment):
+       hàng trên: nút thoát, "Câu 4 / 10" + 10 vạch tiến độ, tên bậc
+       ô đáp án, lời giải + nút Xem lại / Tiếp; bàn phím số hiện khi chớp xong
+       lúc chớp: màn đen phủ cả trang (layout_flash_stage); hết ván: lớp kết quả phủ cả màn -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F1E3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Hàng trên -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:id="@+id/btn_flash_close"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_guide_close"
+                android:clickable="true"
+                android:contentDescription="@string/soi_exit"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"
+                android:src="@drawable/ic_close"
+                app:tint="#8B5A2B" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txt_flash_progress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#6E5A44"
+                    android:textSize="16sp"
+                    tools:text="Câu 4 / 10" />
+
+                <!-- 10 vạch, thêm trong code -->
+                <LinearLayout
+                    android:id="@+id/layout_flash_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:layout_marginTop="6dp"
+                    android:orientation="horizontal" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_flash_level"
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:maxLines="2"
+                android:textColor="#C0631F"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="15 kyu" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    android:id="@+id/txt_flash_answer"
+                    android:layout_width="220dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/bg_soi_answer_off"
+                    android:fontFeatureSettings="tnum"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="#A8957A"
+                    android:textSize="34dp"
+                    android:textStyle="bold"
+                    android:visibility="invisible"
+                    tools:ignore="SpUsage"
+                    tools:text="1 234"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/txt_flash_explain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_soi_note"
+                    android:fontFeatureSettings="tnum"
+                    android:gravity="center"
+                    android:lineSpacingExtra="3dp"
+                    android:paddingStart="14dp"
+                    android:paddingTop="10dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="10dp"
+                    android:textColor="#5C3A1E"
+                    android:textSize="17sp"
+                    android:visibility="gone"
+                    tools:text="Đáp án: 10\n5 + 3 − 2 + 4"
+                    tools:visibility="visible" />
+
+                <LinearLayout
+                    android:id="@+id/layout_flash_buttons"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@+id/btn_flash_replay"
+                        style="@style/SoiBigButton"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_guide_btn_wood"
+                        android:text="@string/flash_replay" />
+
+                    <TextView
+                        android:id="@+id/btn_flash_next_question"
+                        style="@style/SoiBigButton"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_guide_btn_green"
+                        tools:text="Tiếp  ›" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <include layout="@layout/layout_keypad" />
+    </LinearLayout>
+
+    <!-- Lúc đếm 3-2-1 và chớp số: màn đen phủ cả trang (mờ dần vào / ra), số ở giữa. Nền đen đứng yên, chỉ chữ số
+         tắt/bật. Ô cố định, chữ số đều độ rộng (tnum) để số không xê dịch giữa hai lần chớp; cỡ chữ đặt trong code
+         theo số dài nhất của câu. Chặn chạm xuống trang bên dưới; chỉ có nút X mờ để thoát -->
+    <FrameLayout
+        android:id="@+id/layout_flash_stage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/txt_flash_number"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="sans-serif-medium"
+            android:fontFeatureSettings="tnum"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="#F4E9D2"
+            android:textSize="110dp"
+            tools:ignore="SpUsage"
+            tools:text="358" />
+
+        <ImageView
+            android:id="@+id/btn_flash_stage_close"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="14dp"
+            android:alpha="0.35"
+            android:clickable="true"
+            android:contentDescription="@string/soi_exit"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:padding="10dp"
+            android:src="@drawable/ic_close"
+            app:tint="#F4E9D2" />
+    </FrameLayout>
+
+    <!-- Hết ván: kết quả phủ cả màn -->
+    <ScrollView
+        android:id="@+id/layout_flash_result"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F7F1E3"
+        android:clickable="true"
+        android:fillViewport="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/guide_soc3" />
+
+            <TextView
+                android:id="@+id/txt_flash_verdict"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#5C3A1E"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:text="Đỗ rồi!" />
+
+            <TextView
+                android:id="@+id/txt_flash_new_record"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/soi_new_record"
+                android:textColor="#2E7D32"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="true"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_flash_score"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:textColor="#8B5A2B"
+                    android:textSize="54sp"
+                    android:textStyle="bold"
+                    tools:text="8 / 10" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/soi_correct"
+                    android:textColor="#6E5A44"
+                    android:textSize="17sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_flash_result_detail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_soi_note"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="12dp"
+                android:textColor="#5C3A1E"
+                android:textSize="16sp"
+                tools:text="Bạn đã đỗ 15 kyu." />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="24dp" />
+
+            <TextView
+                android:id="@+id/btn_flash_go_next"
+                style="@style/SoiBigButton"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_guide_btn_green"
+                android:visibility="gone"
+                tools:text="Lên 14 kyu"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/btn_flash_again"
+                style="@style/SoiBigButton"
+                android:background="@drawable/bg_guide_btn_green"
+                android:text="@string/soi_play_again" />
+
+            <TextView
+                android:id="@+id/btn_flash_change"
+                style="@style/SoiBigButton"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_guide_btn_wood"
+                android:text="@string/flash_change" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

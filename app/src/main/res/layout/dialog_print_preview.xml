@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Xem trước phiếu bài tập: các trang PDF hiện thành ảnh xếp dọc, cuộn để xem hết;
+     hàng nút dưới: đóng, tạo đề khác, tải xuống đúng đề đang xem
+     (chữ nút luôn một dòng, tự co (autoSize) khi bản dịch dài để không bị cắt) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8DFC8"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tv_preview_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#6A994E"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="2dp"
+        android:text="@string/print_preview"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#6A994E"
+        android:gravity="center"
+        android:paddingBottom="10dp"
+        android:text="@string/preview_hint"
+        android:textColor="#E8F5E0"
+        android:textSize="12sp"/>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Chụm hai ngón để phóng to, kéo để di chuyển, chạm hai lần để phóng nhanh -->
+        <com.nguyenvanhuy.sorobanmath.print.ZoomLayout
+            android:id="@+id/zoom_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/layout_preview_pages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"/>
+        </com.nguyenvanhuy.sorobanmath.print.ZoomLayout>
+
+        <!-- Khi đang phóng to: ảnh nét của phần trang đang nhìn thấy, vẽ lại từ PDF đè lên ảnh thường -->
+        <FrameLayout
+            android:id="@+id/overlay_preview_sharp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <ProgressBar
+            android:id="@+id/progress_preview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"/>
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_preview_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF6E0"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/btn_preview_close"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_dialog_toggle"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="@string/close"
+            android:textColor="#4A2F1A"
+            android:textSize="16sp"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="10sp"
+            app:autoSizeMaxTextSize="16sp"
+            app:autoSizeStepGranularity="1sp"/>
+
+        <TextView
+            android:id="@+id/btn_preview_regenerate"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_dialog_toggle"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="@string/preview_regenerate"
+            android:textColor="#4A2F1A"
+            android:textSize="16sp"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="10sp"
+            app:autoSizeMaxTextSize="16sp"
+            app:autoSizeStepGranularity="1sp"/>
+
+        <TextView
+            android:id="@+id/btn_preview_download"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1.3"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_dialog_ok_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="@string/preview_download"
+            android:textColor="#FFF6E0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="10sp"
+            app:autoSizeMaxTextSize="18sp"
+            app:autoSizeStepGranularity="1sp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thẻ danh sách kết quả: nền kem hơi đục để chữ dễ đọc trên giấy kẻ ô, viền gỗ -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#E6FFFBF0"/>
+    <corners android:radius="18dp"/>
+    <stroke android:width="2dp" android:color="#8B5A2B"/>
+</shape>

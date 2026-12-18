@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Việt của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">OK</string>
+    <string name="close">Đóng</string>
+    <string name="save">Lưu</string>
+    <string name="on">Bật</string>
+    <string name="off">Tắt</string>
+    <string name="time">Thời gian</string>
+    <string name="correct_answers">Câu đúng</string>
+    <string name="question_count">Số câu</string>
+
+    <plurals name="questions">
+        <item quantity="other">%d câu</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <string name="chain_length">Số lượng số</string>
+    <plurals name="chain_numbers">
+        <item quantity="other">%d số</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="other">%d chữ số</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">Tổng hợp</string>
+    <string name="op_add">Cộng</string>
+    <string name="op_sub">Trừ</string>
+    <string name="op_mul">Nhân</string>
+    <string name="op_div">Chia</string>
+    <string name="op_mitori">Tính chuỗi</string>
+    <!-- Vị trí trong mảng = ModeFragment.SELECTED_OPERATOR -->
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">Mới bắt đầu</string>
+    <string name="level_elementary">Sơ cấp</string>
+    <string name="level_intermediate">Trung cấp</string>
+    <string name="level_advanced">Cao cấp</string>
+    <string name="level_difficulty">Độ khó:</string>
+    <string name="level_abacus_on_hint">Tắt: trả lời bằng bàn phím số</string>
+    <string name="level_custom">Tùy chỉnh</string>
+    <!-- Vị trí trong mảng + 1 = cấp độ -->
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <!-- Nút cấp độ trên bảng gỗ ở trang cấp độ -->
+    <!-- Cấp độ tùy chỉnh số chữ số (biểu đồ, trang kết quả) -->
+    <string name="level_custom_short">Tùy chỉnh %1$d×%2$d</string>
+    <!-- Phép chia: số chữ số của số bị chia : số chia -->
+    <string name="level_custom_div_short">Tùy chỉnh %1$d:%2$d</string>
+    <!-- Tính chuỗi: mọi số trong dãy cùng số chữ số -->
+    <string name="level_custom_chain">Tùy chỉnh %1$d chữ số</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">Kỹ năng</string>
+    <string name="skill_all">Tất cả kỹ năng</string>
+    <string name="skill_direct">Trực tiếp</string>
+    <string name="skill_small">Bạn nhỏ</string>
+    <string name="skill_big">Bạn lớn</string>
+    <string name="skill_combo">Bạn lớn + bạn nhỏ</string>
+    <string name="skill_mul_1">Tích riêng 2 chữ số</string>
+    <string name="skill_mul_2">Có tích riêng 06</string>
+    <string name="skill_mul_3">Thừa số có số 0</string>
+    <string name="skill_div_1">Thương đúng ngay</string>
+    <string name="skill_div_2">Thương có số 0</string>
+    <string name="skill_div_3">Sửa thương 1 đơn vị</string>
+    <string name="skill_div_4">Sửa thương từ 2</string>
+    <string name="level_div_3">Số chia 2 chữ số</string>
+    <string name="level_div_4">Phải sửa thương</string>
+    <string name="mixed_ops_need_one">Hãy chọn ít nhất một phép tính</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>Tích riêng 2 chữ số</item>
+        <item>Tích riêng 1 chữ số (06)</item>
+        <item>Số 0 ở giữa (nhảy cột)</item>
+        <item>Thương thử đúng ngay</item>
+        <item>Mang số dư tạm</item>
+        <item>Thương có chữ số 0</item>
+        <item>Sửa thương: bớt</item>
+        <item>Sửa thương: thêm</item>
+        <item>Sửa thương từ 2 đơn vị</item>
+        <item>Chia có dư</item>
+        <item>Số 0 ở cuối thừa số</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">Chia có dư</string>
+    <string name="worksheet_answer_remainder">%1$s dư %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">Tốc độ</string>
+    <string name="mode_time">Thời gian</string>
+    <string name="mode_streak">Chuỗi</string>
+    <string name="mode_custom">Tùy chọn</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="other">tính thời gian hoàn thành %d câu</item>
+    </plurals>
+    <string name="mode_desc_minutes">số câu hoàn thành được trong %d phút</string>
+    <string name="mode_desc_streak">số câu làm đúng, thời gian reset lại cho mỗi câu</string>
+    <string name="mode_desc_custom">tự chọn số câu hoặc số phút</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">In</string>
+    <string name="menu_guide">Hướng dẫn</string>
+    <string name="menu_settings">Cài đặt</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">Thoát ứng dụng?</string>
+    <string name="exit_message">Cậu có chắc muốn thoát không?</string>
+    <string name="exit_stay">Ở lại</string>
+    <string name="exit_confirm">Thoát</string>
+
+    <!-- Số chữ số của từng số (cấp độ tùy chỉnh, phiếu in) -->
+    <string name="first_number">Số thứ nhất</string>
+    <string name="second_number">Số thứ hai</string>
+    <string name="dividend">Số bị chia</string>
+    <string name="divisor">Số chia</string>
+    <string name="digit_count">Số chữ số</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">In phiếu bài tập</string>
+    <string name="print_operator">Phép toán</string>
+    <string name="print_level">Cấp độ</string>
+    <string name="print_writing">Kiểu viết phép tính</string>
+    <string name="print_horizontal">Hàng ngang</string>
+    <string name="print_vertical">Hàng dọc</string>
+    <string name="print_layout">Bố cục giấy</string>
+    <string name="print_portrait">Giấy dọc</string>
+    <string name="print_landscape">Giấy ngang</string>
+    <string name="print_paper">Khổ giấy</string>
+    <string name="print_font_size">Cỡ chữ</string>
+    <string name="print_with_answers">Kèm trang đáp án</string>
+    <string name="print_preview">Xem trước</string>
+    <string name="print_export">Xuất PDF</string>
+    <string-array name="print_size_names">
+        <item>Nhỏ</item>
+        <item>Vừa</item>
+        <item>Lớn</item>
+        <item>Rất lớn</item>
+    </string-array>
+    <string name="print_saved">Đã lưu phiếu bài tập</string>
+    <string name="print_save_failed">Không lưu được file PDF</string>
+    <string name="print_no_viewer">Không có ứng dụng mở được PDF</string>
+    <string name="print_file_name">PhieuBaiTap_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">Chụm hai ngón tay hoặc chạm hai lần để phóng to</string>
+    <string name="preview_regenerate">Đề khác</string>
+    <string name="preview_download">Tải xuống</string>
+    <string name="preview_failed">Không tạo được bản xem trước</string>
+    <plurals name="preview_title_pages">
+        <item quantity="other">Xem trước (%d trang)</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">PHIẾU BÀI TẬP SOROBAN</string>
+    <string name="worksheet_info">Phép toán: %1$s   •   Cấp độ: %2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">Tùy chỉnh (%1$d &amp; %2$d chữ số)</string>
+    <string name="worksheet_level_custom_div">Tùy chỉnh (số bị chia %1$d chữ số, số chia %2$d chữ số)</string>
+    <string name="worksheet_level_custom_chain">Tùy chỉnh (%1$d chữ số)</string>
+    <string name="worksheet_name">Họ tên:</string>
+    <string name="worksheet_date">Ngày:</string>
+    <string name="worksheet_time">Thời gian:</string>
+    <string name="worksheet_score">Điểm:</string>
+    <string name="worksheet_answers">ĐÁP ÁN</string>
+    <string name="worksheet_page">Trang %1$d/%2$d</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">KHI CHƠI</string>
+    <string name="settings_game_sound">Âm thanh trò chơi</string>
+    <string name="settings_game_sound_desc">Tiếng đúng/sai, hoàn thành bài và mini game</string>
+    <string name="settings_tap_sound">Tiếng bấm</string>
+    <string name="settings_tap_sound_desc">Tiếng bấm nút và gảy hạt bàn tính</string>
+    <string name="settings_vibrate">Rung khi bấm phím</string>
+    <string name="settings_vibrate_desc">Rung nhẹ mỗi lần bấm bàn phím số</string>
+    <string name="settings_screen_on">Giữ màn hình sáng</string>
+    <string name="settings_screen_on_desc">Màn hình không tự tắt khi đang chơi</string>
+    <string name="settings_section_language">NGÔN NGỮ</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_section_format">FORMAT</string>
+    <string name="settings_format_hint">Bấm vào từng ô để đổi kiểu hiển thị</string>
+    <string name="settings_version">Soroban Math · phiên bản %s</string>
+    <string name="settings_saved">Đã lưu cài đặt</string>
+    <string name="settings_section_about">GIỚI THIỆU</string>
+    <string name="settings_author">Tác giả</string>
+    <string name="settings_designer">Thiết kế đồ hoạ</string>
+    <string name="settings_contact">Liên hệ</string>
+    <string name="feedback_subject">Góp ý cho Soroban Math</string>
+    <string name="no_email_app">Không tìm thấy ứng dụng email</string>
+    <!-- Vị trí trong mảng = các hằng số mục trong AppFormat -->
+    <string-array name="format_labels">
+        <item>Số thập phân</item>
+        <item>Ngày</item>
+        <item>Giờ</item>
+        <item>Dấu nhân</item>
+        <item>Dấu chia</item>
+        <item>Đúng / Sai</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">Quay lại</string>
+    <string name="guide_next">Tiếp</string>
+    <string name="guide_done">Xong</string>
+    <string name="guide_show_me">Xem mẫu</string>
+    <string name="guide_try">Gảy hạt trên bàn tính ↑</string>
+    <string name="guide_correct">✓ Đúng rồi! Bấm › để đi tiếp</string>
+    <string name="guide_basic_title">Cơ bản</string>
+    <string name="guide_basic_desc">Các phần của bàn tính và cách ghi số</string>
+    <string name="guide_add_desc">Cộng trực tiếp, Anh Bạn Nhỏ (bù 5), Anh Bạn Lớn (bù 10)</string>
+    <string name="guide_sub_desc">Bớt hạt, làm ngược lại phép cộng</string>
+    <string name="guide_mul_desc">Nhân từng chữ số, cộng dồn tích nhỏ vào khung 2 ô</string>
+    <string name="guide_div_desc">Chia kẹo theo thần chú Chia – Ghi – Nhân – Bớt</string>
+    <string name="guide_mul2_title">Nhân 2 chữ số</string>
+    <string name="guide_mul2_desc">Mỗi lượt lùi sang phải 1 cột, tích nhỏ tự cộng dồn</string>
+    <string name="guide_div2_title">Chia 2 chữ số</string>
+    <string name="guide_div2_desc">Đóng hộp kẹo: lùi 3 cột, nhìn chữ số đầu, trả thương</string>
+    <!-- Bài Cơ bản (viết lại có thuật ngữ) -->
+    <string name="guide_hand_thumb">Ngón cái</string>
+    <string name="guide_hand_thumb_job">Đẩy hạt dưới lên</string>
+    <string name="guide_hand_index">Ngón trỏ</string>
+    <string name="guide_hand_index_job">Kéo hạt dưới xuống\nGảy hạt trên</string>
+    <string name="guide_basics_1">Chào mừng cậu đến với Soroban, tại đây chúng ta cùng nhau tìm hiểu về những điều cơ bản và tên gọi các bộ phận của bàn tính nhé!</string>
+    <string name="guide_basics_2">Bàn tính thì có gì mà phải học tên? Khung gỗ với mấy hạt tròn thôi mà!</string>
+    <string name="guide_basics_3">Chính vì đơn giản nên phần nào cũng có việc riêng đấy. Viền gỗ bao quanh gọi là <b>khung</b>, chỉ để giữ mọi thứ cố định.</string>
+    <string name="guide_basics_4">Thanh gỗ nằm ngang chia bàn tính thành hai tầng gọi là <b>thanh ngang</b>. Đây là phần quan trọng nhất!</string>
+    <string name="guide_basics_5">Quy tắc vàng: <b>chỉ hạt nào chạm thanh ngang mới được tính</b>. Hạt nằm xa thanh ngang coi như đang nghỉ, không mang giá trị gì.</string>
+    <string name="guide_basics_6">Giống đá bóng hả: người trên sân mới được tính là đang đá, còn ngồi ghế dự bị thì không?</string>
+    <string name="guide_basics_7">Chuẩn luôn! Bây giờ chưa hạt nào chạm thanh ngang, nên bàn tính đang ghi số 0.</string>
+    <string name="guide_basics_8">Mỗi que dọc xâu hạt gọi là một <b>cột</b>. Mỗi cột giữ đúng một chữ số, từ 0 đến 9.</string>
+    <string name="guide_basics_9">Dưới thanh ngang có 4 hạt, gọi là <b>hạt dưới</b>. Mỗi hạt dưới chạm thanh ngang có giá trị 1.</string>
+    <string name="guide_basics_11">Gảy 3 hạt dưới lên chạm thanh ngang để ghi số 3.</string>
+    <string name="guide_basics_12">Đưa bàn tính về 0 gọi là <b>xóa bàn tính</b>: cậu chỉ việc gảy hết các hạt ra xa thanh ngang.</string>
+    <string name="guide_basics_14">Trên thanh ngang chỉ có 1 hạt, gọi là <b>hạt trên</b>. Một mình nó có giá trị bằng 5.</string>
+    <string name="guide_basics_15">Một hạt mà bằng tận 5 hạt dưới? Sao không xâu luôn 9 hạt dưới cho dễ đếm?</string>
+    <string name="guide_basics_16">Vì 9 hạt thì mắt phải đếm từng hạt, còn 1 hạt trên với vài hạt dưới thì nhìn là biết ngay. Nhờ vậy mỗi cột chỉ cần 5 hạt mà vẫn ghi đủ từ 0 đến 9!</string>
+    <string name="guide_basics_17">Gảy hạt trên xuống chạm thanh ngang để ghi số 5 nào.</string>
+    <string name="guide_basics_18">Vậy là có 5 rồi!</string>
+    <string name="guide_basics_19">Giờ gảy thêm 2 hạt dưới lên để ghi số 7 (5\u00A0+\u00A02).</string>
+    <string name="guide_basics_20">Đến lượt cậu tự làm nhé!</string>
+    <string name="guide_basics_21">Xóa bàn tính về 0, rồi tự ghi số 8.</string>
+    <string name="guide_basics_22">Tuyệt! Giờ cậu đã ghi được mọi số từ 0 đến 9 trên một cột rồi!</string>
+    <string name="guide_basics_30">Nhưng một cột chỉ ghi tới 9 thôi. Muốn ghi 11, 51 hay 151 thì sao?</string>
+    <string name="guide_basics_31">Thì dùng thêm các cột bên cạnh!</string>
+    <string name="guide_basics_32">Cột ngoài cùng bên phải giữ <b>hàng đơn vị</b>.</string>
+    <string name="guide_basics_33">Cứ dịch sang trái một cột là lên một hàng lớn gấp 10 lần: hàng chục,</string>
+    <string name="guide_basics_34">hàng trăm,</string>
+    <string name="guide_basics_35">hàng nghìn.</string>
+    <string name="guide_basics_39">Ơ kìa, trên thanh ngang có mấy chấm đen nhỏ. Để làm gì vậy?</string>
+    <string name="guide_basics_40">Đó là <b>chấm đơn vị</b>. Chấm ở cột ngoài cùng bên phải đánh dấu hàng đơn vị. Cứ cách đúng 3 cột lại có một chấm: hàng nghìn, hàng triệu…</string>
+    <string name="guide_basics_41">Giống dấu chấm khi viết 1.000.000 vậy: nhìn chấm là biết ngay đâu là hàng nghìn, hàng triệu, khỏi phải đếm từng cột.</string>
+    <string name="guide_basics_42">Ví dụ ghi số 14!</string>
+    <string name="guide_basics_43">Gảy 1 hạt dưới ở cột chục, rồi 4 hạt dưới ở cột đơn vị.</string>
+    <string name="guide_basics_44">Thử thách cuối! Ghi số 258 từ trái sang phải:</string>
+    <string name="guide_basics_45">cột trăm trước, rồi cột chục, cuối cùng là cột đơn vị.</string>
+    <string name="guide_basics_46">Hoàn thành!</string>
+    <string name="guide_basics_47">Giờ cậu đã biết tên các bộ phận, cách gảy, cách ghi số và xóa bàn tính. Sang bài Cộng để bắt đầu tính toán nhé!</string>
+    <string name="guide_basic_14_via">(xóa về 0)</string>
+    <string name="guide_basic_14_target">(ghi số 8)</string>
+    <string name="guide_note_bar">Thanh ngang</string>
+    <string name="guide_note_lower">Hạt dưới = 1</string>
+    <string name="guide_note_upper">Hạt trên = 5</string>
+    <string name="guide_place_ones">Đơn vị</string>
+    <string name="guide_place_tens">Chục</string>
+    <string name="guide_place_hundreds">Trăm</string>
+    <string name="guide_place_thousands">Nghìn</string>
+    <string name="guide_name_soc">Sóc</string>
+    <string name="guide_name_nhim">Nhím</string>
+    <string name="guide_add_1">Chào mừng cậu đến với phép cộng! Bây giờ hãy cùng nhau học cách cộng trên bàn tính nhé!</string>
+    <string name="guide_add_2">Đầu tiên, ta ghi số thứ nhất lên bàn tính, rồi cộng thêm số thứ hai theo thứ tự từ trái sang phải (hàng cao trước, hàng đơn vị sau).</string>
+    <string name="guide_add_3">Để dễ hình dung, ta cùng nhau làm một ví dụ nhé!</string>
+    <string name="guide_add_4">Thử tính 21\u00A0+\u00A013 nhé!</string>
+    <string name="guide_add_5">Trước hết, ta ghi số 21.</string>
+    <string name="guide_add_6">Tiếp theo, cộng thêm 13.</string>
+    <string name="guide_add_7">Bước đầu tiên, đẩy thêm 1 hạt dưới ở cột hàng chục (+10).</string>
+    <string name="guide_add_8">Bước tiếp theo, đẩy thêm 3 hạt dưới ở cột hàng đơn vị (+3).</string>
+    <string name="guide_add_9">Như vậy là ta có được kết quả của phép tính bằng 34.</string>
+    <string name="guide_add_10">Thì ra là vậy! Cũng khá đơn giản nhỉ!</string>
+    <string name="guide_add_try_1">Đơn giản phải không! Vậy cậu thử làm câu này xem nhé!</string>
+    <string name="guide_add_try_2">Thử tính 32\u00A0+\u00A011 nhé!</string>
+    <string name="guide_add_try_3">Trước hết, cậu hãy ghi số 32.</string>
+    <string name="guide_add_try_4">Tiếp theo cộng 11: gảy thêm 1 hạt dưới ở cột chục (+10),</string>
+    <string name="guide_add_try_5">rồi 1 hạt dưới ở cột đơn vị (+1).</string>
+    <string name="guide_add_try_6">Chính xác! Cậu làm tốt lắm!</string>
+    <string name="guide_add_11">Ô! Tớ để ý là ở phép tính này, hàng chục (2\u00A0+\u00A01) và hàng đơn vị (1\u00A0+\u00A03) đều còn đủ hạt trống để gảy lên.</string>
+    <string name="guide_add_12">Nhưng nếu cột đó hết hạt dưới để cộng thêm thì sao nhỉ?</string>
+    <string name="guide_add_13">Hehe! Tớ biết cậu sẽ hỏi như vậy nên đã chuẩn bị sẵn cho cậu một ví dụ đây!</string>
+    <string name="guide_add_14">Đầu tiên, ghi số 4 lên bàn tính.</string>
+    <string name="guide_add_15">Tiếp theo cần cộng 3, nhưng cột đơn vị đã hết hạt dưới để gảy thêm.</string>
+    <string name="guide_add_16">Đây là lúc ta mượn đến hạt trên (5) — hay còn gọi là <b>Anh Bạn Nhỏ (quy tắc bù 5)</b>:</string>
+    <string name="guide_add_little_1">Trong Soroban, hai số cộng lại bằng 5 là cặp \"<b>bạn nhỏ</b>\" của nhau.</string>
+    <string name="guide_add_little_2">Cụ thể có các cặp bạn nhỏ là (2\u00A0-\u00A03) và (1\u00A0-\u00A04).</string>
+    <string name="guide_add_little_3">Khi muốn cộng (với các số từ 1 đến 4) trên một cột, nhưng không đủ <b>Hạt Dưới</b> (giá trị 1) để gảy trực tiếp, trong khi <b>Hạt Trên</b> (giá trị 5) vẫn đang trống hoặc sẵn sàng dùng.</string>
+    <string name="guide_add_little_4">Vậy thì lúc này ta sẽ gảy <b>Hạt Trên</b> xuống (+5) và gảy bớt \"<b>bạn nhỏ</b>\" của số cần cộng ở hàng <b>Hạt Dưới</b>.</string>
+    <string name="guide_add_little_5">Để dễ hình dung, ta quay lại câu hỏi ban nãy nhé!</string>
+    <string name="guide_add_little_6">Trên bàn tính hiện tại đang có 4 hạt hàng dưới. Và giờ ta muốn cộng thêm 3 hạt. Vì hàng dưới không còn đủ hạt để gảy, nên lúc này ta nhìn lên hàng trên để xem hạt trên đã được sử dụng chưa.</string>
+    <string name="guide_add_17">Kiểm tra thấy hạt trên chưa được sử dụng. Nên ta gảy hạt trên xuống (+5).</string>
+    <string name="guide_add_18">Tiếp theo là gảy bớt \"<b>bạn nhỏ</b>\" của số cần cộng. Bạn nhỏ của 3 là 2, vì vậy tiếp theo ta sẽ gảy đi 2 hạt ở hàng dưới (+3\u00A0=\u00A0(+5)\u00A0−\u00A02).</string>
+    <string name="guide_add_19">Để dễ hiểu hơn, ta cùng làm thêm một ví dụ nữa nhé: 3\u00A0+\u00A04!</string>
+    <string name="guide_add_20">Đầu tiên, hãy ghi số thứ nhất là 3.</string>
+    <string name="guide_add_21">Tiếp theo là cộng 4. Nhưng cột đơn vị chỉ còn 1 hạt dưới, không đủ, nên ta mượn <b>Hạt Trên</b> (5): hãy gảy <b>Hạt Trên</b> xuống.</string>
+    <string name="guide_add_22">Tốt lắm! Nhưng cậu nhớ chứ, bạn nhỏ của 4 là 1, nên giờ ta sẽ gảy bỏ 1 ở hàng dưới (+4\u00A0=\u00A0(+5)\u00A0−\u00A01).</string>
+    <string name="guide_add_23">Hãy gảy 1 <b>Hạt Dưới</b> xuống (−1).</string>
+    <string name="guide_add_24">Tuyệt vời! Như vậy là cậu đã biết cộng khi cột không còn đủ hạt dưới rồi!</string>
+    <string name="guide_add_25">Cũng hơi nhức nhức cái não rồi đó!</string>
+    <string name="guide_add_26">Nhưng mà cách này chỉ dùng được khi kết quả dưới 10 thôi nhỉ?</string>
+    <string name="guide_add_27">Nếu gặp phép tính lớn hơn mà một cột không giải quyết được thì phải làm sao đây?</string>
+    <string name="guide_add_28">Đó là lúc ta phải nhờ đến cột bên trái — hay còn có tên gọi thân thương hơn là <b>Anh Bạn Lớn (quy tắc bù 10)</b>!</string>
+    <string name="guide_add_big_1">Trong Soroban, hai số cộng lại bằng 10 là \"<b>bạn lớn</b>\" của nhau.</string>
+    <string name="guide_add_big_2">Cụ thể có các cặp <b>bạn lớn</b> là (1\u00A0-\u00A09), (2\u00A0-\u00A08), (3\u00A0-\u00A07), (4\u00A0-\u00A06) và (5\u00A0-\u00A05).</string>
+    <string name="guide_add_big_3">Khi trên cột hiện tại không còn đủ hạt để gảy (tổng vượt qua 9 khi cộng), thì ta sẽ buộc phải mượn 10 từ cột bên trái (hàng liền kề lớn hơn).</string>
+    <string name="guide_add_big_4">Khi cộng: gảy 1 hạt ở cột bên trái lên (+10), rồi gảy bớt \"<b>bạn lớn</b>\" của số cần cộng ở cột hiện tại.</string>
+    <string name="guide_add_29">Ví dụ 9\u00A0+\u00A06: bàn tính đang là 9. Cột đơn vị không đủ chỗ để cộng thêm 6,</string>
+    <string name="guide_add_30">vì vậy ta gảy hàng dưới của cột bên trái (cột hàng chục) lên 1 hạt (+10).</string>
+    <string name="guide_add_31"><b>Bạn lớn</b> của 6 là 4.</string>
+    <string name="guide_add_33">Tiếp theo gảy bớt 4 hạt ở cột hiện tại đi (+6\u00A0=\u00A0(+10)\u00A0−\u00A04).</string>
+    <string name="guide_add_34">Giờ thử thêm một câu nữa nhé!</string>
+    <string name="guide_add_35">Bàn tính đang là 8, hãy tự cộng thêm 7 nhé!</string>
+    <string name="guide_add_36">Hoàn thành! Cậu đã nắm được 3 cách cộng cơ bản: cộng trực tiếp, bù 5 (Anh Bạn Nhỏ) và bù 10 (Anh Bạn Lớn).</string>
+    <string name="guide_sub_1">Chào mừng cậu đến với phép trừ! Bây giờ hãy cùng nhau học cách trừ trên bàn tính nhé!</string>
+    <string name="guide_sub_2">Trừ là làm ngược lại phép cộng: để bớt đi, ta gảy hạt ra xa thanh ngang, và vẫn đi từ trái sang phải (hàng cao trước, hàng đơn vị sau).</string>
+    <string name="guide_sub_3">Ngược lại phép cộng á? Vậy là hạt dưới thì gảy xuống, còn hạt trên thì gảy lên, đúng không?</string>
+    <string name="guide_sub_4">Đúng rồi! Cậu nhanh trí ghê! Để dễ hình dung, ta cùng làm một ví dụ nhé!</string>
+    <string name="guide_sub_5">Thử tính 36\u00A0−\u00A015 nhé!</string>
+    <string name="guide_sub_6">Trước hết, ta ghi số 36.</string>
+    <string name="guide_sub_7">Tiếp theo, trừ đi 15.</string>
+    <string name="guide_sub_8">Bước đầu tiên, gảy 1 hạt dưới ở cột hàng chục xuống (−10).</string>
+    <string name="guide_sub_9">Bước tiếp theo, bớt 5 ở cột hàng đơn vị: gảy hạt trên lên (−5).</string>
+    <string name="guide_sub_10">Như vậy là ta có được kết quả của phép tính bằng 21.</string>
+    <string name="guide_sub_11">Thì ra trừ cũng dễ như cộng! Cột nào cũng có sẵn hạt để bớt.</string>
+    <string name="guide_sub_12">Nhưng nếu cột không có đủ hạt dưới để bớt thì sao nhỉ?</string>
+    <string name="guide_sub_13">Hehe! Tớ biết cậu sẽ hỏi mà! Cùng xem ví dụ 7\u00A0−\u00A03 nhé!</string>
+    <string name="guide_sub_14">Đầu tiên, ghi số 7 lên bàn tính.</string>
+    <string name="guide_sub_15">Tiếp theo cần bớt 3, nhưng cột đơn vị chỉ có 2 hạt dưới thôi.</string>
+    <string name="guide_sub_16">Đây lại là lúc <b>Anh Bạn Nhỏ (quy tắc bù 5)</b> ra tay! Thực ra, cách dùng tớ giải thích ở bài trước chưa phải toàn bộ sức mạnh của <b>Anh Bạn Nhỏ</b>!</string>
+    <string name="guide_sub_little_1">Trước khi giải thích, tớ nhắc lại bài trước một chút nhé!</string>
+    <string name="guide_sub_little_2">Trong Soroban, hai số cộng lại bằng 5 là cặp \"<b>bạn nhỏ</b>\" của nhau.</string>
+    <string name="guide_sub_little_3">Cụ thể có các cặp bạn nhỏ là (2\u00A0-\u00A03) và (1\u00A0-\u00A04).</string>
+    <string name="guide_sub_little_4">Khi muốn cộng <b>hoặc trừ</b> (với các số từ 1 đến 4) trên một cột mà không đủ <b>Hạt Dưới</b> để gảy trực tiếp, ta nhờ đến <b>Hạt Trên</b>: khi cộng thì Hạt Trên phải đang trống, khi trừ thì Hạt Trên phải đang được dùng (đã gảy xuống sát thanh ngang).</string>
+    <string name="guide_sub_little_5">Khi trừ: gảy <b>Hạt Trên</b> lên (−5) và đẩy thêm \"<b>bạn nhỏ</b>\" của số cần trừ ở hàng <b>Hạt Dưới</b>.</string>
+    <string name="guide_sub_little_6">Cho dễ hiểu hơn, ta quay lại ví dụ vừa rồi nhé!</string>
+    <string name="guide_sub_little_7">Hiện tại bàn tính đang là 7 (1 hạt trên và 2 hạt dưới). Giờ ta muốn trừ đi 3, nhưng chỉ có 2 hạt dưới, không đủ để bớt. Vậy ta nhìn lên xem Hạt Trên có đang được dùng không.</string>
+    <string name="guide_sub_17">Kiểm tra thấy <b>Hạt Trên</b> đang được dùng (đã gảy xuống), nên ta gảy Hạt Trên lên (−5).</string>
+    <string name="guide_sub_18">Tiếp theo là gảy thêm \"<b>bạn nhỏ</b>\" của số cần trừ. Bạn nhỏ của 3 là 2, nên ta gảy thêm 2 hạt dưới lên (−3\u00A0=\u00A0(−5)\u00A0+\u00A02).</string>
+    <string name="guide_sub_19">Đó! Đơn giản phải không?</string>
+    <string name="guide_sub_20">À! Giống hệt phép cộng, chỉ là đổi dấu thôi!</string>
+    <string name="guide_sub_21">Giờ đến lượt cậu: bàn tính đang là 6, hãy tự trừ đi 2 nhé!</string>
+    <string name="guide_sub_hint_5">Gợi ý: −2\u00A0=\u00A0−5\u00A0+\u00A03</string>
+    <string name="guide_sub_22">Chính xác! Như vậy là cậu đã biết trừ khi cột không đủ hạt dưới rồi!</string>
+    <string name="guide_sub_23">Thế còn 157\u00A0−\u00A071 thì sao? Cột chục chỉ có 5, bớt 7 sao nổi!</string>
+    <string name="guide_sub_24">Khi đó ta nhờ đến cột bên trái — chính là <b>Anh Bạn Lớn (quy tắc bù 10)</b>!</string>
+    <string name="guide_sub_big_1">Tương tự <b>Anh Bạn Nhỏ</b>, sức mạnh thực sự của <b>Anh Bạn Lớn</b> sẽ được hé lộ ngay sau đây!</string>
+    <string name="guide_sub_big_2">Nhân tiện tớ cũng nhắc lại nội dung bài trước một chút nhé!</string>
+    <string name="guide_sub_big_3">Trong Soroban, hai số cộng lại bằng 10 là \"<b>bạn lớn</b>\" của nhau.</string>
+    <string name="guide_sub_big_4">Cụ thể có các cặp <b>bạn lớn</b> là (1\u00A0-\u00A09), (2\u00A0-\u00A08), (3\u00A0-\u00A07), (4\u00A0-\u00A06) và (5\u00A0-\u00A05).</string>
+    <string name="guide_sub_big_5">Khi trên cột hiện tại không còn đủ hạt để gảy (tổng vượt qua 9 khi cộng, hoặc không đủ để trừ), thì ta sẽ buộc phải mượn 10 từ cột bên trái (hàng liền kề lớn hơn).</string>
+    <string name="guide_sub_big_6">Khi trừ: bớt 1 hạt ở cột bên trái, rồi cộng thêm \"<b>bạn lớn</b>\" của số cần trừ ở cột hiện tại.</string>
+    <string name="guide_sub_big_7">Ngay lập tức ta bắt đầu với ví dụ 157\u00A0−\u00A071 này nhé!</string>
+    <string name="guide_sub_big_8">71 không có chữ số hàng trăm (coi như 0), nên cột trăm giữ nguyên là 1.</string>
+    <string name="guide_sub_big_9">Tiếp theo sang cột chục: 5 − 7. Lúc này cột hiện tại <b>không còn đủ hạt để trừ</b> nữa. Đây là lúc <b>Anh Bạn Lớn</b> ra tay!</string>
+    <string name="guide_sub_25">Ta gảy 1 hạt dưới ở cột trăm xuống (−100),</string>
+    <string name="guide_sub_26">Bạn lớn của 7 là 3, vì vậy ta cộng thêm 3 ở cột chục (+30).</string>
+    <string name="guide_sub_27">Cuối cùng là cột đơn vị: 7 − 1. Cột này còn đủ hạt dưới, nên chỉ cần gảy bớt 1 hạt dưới (−1). Xong!</string>
+    <string name="guide_sub_28">Cậu thấy sao? Dễ hiểu chứ?</string>
+    <string name="guide_sub_more">Thử làm thêm 1 ví dụ nữa nào!</string>
+    <string name="guide_sub_29">Bàn tính đang là 12, hãy tự trừ đi 4 nhé!</string>
+    <string name="guide_sub_hint_10">Gợi ý: −4\u00A0=\u00A0−10\u00A0+\u00A06</string>
+    <string name="guide_sub_30">Tớ hiểu rồi! Phép trừ chỉ là phép cộng làm ngược lại thôi!</string>
+    <string name="guide_sub_yes">Đúng vậy đó!</string>
+    <string name="guide_sub_31">Như vậy là cậu đã nắm được 3 cách trừ cơ bản: trừ trực tiếp, bù 5 (Anh Bạn Nhỏ) và bù 10 (Anh Bạn Lớn) — ngược lại hoàn toàn với phép cộng.</string>
+    <string name="guide_mul_1">Chào mừng bạn đến với phép nhân! Cùng học cách nhân trên bàn tính nhé!</string>
+    <string name="guide_mul_2">Để tớ! Để tớ! Bước đầu vẫn như mọi khi, gảy số đầu tiên lên trước đúng không?! Hehe, tớ biết mà!</string>
+    <string name="guide_mul_3">Cậu ôn bài tốt đó! Nhưng hôm nay sẽ khác một chút nhé: khi nhân ta để bàn tính trống, <b>không gảy đề bài</b> mà gảy <b>cộng dồn từng tích nhỏ</b> lên luôn.</string>
+    <string name="guide_mul_4">Ồ, vậy gảy kết quả vào cột nào hả cậu?</string>
+    <string name="guide_mul_5">Cùng xem ví dụ 34\u00A0×\u00A04 nhé! Đầu tiên, đếm tổng số chữ số: 34 có 2 chữ số, 4 có 1 chữ số, cộng lại là 3.</string>
+    <string name="guide_mul_6">Vậy tích bắt đầu từ <b>cột thứ 3 tính từ phải sang</b>.</string>
+    <string name="guide_mul_7">Mỗi lượt nhân cho ra một tích nhỏ 2 chữ số. Ta đặt nó vào <b>khung sáng 2 ô</b> này: chữ số hàng chục vào ô trái, chữ số hàng đơn vị vào ô phải.</string>
+    <string name="guide_mul_8">Nhân từ trái sang: 3\u00A0×\u00A04\u00A0=\u00A012. Hãy gảy 1 vào ô trái và 2 vào ô phải.</string>
+    <string name="guide_mul_9">Xong lượt đầu! Giờ giữ nguyên hạt trên bàn tính, khung dịch sang phải 1 cột.</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016: cộng dồn 1 vào ô trái và 6 vào ô phải.</string>
+    <string name="guide_mul_11">Chính xác! Bạn làm tốt lắm!</string>
+    <string name="guide_mul_12">Thì ra là vậy! Cứ nhân từng chữ số rồi cộng dồn vào khung!</string>
+    <string name="guide_mul_13">Nhưng nếu tích chỉ có 1 chữ số, như 2\u00A0×\u00A04\u00A0=\u00A08, thì gảy vào ô nào nhỉ?</string>
+    <string name="guide_mul_14">Hỏi hay lắm! Cùng xem ví dụ 23\u00A0×\u00A04 nhé!</string>
+    <string name="guide_mul_15">Tích nhỏ hơn 10 thì luôn coi là 2 chữ số, có <b>số 0 đứng trước</b>: 2\u00A0×\u00A04\u00A0=\u00A008.</string>
+    <string name="guide_mul_16">Giữ 0 ở ô trái, gảy 8 vào ô phải.</string>
+    <string name="guide_mul_17">Khung dịch sang phải 1 cột. 3\u00A0×\u00A04\u00A0=\u00A012: cộng dồn 1 vào ô trái và 2 vào ô phải.</string>
+    <string name="guide_mul_18">Tuyệt vời! Nhờ số 0 đứng trước mà chữ số 8 rơi đúng chỗ.</string>
+    <string name="guide_mul_19">À! Thêm số 0 vào là không bị lệch cột nữa!</string>
+    <string name="guide_mul_20">Giờ đến lượt bạn: 42\u00A0×\u00A03! Tổng 3 chữ số nên khung bắt đầu từ cột thứ 3. Hãy tự tính lượt đầu (4\u00A0×\u00A03) và gảy vào khung!</string>
+    <string name="guide_mul_hint_1">Gợi ý: 4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">Khung đã dịch sang phải 1 cột. Tiếp tục tự tính lượt hai (2\u00A0×\u00A03) và cộng dồn vào bàn tính!</string>
+    <string name="guide_mul_hint_2">Gợi ý: 2\u00A0×\u00A03\u00A0=\u00A006 (giữ 0 ở ô trái, gảy 6 vào ô phải)</string>
+    <string name="guide_mul_22">Bạn giỏi quá! Phép nhân cũng không khó như tớ tưởng!</string>
+    <string name="guide_mul_23">Hoàn thành! Bạn đã nắm 3 bước nhân với số 1 chữ số: định vị theo tổng chữ số, tích nhỏ hơn 10 thêm số 0 phía trước, và dịch khung sang phải để cộng dồn.</string>
+    <string name="guide_div_1">Chào mừng bạn đến với phép chia! Đây là phép tính cuối cùng trong bốn phép rồi, cùng cố gắng nhé!</string>
+    <string name="guide_div_2">Tớ biết rồi! Giống phép nhân, để bàn tính trống đúng không?!</string>
+    <string name="guide_div_3">Lần này thì ngược lại nhé! Phép chia giống như <b>chia kẹo</b>: phải có kẹo thì mới chia được. Nên ta <b>đặt sẵn số kẹo</b> (số bị chia) lên các cột bên phải, còn các cột bên trái để ghi <b>mỗi bạn được bao nhiêu</b> (thương).</string>
+    <string name="guide_div_4">Mỗi lượt chia, nhớ câu thần chú 4 nhịp: <b>Chia – Ghi – Nhân – Bớt!</b></string>
+    <string name="guide_div_5">Bắt đầu thật dễ nhé: Sóc có 8 viên kẹo, chia đều cho 4 bạn. Hãy gảy 8 vào cột ngoài cùng bên phải.</string>
+    <string name="guide_div_6">Mỗi bạn được 2 viên! Nhưng ghi số 2 vào cột nào hả cậu?</string>
+    <string name="guide_div_7">Chỉ cần nhớ <b>một luật duy nhất</b>: thương luôn đặt <b>lùi 2 cột</b> về bên trái, tính từ chữ số cuối của phần đang chia. Mũi tên đỏ (ghi thương) luôn cách mũi tên nâu đúng 2 cột.</string>
+    <string name="guide_div_8"><b>Chia – Ghi</b>: 8\u00A0÷\u00A04\u00A0=\u00A02, gảy 2 vào cột mũi tên đỏ.</string>
+    <string name="guide_div_9"><b>Nhân – Bớt</b>: phát cho 4 bạn, mỗi bạn 2 viên, tức là đã phát đi 2\u00A0×\u00A04\u00A0=\u00A08 viên. Bớt 8 ở cột mũi tên nâu.</string>
+    <string name="guide_div_10">Hết kẹo rồi! Đọc thương ở bên trái: mỗi bạn được 2 viên.</string>
+    <string name="guide_div_11">Chia – Ghi – Nhân – Bớt! Dễ ghê!</string>
+    <string name="guide_div_12">Giờ Sóc có 84 viên kẹo, vẫn chia cho 4 bạn. Gảy 84 vào 2 cột bên phải.</string>
+    <string name="guide_div_13">Chia hàng chục trước. Số 8 đã đủ để chia cho 4, nên <b>lùi 2 cột từ số 8</b>.</string>
+    <string name="guide_div_15"><b>Nhân – Bớt</b>: 2\u00A0×\u00A04\u00A0=\u00A08, bớt 8 ở cột mũi tên nâu.</string>
+    <string name="guide_div_16">Còn 4 viên lẻ thì sao?</string>
+    <string name="guide_div_17">Làm y như vậy! Phần đang chia là số 4, nên <b>lùi 2 cột từ số 4</b>.</string>
+    <string name="guide_div_18"><b>Chia – Ghi</b>: 4\u00A0÷\u00A04\u00A0=\u00A01, gảy 1 vào cột mũi tên đỏ.</string>
+    <string name="guide_div_19"><b>Nhân – Bớt</b>: 1\u00A0×\u00A04\u00A0=\u00A04, bớt 4 ở cột mũi tên nâu.</string>
+    <string name="guide_div_20">Chính xác! Mỗi bạn được 21 viên.</string>
+    <string name="guide_div_21">Nhưng nếu có 156 viên chia cho 3 bạn, mà chữ số đầu chỉ là 1 thì sao? 1 chia cho 3 bạn đâu có được!</string>
+    <string name="guide_div_22">Hỏi hay lắm! Gảy 156 vào 3 cột bên phải trước nhé.</string>
+    <string name="guide_div_23">1 chưa đủ để chia cho 3, nên ta <b>lấy thêm chữ số sau</b> thành 15. Chữ số cuối của phần đang chia giờ là số 5, nên <b>lùi 2 cột từ số 5</b>.</string>
+    <string name="guide_div_24"><b>Chia – Ghi</b>: 15\u00A0÷\u00A03\u00A0=\u00A05, gảy 5 vào cột mũi tên đỏ.</string>
+    <string name="guide_div_25"><b>Nhân – Bớt</b>: 5\u00A0×\u00A03\u00A0=\u00A015, bớt 15.</string>
+    <string name="guide_div_26">Để tớ! Còn số 6: 6 chia được cho 3 luôn, lùi 2 cột từ số 6!</string>
+    <string name="guide_div_27">Chính xác! <b>Chia – Ghi</b>: 6\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div_28"><b>Nhân – Bớt</b>: 2\u00A0×\u00A03\u00A0=\u00A06, bớt 6.</string>
+    <string name="guide_div_29">Tuyệt vời! Mỗi bạn được 52 viên.</string>
+    <string name="guide_div_30">Mẹo nhỏ: sau mỗi lần bớt, <b>số còn lại phải nhỏ hơn số chia</b>. Nếu vẫn lớn hơn hoặc bằng thì ta đã ước thương thiếu rồi đó!</string>
+    <string name="guide_div_31">Giờ đến lượt bạn: 741\u00A0÷\u00A03! Gảy 741 vào 3 cột bên phải, rồi tự làm theo thần chú nhé!</string>
+    <string name="guide_div_est" formatted="true"><b>Chia – Ghi</b>: %s</string>
+    <string name="guide_div_back" formatted="true"><b>Nhân – Bớt</b>: %s</string>
+    <string name="guide_div_hint_1">Gợi ý: 7 chia được cho 3, lùi 2 cột từ số 7; 7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">Gợi ý: 2\u00A0×\u00A03\u00A0=\u00A06, bớt 6 (còn 1, nhỏ hơn 3 là đúng)</string>
+    <string name="guide_div_hint_3">Gợi ý: 1 chưa đủ chia, lấy thêm số 4 thành 14, lùi 2 cột từ số 4; 14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">Gợi ý: 4\u00A0×\u00A03\u00A0=\u00A012, bớt 12 khỏi 14 (còn 2)</string>
+    <string name="guide_div_hint_5">Gợi ý: 2 chưa đủ chia, lấy thêm số 1 thành 21, lùi 2 cột từ số 1; 21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">Gợi ý: 7\u00A0×\u00A03\u00A0=\u00A021, bớt 21</string>
+    <string name="guide_div_32">Bạn giỏi quá! Chia kẹo kiểu này thì tớ làm cả ngày cũng được!</string>
+    <string name="guide_div_33">Hoàn thành! Nhớ nhé: <b>Chia – Ghi – Nhân – Bớt</b>, và thương luôn <b>lùi 2 cột</b> từ chữ số cuối của phần đang chia.</string>
+    <string name="guide_mul2_1">Chào mừng bạn quay lại với phép nhân! Hôm nay ta thử nhân với số có 2 chữ số nhé!</string>
+    <string name="guide_mul2_2">Hai chữ số á? Vậy là phải gảy nhiều tích nhỏ hơn đúng không cậu?</string>
+    <string name="guide_mul2_3">Đúng rồi! Nhưng cách làm vẫn y như cũ: bàn tính để trống, nhân từng cặp chữ số rồi <b>cộng dồn vào khung 2 ô</b>.</string>
+    <string name="guide_mul2_4">Cùng tính 23\u00A0×\u00A012 nhé! Đếm tổng số chữ số: 23 có 2 chữ số, 12 có 2 chữ số, cộng lại là 4.</string>
+    <string name="guide_mul2_5">Vậy tích bắt đầu từ <b>cột thứ 4 tính từ phải sang</b>.</string>
+    <string name="guide_mul2_6"><b>Lượt 1</b>: lấy chữ số 2 của 23, lần lượt nhân với từng chữ số của 12 (1 rồi 2).</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002: giữ 0 ở ô trái, gảy 2 vào ô phải.</string>
+    <string name="guide_mul2_8">Khung dịch sang phải 1 cột. 2\u00A0×\u00A02\u00A0=\u00A004: giữ 0 ở ô trái, gảy 4 vào ô phải.</string>
+    <string name="guide_mul2_9">Lượt 2 lấy chữ số 3 thì khung đặt ở đâu hả cậu? Lại quay về cột thứ 4 à?</string>
+    <string name="guide_mul2_10">Không đâu! Chữ số 3 đứng sau chữ số 2 một cột, nên <b>lượt 2 bắt đầu lùi sang phải 1 cột</b> so với lượt 1.</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003: giữ 0 ở ô trái, cộng 3 vào ô phải (4\u00A0+\u00A03: nhờ Anh Bạn Nhỏ, +5\u00A0−2).</string>
+    <string name="guide_mul2_12">Khung dịch sang phải 1 cột. 3\u00A0×\u00A02\u00A0=\u00A006: giữ 0 ở ô trái, gảy 6 vào ô phải.</string>
+    <string name="guide_mul2_13">Chính xác! Bạn làm tốt lắm!</string>
+    <string name="guide_mul2_14">Thì ra là vậy! Mỗi lượt lùi sang phải 1 cột, còn các tích nhỏ cứ thế tự cộng dồn lại!</string>
+    <string name="guide_mul2_15">Giờ đến lượt bạn: 32\u00A0×\u00A013! Tổng 4 chữ số nên khung bắt đầu từ cột thứ 4.</string>
+    <string name="guide_mul2_add" formatted="true">Tính <b>%s</b> rồi cộng dồn vào khung!</string>
+    <string name="guide_mul2_hint_1">Gợi ý: 3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">Gợi ý: 3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">Gợi ý: 2\u00A0×\u00A01\u00A0=\u00A002 (ô phải đang là 9, cộng 2 thì nhờ Anh Bạn Lớn)</string>
+    <string name="guide_mul2_hint_4">Gợi ý: 2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">Bạn giỏi quá! Nhân 2 chữ số cũng không khó như tớ tưởng!</string>
+    <string name="guide_mul2_17">Hoàn thành! Nhớ nhé: mỗi cặp chữ số cho một tích nhỏ, và sang chữ số tiếp theo của số thứ nhất thì khung lùi sang phải 1 cột.</string>
+    <string name="guide_div2_1">Chào mừng bạn quay lại với phép chia! Hôm nay ta thử chia cho số có 2 chữ số nhé!</string>
+    <string name="guide_div2_2">Hai chữ số á? Vẫn Chia – Ghi – Nhân – Bớt hả cậu?</string>
+    <string name="guide_div2_3">Vẫn đúng thần chú đó! Chỉ khác <b>3 chỗ nhỏ</b>, mình đi từng chỗ một nhé.</string>
+    <string name="guide_div2_4">Giả dụ Sóc có 768 viên kẹo cần xếp vào hộp, mỗi hộp 32 viên. Vậy thì sẽ được bao nhiêu hộp? Trước tiên hãy gảy 768 vào 3 cột bên phải nhé.</string>
+    <string name="guide_div2_5">7 viên thì chưa đủ một hộp 32 viên!</string>
+    <string name="guide_div2_6">Đúng rồi, nên ta lấy thêm chữ số sau thành 76.</string>
+    <string name="guide_div2_7">Tại đây xuất hiện <b>điểm khác thứ nhất</b>: số chia có 2 chữ số nên thương <b>lùi 3 cột</b> (thay vì 2), tính từ chữ số cuối của phần đang chia, tức là số 6. Vì sao lại là 3 cột? Lát nữa bạn sẽ tự thấy!</string>
+    <string name="guide_div2_8">76 chia cho 32… nghĩ thôi đã thấy hoa mắt rồi…!</string>
+    <string name="guide_div2_9"><b>Điểm khác thứ hai</b>: không cần chia cả số! Chỉ <b>nhìn chữ số đầu</b> của mỗi bên: 7\u00A0÷\u00A03\u00A0=\u00A02.</string>
+    <string name="guide_div2_10"><b>Chia – Ghi</b>: gảy 2 vào cột mũi tên đỏ.</string>
+    <string name="guide_div2_11">Còn Nhân – Bớt thì sao? Tớ đâu nhẩm nổi 2\u00A0×\u00A032!</string>
+    <string name="guide_div2_12"><b>Điểm khác thứ ba</b>: không cần nhẩm cả số! Nhân với <b>từng chữ số</b> của 32, rồi bớt bằng <b>khung 2 ô</b> như bài Nhân. Khung bắt đầu ngay sát bên phải thương.</string>
+    <string name="guide_div2_13"><b>Nhân – Bớt</b>: 2\u00A0×\u00A03\u00A0=\u00A006, bớt ở khung: ô trái 0, ô phải 6.</string>
+    <string name="guide_div2_14"><b>Nhân – Bớt</b>: khung dịch sang phải 1 cột. 2\u00A0×\u00A02\u00A0=\u00A004, bớt 04.</string>
+    <string name="guide_div2_15">À! Tớ hiểu vì sao phải lùi 3 cột rồi! Khung đi 2 lượt (vì 32 có 2 chữ số) là vừa chạm đúng số 6!</string>
+    <string name="guide_div2_16">Chính xác! Chia cho số 1 chữ số thì khung chỉ đi 1 lượt, nên lùi 2 cột. Số chia có thêm 1 chữ số thì lùi thêm 1 cột.</string>
+    <string name="guide_div2_17">76 bớt đi còn 12, nhỏ hơn 32 là đúng. Nhớ mẹo kiểm tra ở bài trước chứ?</string>
+    <string name="guide_div2_18">Để tớ! 12 chưa đủ một hộp, lấy thêm số 8 thành 128, lùi 3 cột từ số 8. Nhìn chữ số đầu: 12\u00A0÷\u00A03\u00A0=\u00A04!</string>
+    <string name="guide_div2_19">Chính xác! <b>Chia – Ghi</b>: gảy 4 vào cột mũi tên đỏ.</string>
+    <string name="guide_div2_20"><b>Nhân – Bớt</b>: 4\u00A0×\u00A03\u00A0=\u00A012, bớt ở khung.</string>
+    <string name="guide_div2_21"><b>Nhân – Bớt</b>: khung dịch sang phải. 4\u00A0×\u00A02\u00A0=\u00A008, bớt 08.</string>
+    <string name="guide_div2_22">Hết kẹo rồi! Đọc thương bên trái: 24 hộp.</string>
+    <string name="guide_div2_23">Chỉ nhìn chữ số đầu thì có khi nào ước sai không cậu?</string>
+    <string name="guide_div2_24">Có chứ, nhưng <b>chỉ có thể ước dư, không bao giờ thiếu</b>. Cùng xem 116\u00A0÷\u00A029 nhé. Gảy 116 vào 3 cột bên phải.</string>
+    <string name="guide_div2_25">11 chưa đủ một hộp 29 viên, lấy 116, lùi 3 cột từ số 6. Nhìn chữ số đầu: 11\u00A0÷\u00A02\u00A0=\u00A05.</string>
+    <string name="guide_div2_26"><b>Chia – Ghi</b>: gảy 5.</string>
+    <string name="guide_div2_27"><b>Nhân – Bớt</b>: 5\u00A0×\u00A02\u00A0=\u00A010, bớt ở khung.</string>
+    <string name="guide_div2_28"><b>Nhân – Bớt</b>: khung dịch sang phải. 5\u00A0×\u00A09\u00A0=\u00A045…</string>
+    <string name="guide_div2_29">Ơ! Khung chỉ còn 16, đâu đủ để bớt 45!</string>
+    <string name="guide_div2_30">Đừng lo! Đó là dấu hiệu ta <b>ước dư</b>. Dùng chiêu <b>trả thương</b>: bớt thương đi 1 (5 thành 4)…</string>
+    <string name="guide_div2_31">…rồi trả lại phần đã bớt thừa cho hộp đó: 1\u00A0×\u00A02\u00A0=\u00A002, cộng trả vào khung đầu: ô phải thêm 2.</string>
+    <string name="guide_div2_32"><b>Nhân – Bớt</b>: giờ nhân lại với thương mới: 4\u00A0×\u00A09\u00A0=\u00A036, bớt 36.</string>
+    <string name="guide_div2_33">Tuyệt! 116\u00A0÷\u00A029\u00A0=\u00A04 hộp. Sửa ngay trên hạt, không phải làm lại từ đầu!</string>
+    <string name="guide_div2_34">Mẹo nhỏ: số chia có đuôi <b>7, 8, 9</b> (như 29, 38) thì hay bị ước dư, nhớ để ý nhé!</string>
+    <string name="guide_div2_35">Giờ đến lượt bạn: 672\u00A0÷\u00A021! Gảy 672 vào 3 cột bên phải nhé.</string>
+    <string name="guide_div2_hint_1">Gợi ý: 67 đủ chia, lùi 3 cột từ số 7; nhìn chữ số đầu: 6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">Gợi ý: 3\u00A0×\u00A02\u00A0=\u00A006, bớt 06 ở khung sát bên phải thương</string>
+    <string name="guide_div2_hint_3">Gợi ý: khung dịch sang phải 1 cột; 3\u00A0×\u00A01\u00A0=\u00A003, bớt 03 (còn 42)</string>
+    <string name="guide_div2_hint_4">Gợi ý: 4 chưa đủ, lấy 42, lùi 3 cột từ số 2; nhìn chữ số đầu: 4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">Gợi ý: 2\u00A0×\u00A02\u00A0=\u00A004, bớt 04 ở khung sát bên phải thương</string>
+    <string name="guide_div2_hint_6">Gợi ý: khung dịch sang phải; 2\u00A0×\u00A01\u00A0=\u00A002, bớt 02</string>
+    <string name="guide_div2_36">Bạn giỏi quá! Đóng hộp kẹo kiểu này tớ cũng làm được!</string>
+    <string name="guide_div2_37">Hoàn thành! Nhớ 3 điều: <b>lùi 3 cột</b>; <b>nhìn chữ số đầu để ước</b>; <b>không đủ bớt thì trả thương</b>.</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">Mục lục</string>
+    <string name="guide_sec_add">Cộng trực tiếp</string>
+    <string name="guide_sec_sub">Trừ trực tiếp</string>
+    <string name="guide_sec_little">Anh Bạn Nhỏ (bù 5)</string>
+    <string name="guide_sec_big">Anh Bạn Lớn (bù 10)</string>
+    <string name="guide_sec_mul">Gảy tích vào đâu</string>
+    <string name="guide_sec_mul_zero">Tích nhỏ hơn 10</string>
+    <string name="guide_sec_div">Chia – Ghi – Nhân – Bớt</string>
+    <string name="guide_sec_div_more">Chưa đủ chia thì lấy thêm chữ số</string>
+    <string name="guide_sec_div2">Lùi 3 cột, nhìn chữ số đầu</string>
+    <string name="guide_sec_div2_back">Ước dư thì trả thương</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">Chia sẻ</string>
+    <string name="share_text">Cùng luyện tính nhẩm với %s!</string>
+    <string name="answer_soroban">Bàn tính</string>
+    <string name="play">Chơi</string>
+    <string name="chart">Biểu đồ</string>
+    <string name="no_results">Chưa có kết quả</string>
+    <string name="best_scores_title">Kỷ lục của bạn</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">Chưa có dữ liệu.</string>
+    <string name="chart_empty_line2">Hãy chơi vài ván nhé!</string>
+    <string name="chart_best">Kỷ lục riêng của tôi : %s</string>
+    <string name="chart_average">Trung bình : %s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">Luyện tập</string>
+    <string name="write_answer">Viết đáp án</string>
+    <string name="key_delete">Xóa</string>
+    <string name="question_no">No.%d</string>
+    <string name="question_no_of">No.%1$d/%2$d</string>
+    <string name="question_no_correct">No.%1$d · Đúng: %2$d</string>
+    <string name="time_up_toast">Hết giờ!</string>
+    <string name="feedback_correct">Đúng rồi!</string>
+    <string name="feedback_wrong">Sai mất rồi…</string>
+    <string name="feedback_answer_is">Đáp án là %1$s</string>
+    <string name="feedback_retry">Làm lại</string>
+    <string name="feedback_next">Tiếp tục</string>
+    <string name="pause_title">Tạm dừng</string>
+    <string name="pause_message">Đề bài được che lại và đồng hồ đã dừng.</string>
+    <string name="pause_resume">Tiếp tục</string>
+    <string name="pause_quit">Thoát</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">Đã hoàn thành!</string>
+    <string name="summary_result">Kết quả</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">Bàn tính tự do</string>
+    <string name="home_games">Mini game</string>
+    <string name="home_achievements">Thành tích</string>
+    <string name="coming_soon">Sắp ra mắt!</string>
+    <string name="back">Quay lại</string>
+    <string name="abacus_menu">Tùy chọn</string>
+    <string name="abacus_columns">Số cột</string>
+    <string name="abacus_show_digits">Hiện số</string>
+    <string name="abacus_clear">Xoá</string>
+    <string name="practice_abacus_answer">Đáp án theo bàn tính</string>
+    <string name="practice_abacus_answer_hint">Gảy tới đâu, ô đáp án hiện tới đó</string>
+    <string name="submit_answer">Nộp đáp án</string>
+    <string name="abacus_not_supported">Bàn tính không được hỗ trợ</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">Soi Bàn Tính</string>
+    <string name="game_soi_desc">Nhìn hạt đoán số, nhìn số tìm bàn tính. Hợp cho người mới làm quen bàn tính.</string>
+    <string name="soi_new">MỚI</string>
+    <string name="soi_mode_label">Cách chơi</string>
+    <string name="soi_mode_read">Đọc bàn tính</string>
+    <string name="soi_mode_read_desc">Nhìn hạt trên bàn tính, chọn đúng số.</string>
+    <string name="soi_mode_find">Tìm bàn tính</string>
+    <string name="soi_mode_find_desc">Nhìn số, chạm vào bàn tính ghi đúng số đó.</string>
+    <string name="soi_mode_mixed">Trộn cả hai</string>
+    <string name="soi_mode_mixed_desc">5 câu đọc, 5 câu tìm, xen kẽ ngẫu nhiên.</string>
+    <string name="soi_columns_label">Số cột</string>
+    <string name="soi_range">Số từ %1$s đến %2$s · %3$d câu một ván</string>
+    <string name="soi_record_label">Kỷ lục · %1$s · %2$d cột</string>
+    <string name="soi_record_value">%1$d/%2$d câu đúng · %3$s</string>
+    <string name="soi_record_none">Chưa có, chơi thử một ván nhé!</string>
+    <string name="soi_start">Bắt đầu</string>
+    <string name="soi_progress">Câu %1$d / %2$d</string>
+    <string name="soi_read_prompt">Bàn tính đang là số mấy?</string>
+    <string name="soi_find_prompt">Chạm vào bàn tính ghi số này</string>
+    <string name="soi_next">Tiếp</string>
+    <string name="soi_exit">Thoát ván</string>
+    <string name="soi_choice_abacus">Bàn tính %1$d</string>
+    <string name="soi_you_picked">Bàn tính bạn chọn là %1$s.</string>
+    <string name="soi_hint_count">Hạt trên có giá trị 5, không phải 1 nhé!</string>
+    <string name="soi_hint_upper">Nhìn kỹ hạt trên: chạm thanh ngang mới được tính 5.</string>
+    <string name="soi_hint_idle">Chỉ tính hạt chạm thanh ngang, hạt nằm xa thì không tính.</string>
+    <string name="soi_hint_one">Đếm lại từng hạt dưới đang chạm thanh ngang.</string>
+    <string name="soi_hint_other">Đọc từng cột từ trái sang phải nhé.</string>
+    <string name="soi_done">Hoàn thành!</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">câu đúng</string>
+    <string name="soi_by_read">Đọc %1$d/%2$d</string>
+    <string name="soi_by_find">Tìm %1$d/%2$d</string>
+    <string name="soi_time">Thời gian</string>
+    <string name="soi_best_streak">Chuỗi dài nhất</string>
+    <string name="soi_focus">Cần soi kỹ: %1$s (sai %2$d lần)</string>
+    <string name="soi_focus_count">hạt trên = 5</string>
+    <string name="soi_focus_upper">hạt trên</string>
+    <string name="soi_focus_idle">hạt chạm thanh ngang</string>
+    <string name="soi_focus_one">đếm hạt dưới</string>
+    <string name="soi_focus_other">đọc từng cột</string>
+    <string name="soi_new_record">Kỷ lục mới!</string>
+    <string name="soi_play_again">Chơi lại</string>
+    <string name="soi_change_mode">Đổi cách chơi</string>
+    <!-- Mini game Cặp Bạn Thân (games/pairs): điền số thiếu trong phép đổi bù 5, bù 10; dùng chung nhiều chuỗi soi_ -->
+    <string name="pairs_title">Cặp Bạn Thân</string>
+    <string name="game_pairs_desc">Luyện phản xạ Anh Bạn Nhỏ (bù 5) và Anh Bạn Lớn (bù 10).</string>
+    <string name="pairs_pick_label">Chọn một hoặc cả hai</string>
+    <string name="pairs_small">Anh Bạn Nhỏ</string>
+    <string name="pairs_small_desc">Bù 5: −1 = −5 + …</string>
+    <string name="pairs_big">Anh Bạn Lớn</string>
+    <string name="pairs_big_desc">Bù 10: −4 = −10 + …</string>
+    <string name="pairs_both">Cả hai</string>
+    <string name="pairs_range">%1$d câu một ván</string>
+    <string name="pairs_pick_one">Chọn ít nhất một loại để bắt đầu</string>
+    <string name="pairs_record_label">Kỷ lục · %1$s</string>
+    <string name="pairs_hint">%1$s và %2$s là một cặp: %1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">Cặp cần luyện thêm</string>
+    <!-- Mini game Flash Anzan (games/flash) -->
+    <string name="game_flash_desc">Các số chớp lần lượt trên màn hình. Cộng nhẩm bằng bàn tính tưởng tượng trong đầu.</string>
+    <string name="flash_ladder">Thang bậc Nhật Bản</string>
+    <string name="flash_ladder_desc">28 bậc từ 20 kyu đến 8 dan, theo kỳ kiểm định Flash Anzan của Nhật. Đúng 7/10 câu là đỗ.</string>
+    <string name="flash_custom">Tự chọn</string>
+    <string name="flash_custom_desc">Tự đặt số chữ số, số lượng số và tốc độ.</string>
+    <string name="flash_level_label">Bậc</string>
+    <string name="flash_kyu">%1$d kyu</string>
+    <string name="flash_shodan">Shodan</string>
+    <string name="flash_dan">%1$d dan</string>
+    <string name="flash_level_info">%1$d chữ số · %2$d số · %3$s giây</string>
+    <string name="flash_status_none">Chưa thử</string>
+    <string name="flash_status_passed">Đã đỗ · tốt nhất %1$d/%2$d</string>
+    <string name="flash_status_tried">Tốt nhất %1$d/%2$d · cần %3$d để đỗ</string>
+    <string name="flash_prev_level">Bậc trước</string>
+    <string name="flash_next_level">Bậc sau</string>
+    <string name="flash_digits_label">Số chữ số mỗi số</string>
+    <string name="flash_terms_label">Số lượng số mỗi câu</string>
+    <string name="flash_time_label">Tổng thời gian</string>
+    <string name="flash_seconds">%1$s giây</string>
+    <string name="flash_per_number">%1$s giây mỗi số</string>
+    <string name="flash_ops_label">Phép tính</string>
+    <string name="flash_add_only">Chỉ cộng</string>
+    <string name="flash_add_sub">Cộng và trừ</string>
+    <string name="flash_less">Bớt</string>
+    <string name="flash_more">Thêm</string>
+    <string name="flash_note">%1$d câu một ván. Nhìn các số chớp, cộng nhẩm trong đầu rồi nhập tổng.</string>
+    <string name="flash_right">Chính xác!</string>
+    <string name="flash_answer_was">Đáp án: %1$s</string>
+    <string name="flash_replay">Xem lại</string>
+    <string name="flash_pass">Đỗ rồi!</string>
+    <string name="flash_near">Suýt đỗ</string>
+    <string name="flash_fail">Luyện thêm nhé</string>
+    <string name="flash_pass_detail">Bạn đã đỗ %1$s.</string>
+    <string name="flash_near_detail">Cần đúng %1$d/%2$d câu để đỗ. Thử lại nhé!</string>
+    <string name="flash_fail_detail">Thử bậc dễ hơn, hoặc luyện lại bậc này.</string>
+    <string name="flash_go_next">Lên %1$s</string>
+    <string name="flash_countdown_start">Bắt đầu!</string>
+    <string name="flash_custom_detail">%1$d chữ số · %2$d số · %3$s giây</string>
+    <string name="flash_change">Đổi lựa chọn</string>
+    <!-- Bài Giới thiệu (theo Kich_Ban_Gioi_Thieu_Soroban_v2.xlsx) -->
+    <string name="guide_replay">↻ Xem lại</string>
+    <string name="guide_reset">↺ Đặt lại</string>
+    <string name="guide_intro_title">Giới thiệu</string>
+    <string name="guide_intro_desc">Soroban là gì, khác gì cách tính thông thường</string>
+    <string name="guide_sec_intro_origin">Nguồn gốc Soroban</string>
+    <string name="guide_sec_intro_diff">Khác gì cách tính thông thường</string>
+    <string name="guide_sec_intro_anzan">Anzan và rèn luyện não bộ</string>
+    <string name="guide_intro_1">Xin chào! Chào mừng cậu đến với khu rừng của tớ! Nơi đây có những bí mật tính toán siêu thú vị đang chờ cậu khám phá đấ--</string>
+    <string name="guide_intro_2">Ô! Không phải Sóc đó sao! Cậu đang làm gì dạ?</string>
+    <string name="guide_intro_3">Hửm? Thứ cậu đang cầm trên tay là gì thế? Đồ ăn hả?</string>
+    <string name="guide_intro_4">Nhím đó à. Không phải cái gì trước mắt cậu cũng là đồ ăn đâu! Đây là bàn tính Soroban của Nhật Bản.</string>
+    <string name="guide_intro_5">Nó bắt nguồn từ bàn tính Suanpan của Trung Quốc, sau đó được người Nhật tinh giản lại cho gọn nhẹ và tối ưu hơn.</string>
+    <string name="guide_intro_6">Tinh giản lại ư? Nhìn kỹ thì đúng là bàn tính Suanpan có nhiều hạt hơn bàn tính Soroban nhỉ!</string>
+    <string name="guide_intro_7">Cậu giấu bớt hạt để làm đồ dự trữ thức ăn hả?</string>
+    <string name="guide_intro_8">Đúng là tinh giản thật! Người Nhật bỏ bớt hạt thừa, giảm từ 2 hạt trên – 5 hạt dưới xuống còn 1 hạt trên – 4 hạt dưới như bây giờ.</string>
+    <string name="guide_intro_9">Và tớ nhắc lại lần nữa: đây không phải đồ ăn!</string>
+    <string name="guide_intro_10">Không phải đồ ăn thì cậu dùng làm gì chứ?</string>
+    <string name="guide_intro_11">Hehe, muốn biết hả? Đặc biệt bật mí cho cậu lần này: bàn tính này tớ dùng để tính toán và luyện tính nhẩm siêu tốc đó!</string>
+    <string name="guide_intro_12">Thời đại nào rồi mà cậu còn rảnh ngồi gảy hạt lách cách vậy? Đến Nhím tớ còn biết lấy máy tính bấm cái \'tách\' là ra đáp án rồi!</string>
+    <string name="guide_intro_13">Mà bình thường tính toán cũng đâu ai mang theo bàn tính cồng kềnh này? Cùng lắm cầm que viết phép tính ra đất là xong mà!</string>
+    <string name="guide_intro_14">Thôi cậu cứ nói thật đi, tớ hứa không giành ăn hạt với cậu đâu!</string>
+    <string name="guide_intro_15">Cái đồ chỉ biết nghĩ đến ăn này! Để tớ cho cậu thấy cách tính của Soroban khác hẳn cách tính thông thường thế nào nhé!</string>
+    <string name="guide_intro_key">Nhưng trước hết, mẹo đọc bàn tính: hạt trên giá 5, mỗi hạt dưới giá 1, và chỉ hạt sát thanh ngang mới được tính. Như cột đơn vị đây: 5\u00A0+\u00A03\u00A0=\u00A08. Cột chục có 3 hạt dưới là 3. Vậy bàn tính đang ghi 38.</string>
+    <string name="guide_intro_16">Điểm khác đầu tiên: bình thường khi đặt phép cộng, trừ hay nhân ra giấy hoặc ra đất, cậu tính từ phải sang trái đúng không?</string>
+    <string name="guide_intro_17">Chuẩn luôn! Hàng đơn vị trước, rồi mới tới hàng chục, hàng trăm.</string>
+    <string name="guide_intro_18">Nhưng trên Soroban thì ngược lại! Dù cộng, trừ, nhân hay chia, ta đều tính từ TRÁI sang PHẢI — thuận đúng chiều mắt đọc!</string>
+    <string name="guide_intro_19">Ừ ha… nhưng tính từ phải sang thì có sao đâu, miễn ra đúng là được mà?</string>
+    <string name="guide_intro_20">Thử nghĩ lúc có người đọc đề cho cậu: “ba mươi tám cộng hai mươi lăm”. Cậu nghe thấy hàng chục trước, đúng không?</string>
+    <string name="guide_intro_21">Tính từ trái sang thì vừa nghe vừa gảy luôn, chẳng phải đợi nghe hết số rồi mới quay về hàng đơn vị.</string>
+    <string name="guide_intro_22">Lại còn biết ngay kết quả khoảng bao nhiêu trước khi tính xong nữa!</string>
+    <string name="guide_intro_23">Vậy dùng Soroban là mình tính thẳng từ trái qua phải một cách dễ dàng luôn ư?</string>
+    <string name="guide_intro_24">Chính xác! Nghe số theo chiều nào thì gảy theo chiều ấy, chẳng phải đảo ngược thứ tự gì cả!</string>
+    <string name="guide_intro_25">Thật không thể tin nổi!</string>
+    <string name="guide_intro_26">Nhưng đó chưa phải là tất cả đâu!</string>
+    <string name="guide_intro_27">Thứ hai, cách tính thông thường bắt não cậu phải giữ số nhớ trong đầu: nhớ 1, mượn 1.</string>
+    <string name="guide_intro_28">Đúng rồi! Như 38\u00A0+\u00A025 hồi nãy: 8\u00A0+\u00A05\u00A0=\u00A013, viết 3 nhớ 1. Rồi 3\u00A0+\u00A02\u00A0=\u00A05, thêm 1 nhớ thành 6, ra 63.</string>
+    <string name="guide_intro_29">Cũng chính vì phải nhớ số trung gian nên cách tính thông thường mới buộc ta tính từ phải sang trái phải không?</string>
+    <string name="guide_intro_30">Chuẩn luôn! Trên giấy, chữ số đã viết xuống thì khó sửa, nên phải tính hàng nhỏ trước để biết có nhớ hay không.</string>
+    <string name="guide_intro_31">Thế Soroban không có nhớ à? Hồi nãy tính 38\u00A0+\u00A025, tớ thấy cột chục nhảy từ 5 lên 6 mà!</string>
+    <string name="guide_intro_32">Tinh mắt đấy! Vẫn có nhớ chứ, nhưng nhớ 1 thì tớ gảy thêm luôn 1 hạt ở cột bên trái. <b>Hạt giữ hộ tớ</b>, đầu tớ chẳng phải giữ gì cả!</string>
+    <string name="guide_intro_33">Thêm nữa, mỗi phép cộng trên Soroban là một <b>động tác tay cố định</b>. Cột đang là 8 mà cần cộng 5 ư? Tay tự biết: thêm 1 hạt ở cột bên trái, bớt hạt 5 ở cột này. Không cần nhẩm 8\u00A0+\u00A05 bằng mấy!</string>
+    <string name="guide_intro_34">Giống như gõ phím quen tay vậy: ngón tay tự tìm chữ, đâu cần nhìn bàn phím.</string>
+    <string name="guide_intro_35">Sao lại có cách tính \'tà đạo\' như vậy được cơ chứ!</string>
+    <string name="guide_intro_36">Vậy chẳng phải là không cần gồng não nhớ số trung gian, chỉ cần gảy đúng động tác là kết quả hiện ra rồi sao!</string>
+    <string name="guide_intro_37">Chính xác! Thậm chí phép tính nhiều chữ số có khi còn dễ hơn phép 1 chữ số. 13\u00A0+\u00A031 chỉ việc đẩy hạt lên một mạch…</string>
+    <string name="guide_intro_38">còn 4\u00A0+\u00A06 thì cột đơn vị không còn đủ hạt để thêm 6, phải nhờ một mẹo nhỏ mà bài Cộng sẽ dạy cậu!</string>
+    <string name="guide_intro_39">Chà chà, nghe cũng hay đó, nhưng vẫn còn một vấn đề! Cứ cho là cậu không muốn phụ thuộc vào máy tính…</string>
+    <string name="guide_intro_40">…nhưng như hồi nãy tớ nói đó: cậu đâu thể đi đâu cũng mang theo một vật cồng kềnh thế này chỉ để tính vài phép tính cơ chứ?</string>
+    <string name="guide_intro_41">Cậu chọc đúng chỗ cần chọc rồi đó!</string>
+    <string name="guide_intro_42">Đó chính là điều thú vị nhất của Soroban: kỹ năng ANZAN — tính nhẩm bằng bàn tính tưởng tượng!</string>
+    <string name="guide_intro_43">Khi gảy quen tay, não cậu sẽ \'chụp\' lại chiếc bàn tính vào trong đầu. Lúc tính nhẩm, cậu chỉ việc tưởng tượng các hạt tự nhảy múa trong tâm trí!</string>
+    <string name="guide_intro_44">Vậy nên mục đích chính tớ học Soroban không phải để thay thế máy tính bấm tay, mà coi nó như một \'phòng gym\' cho não bộ!</string>
+    <string name="guide_intro_45">Nhiều người luyện đều đặn thấy mình tập trung lâu hơn, nhớ số bằng hình ảnh tốt hơn và phản xạ với con số nhanh hơn hẳn.</string>
+    <string name="guide_intro_46">Nghe thú vị đó! Tưởng tượng tới cảnh nhẩm xong phép tính trước khi đối phương kịp rút máy tính ra mà nghe ngầu ghê! Hehehe!</string>
+    <string name="guide_intro_47">Sóc! Dạy tớ cách sử dụng bàn tính này ngay đi!</string>
+    <string name="guide_intro_48">Sẵn sàng chưa? Lộ trình của chúng ta là: Cơ bản → Cộng, Trừ → Nhân, Chia → luyện tính nhẩm. Bắt đầu với bài Cơ bản nhé!</string>
+</resources>

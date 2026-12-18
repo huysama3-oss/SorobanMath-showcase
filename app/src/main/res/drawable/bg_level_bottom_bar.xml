@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thanh đáy trang cấp độ: nền kem, một đường viền gỗ phía trên ngăn với danh sách phép tính -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#D9C3A0" />
+        </shape>
+    </item>
+    <item android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFBF0" />
+        </shape>
+    </item>
+</layer-list>

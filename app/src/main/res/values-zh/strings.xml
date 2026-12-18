@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bản tiếng Trung giản thể của res/values/strings.xml: cùng name, cùng các chỗ %d, %s, %1$d… -->
+<resources>
+    <!-- Dùng chung -->
+    <string name="ok">确定</string>
+    <string name="close">关闭</string>
+    <string name="save">保存</string>
+    <string name="on">开</string>
+    <string name="off">关</string>
+    <string name="time">时间</string>
+    <string name="correct_answers">答对</string>
+    <string name="question_count">题数</string>
+
+    <plurals name="questions">
+        <item quantity="other">%d 题</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <string name="chain_length">数字个数</string>
+    <plurals name="chain_numbers">
+        <item quantity="other">%d 个数</item>
+    </plurals>
+    <plurals name="digits">
+        <item quantity="other">%d 位数</item>
+    </plurals>
+
+    <!-- Phép toán -->
+    <string name="op_all">综合</string>
+    <string name="op_add">加法</string>
+    <string name="op_sub">减法</string>
+    <string name="op_mul">乘法</string>
+    <string name="op_div">除法</string>
+    <string name="op_mitori">连加减</string>
+    <string-array name="operator_names">
+        <item>@string/op_all</item>
+        <item>@string/op_add</item>
+        <item>@string/op_sub</item>
+        <item>@string/op_mul</item>
+        <item>@string/op_div</item>
+        <item>@string/op_mitori</item>
+    </string-array>
+
+    <!-- Cấp độ -->
+    <string name="level_beginner">入门</string>
+    <string name="level_elementary">初级</string>
+    <string name="level_intermediate">中级</string>
+    <string name="level_advanced">高级</string>
+    <string name="level_difficulty">难度：</string>
+    <string name="level_abacus_on_hint">关闭：用数字键盘作答</string>
+    <string name="level_custom">自定义</string>
+    <string-array name="level_names">
+        <item>@string/level_beginner</item>
+        <item>@string/level_elementary</item>
+        <item>@string/level_intermediate</item>
+        <item>@string/level_advanced</item>
+        <item>@string/level_custom</item>
+    </string-array>
+    <string name="level_custom_short">自定义 %1$d×%2$d</string>
+    <string name="level_custom_div_short">自定义 %1$d:%2$d</string>
+    <string name="level_custom_chain">自定义 %1$d 位数</string>
+
+    <!-- Kỹ năng soroban của level (bộ sinh đề sinhde) và chọn phép cho Tổng hợp -->
+    <string name="skill_label">技能</string>
+    <string name="skill_all">全部技能</string>
+    <string name="skill_direct">直接加减</string>
+    <string name="skill_small">五的补数</string>
+    <string name="skill_big">十的补数</string>
+    <string name="skill_combo">五和十的补数</string>
+    <string name="skill_mul_1">部分积为两位</string>
+    <string name="skill_mul_2">有06部分积</string>
+    <string name="skill_mul_3">含0的因数</string>
+    <string name="skill_div_1">试商一次正确</string>
+    <string name="skill_div_2">商中有0</string>
+    <string name="skill_div_3">试商调整1</string>
+    <string name="skill_div_4">试商调整2以上</string>
+    <string name="level_div_3">两位除数</string>
+    <string name="level_div_4">调整试商</string>
+    <string name="mixed_ops_need_one">请至少选择一种运算</string>
+
+    <!-- Tiến độ luyện tập (practice/ProgressCard) -->
+    <string-array name="trap_names">
+        <item>两位部分积</item>
+        <item>一位部分积（06）</item>
+        <item>中间有0（跳位）</item>
+        <item>试商一次正确</item>
+        <item>余数带到下一位</item>
+        <item>商中有0</item>
+        <item>试商偏大要减</item>
+        <item>试商偏小要加</item>
+        <item>试商调整2以上</item>
+        <item>有余数除法</item>
+        <item>末尾有0</item>
+    </string-array>
+    <!-- Chia có dư trên phiếu in (print/WorksheetPdf) -->
+    <string name="print_remainder">有余数</string>
+    <string name="worksheet_answer_remainder">%1$s 余 %2$s</string>
+
+    <!-- Chế độ chơi -->
+    <string name="mode_speed">速度</string>
+    <string name="mode_time">限时</string>
+    <string name="mode_streak">连胜</string>
+    <string name="mode_custom">自定义</string>
+    <plurals name="mode_desc_questions">
+        <item quantity="other">完成 %d 题要多快</item>
+    </plurals>
+    <string name="mode_desc_minutes">%d 分钟内能完成多少题</string>
+    <string name="mode_desc_streak">能连续答对多少题，每题重新计时</string>
+    <string name="mode_desc_custom">自己选择题数或分钟数</string>
+
+    <!-- Trang chọn chế độ: thanh trên -->
+    <string name="menu_print">打印</string>
+    <string name="menu_guide">指南</string>
+    <string name="menu_settings">设置</string>
+
+    <!-- Hộp thoại thoát app -->
+    <string name="exit_title">退出应用？</string>
+    <string name="exit_message">确定要退出吗？</string>
+    <string name="exit_stay">留下</string>
+    <string name="exit_confirm">退出</string>
+
+    <!-- Số chữ số của từng số -->
+    <string name="first_number">第一个数</string>
+    <string name="second_number">第二个数</string>
+    <string name="dividend">被除数</string>
+    <string name="divisor">除数</string>
+    <string name="digit_count">位数</string>
+
+    <!-- In phiếu bài tập -->
+    <string name="print_title">打印练习卷</string>
+    <string name="print_operator">运算</string>
+    <string name="print_level">难度</string>
+    <string name="print_writing">题目排列</string>
+    <string name="print_horizontal">横式</string>
+    <string name="print_vertical">竖式</string>
+    <string name="print_layout">纸张方向</string>
+    <string name="print_portrait">纵向</string>
+    <string name="print_landscape">横向</string>
+    <string name="print_paper">纸张大小</string>
+    <string name="print_font_size">字号</string>
+    <string name="print_with_answers">附答案</string>
+    <string name="print_preview">预览</string>
+    <string name="print_export">导出 PDF</string>
+    <string-array name="print_size_names">
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+        <item>特大</item>
+    </string-array>
+    <string name="print_saved">练习卷已保存</string>
+    <string name="print_save_failed">无法保存 PDF</string>
+    <string name="print_no_viewer">没有可打开 PDF 的应用</string>
+    <string name="print_file_name">练习卷_%s.pdf</string>
+
+    <!-- Xem trước phiếu -->
+    <string name="preview_hint">双指捏合或双击可放大</string>
+    <string name="preview_regenerate">换一套题</string>
+    <string name="preview_download">下载</string>
+    <string name="preview_failed">无法生成预览</string>
+    <plurals name="preview_title_pages">
+        <item quantity="other">预览（%d 页）</item>
+    </plurals>
+
+    <!-- Nội dung file PDF phiếu bài tập -->
+    <string name="worksheet_title">珠算练习卷</string>
+    <string name="worksheet_info">运算：%1$s   •   难度：%2$s   •   %3$s</string>
+    <string name="worksheet_level_custom">自定义（%1$d 位和 %2$d 位）</string>
+    <string name="worksheet_level_custom_div">自定义（%1$d 位被除数，%2$d 位除数）</string>
+    <string name="worksheet_level_custom_chain">自定义（%1$d 位数）</string>
+    <string name="worksheet_name">姓名：</string>
+    <string name="worksheet_date">日期：</string>
+    <string name="worksheet_time">用时：</string>
+    <string name="worksheet_score">得分：</string>
+    <string name="worksheet_answers">答案</string>
+    <string name="worksheet_page">第 %1$d/%2$d 页</string>
+
+    <!-- Cài đặt -->
+    <string name="settings_section_play">游戏时</string>
+    <string name="settings_game_sound">游戏音效</string>
+    <string name="settings_game_sound_desc">答对/答错、完成练习和小游戏</string>
+    <string name="settings_tap_sound">点击音效</string>
+    <string name="settings_tap_sound_desc">按钮声和算珠声</string>
+    <string name="settings_vibrate">按键振动</string>
+    <string name="settings_vibrate_desc">每次按数字键时轻微振动</string>
+    <string name="settings_screen_on">保持屏幕常亮</string>
+    <string name="settings_screen_on_desc">游戏时屏幕不会关闭</string>
+    <string name="settings_section_language">语言</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_section_format">格式</string>
+    <string name="settings_format_hint">点击方框更改显示方式</string>
+    <string name="settings_version">Soroban Math · 版本 %s</string>
+    <string name="settings_saved">设置已保存</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_author">作者</string>
+    <string name="settings_designer">美术设计</string>
+    <string name="settings_contact">联系</string>
+    <string name="feedback_subject">Soroban Math 反馈</string>
+    <string name="no_email_app">没有找到邮件应用</string>
+    <string-array name="format_labels">
+        <item>小数</item>
+        <item>日期</item>
+        <item>时间</item>
+        <item>乘号</item>
+        <item>除号</item>
+        <item>对 / 错</item>
+    </string-array>
+
+    <!-- Hướng dẫn (guide/GuideFragment, GuideLessonFragment; nội dung bài trong guide/GuideLessons) -->
+    <string name="guide_back">上一步</string>
+    <string name="guide_next">下一步</string>
+    <string name="guide_done">完成</string>
+    <string name="guide_show_me">看示范</string>
+    <string name="guide_try">在算盘上拨珠 ↑</string>
+    <string name="guide_correct">✓ 正确！点 › 继续</string>
+    <string name="guide_basic_title">基础</string>
+    <string name="guide_basic_desc">算盘的各部分和如何拨数</string>
+    <string name="guide_add_desc">直接加、小伙伴（凑五）、大伙伴（凑十）</string>
+    <string name="guide_sub_desc">拨去珠子，加法反过来做</string>
+    <string name="guide_mul_desc">逐位相乘，把积累加进两格框</string>
+    <string name="guide_div_desc">用“除 – 写 – 乘 – 减”口诀分糖果</string>
+    <string name="guide_mul2_title">两位数乘法</string>
+    <string name="guide_mul2_desc">每轮往右移一档，部分积自动累加</string>
+    <string name="guide_div2_title">两位数除法</string>
+    <string name="guide_div2_desc">糖果装盒：往左数3档、看首位、还商</string>
+    <string name="guide_hand_thumb">拇指</string>
+    <string name="guide_hand_thumb_job">把下珠拨上去</string>
+    <string name="guide_hand_index">食指</string>
+    <string name="guide_hand_index_job">把下珠拨下来\n拨上珠</string>
+    <string name="guide_basics_1">欢迎来到珠算世界！在这里，我们一起来了解基础知识和算盘各部分的名称吧！</string>
+    <string name="guide_basics_2">算盘还要学名字？不就是个木框加几颗珠子嘛！</string>
+    <string name="guide_basics_3">正因为简单，每个部分才都有自己的用处。四周的木边叫<b>框</b>，只是用来把一切固定住。</string>
+    <string name="guide_basics_4">横穿中间、把算盘分成上下两层的木条叫<b>横梁</b>。这是最重要的部分！</string>
+    <string name="guide_basics_5">黄金法则：<b>只有碰到横梁的珠子才算数</b>。离横梁远的珠子在休息，不代表任何值。</string>
+    <string name="guide_basics_6">就像踢足球？只有场上的人才算在比赛，坐在替补席的不算？</string>
+    <string name="guide_basics_7">没错！现在没有一颗珠子碰到横梁，所以算盘表示的是0。</string>
+    <string name="guide_basics_8">穿着珠子的每根竖杆叫一<b>档</b>。每一档正好放一个数字，从0到9。</string>
+    <string name="guide_basics_9">横梁下面有4颗珠子，叫<b>下珠</b>。每颗碰到横梁的下珠代表1。</string>
+    <string name="guide_basics_11">把3颗下珠拨上去碰到横梁，就拨出了数字3。</string>
+    <string name="guide_basics_12">把算盘恢复成0叫<b>清盘</b>：只要把所有珠子都拨离横梁就行了。</string>
+    <string name="guide_basics_14">横梁上面只有1颗珠子，叫<b>上珠</b>。它一颗就代表5。</string>
+    <string name="guide_basics_15">一颗珠子顶5颗下珠？干嘛不在档上穿9颗下珠，数起来多方便？</string>
+    <string name="guide_basics_16">因为9颗珠子眼睛得一颗一颗数，而1颗上珠加几颗下珠一眼就能看出来。这样每档只要5颗珠子，照样能表示0到9所有的数！</string>
+    <string name="guide_basics_17">把上珠拨下来碰到横梁，拨出数字5。</string>
+    <string name="guide_basics_18">这样就是5啦！</string>
+    <string name="guide_basics_19">现在再拨上2颗下珠，拨出数字7（5 + 2）。</string>
+    <string name="guide_basics_20">轮到你自己来了！</string>
+    <string name="guide_basics_21">先清盘到0，再拨出数字8。</string>
+    <string name="guide_basics_22">太棒了！现在你能在一档上拨出0到9的任何数了！</string>
+    <string name="guide_basics_30">可是一档最多只能到9。想拨11、51或者151怎么办？</string>
+    <string name="guide_basics_31">那就用旁边的档！</string>
+    <string name="guide_basics_32">最右边的一档是<b>个位</b>。</string>
+    <string name="guide_basics_33">每往左一档，就是大10倍的数位：十位、</string>
+    <string name="guide_basics_34">百位、</string>
+    <string name="guide_basics_35">千位。</string>
+    <string name="guide_basics_39">咦，横梁上有几个小黑点。是干什么用的？</string>
+    <string name="guide_basics_40">那是<b>定位点</b>。最右边一档的点标出个位。每隔3档又有一个点：千、百万……</string>
+    <string name="guide_basics_41">就像写1,000,000时的逗号：一看点就知道千位、百万位在哪，不用一档一档数。</string>
+    <string name="guide_basics_42">比如拨出数字14！</string>
+    <string name="guide_basics_43">在十位档拨1颗下珠，再在个位档拨4颗下珠。</string>
+    <string name="guide_basics_44">最后的挑战！从左到右拨出数字258：</string>
+    <string name="guide_basics_45">先拨百位档，再拨十位档，最后拨个位档。</string>
+    <string name="guide_basics_46">完成！</string>
+    <string name="guide_basics_47">现在你已经知道算盘各部分的名称、怎么拨珠、怎么拨数和清盘了。去加法课开始计算吧！</string>
+    <string name="guide_basic_14_via">（清成0）</string>
+    <string name="guide_basic_14_target">（拨出8）</string>
+    <string name="guide_note_bar">横梁</string>
+    <string name="guide_note_lower">下珠 = 1</string>
+    <string name="guide_note_upper">上珠 = 5</string>
+    <string name="guide_place_ones">个位</string>
+    <string name="guide_place_tens">十位</string>
+    <string name="guide_place_hundreds">百位</string>
+    <string name="guide_place_thousands">千位</string>
+    <string name="guide_name_soc">松鼠</string>
+    <string name="guide_name_nhim">刺猬</string>
+    <string name="guide_add_1">欢迎来到加法！现在一起来学习怎样在算盘上做加法吧！</string>
+    <string name="guide_add_2">首先，把第一个数拨在算盘上，再从左往右（先高位，后个位）加上第二个数。</string>
+    <string name="guide_add_3">为了更容易理解，我们一起来做个例子吧！</string>
+    <string name="guide_add_4">来算算21 + 13吧！</string>
+    <string name="guide_add_5">首先，我们拨出21。</string>
+    <string name="guide_add_6">接着，加上13。</string>
+    <string name="guide_add_7">第一步：在十位再推上1颗下珠（+10）。</string>
+    <string name="guide_add_8">下一步：在个位再推上3颗下珠（+3）。</string>
+    <string name="guide_add_9">这样就得到了这道题的结果：34。</string>
+    <string name="guide_add_10">原来如此！还挺简单的嘛！</string>
+    <string name="guide_add_try_1">很简单吧！那你来试试这道题！</string>
+    <string name="guide_add_try_2">来算算32 + 11吧！</string>
+    <string name="guide_add_try_3">首先，请拨出32。</string>
+    <string name="guide_add_try_4">接着加11：在十位再拨上1颗下珠（+10），</string>
+    <string name="guide_add_try_5">然后在个位拨上1颗下珠（+1）。</string>
+    <string name="guide_add_try_6">完全正确！你做得很棒！</string>
+    <string name="guide_add_11">哦！我发现这道题里，十位（2 + 1）和个位（1 + 3）都还有足够的空珠可以拨上去。</string>
+    <string name="guide_add_12">可是如果那一档没有下珠可以再加了，该怎么办呢？</string>
+    <string name="guide_add_13">嘿嘿！我就知道你会这么问，所以早就给你准备好一个例子了！</string>
+    <string name="guide_add_14">首先，在算盘上拨出4。</string>
+    <string name="guide_add_15">接下来要加3，但个位已经没有下珠可以再拨上去了。</string>
+    <string name="guide_add_16">这时就要借用上珠（5），也叫作<b>小伙伴（凑五）</b>：</string>
+    <string name="guide_add_little_1">在珠算中，相加等于5的两个数互为“<b>小伙伴</b>”。</string>
+    <string name="guide_add_little_2">小伙伴有这几对：（2 - 3）和（1 - 4）。</string>
+    <string name="guide_add_little_3">当想在某一档上加（1到4的数），但<b>下珠</b>（值1）不够直接拨，而<b>上珠</b>（值5）还空着可以用的时候。</string>
+    <string name="guide_add_little_4">这时就把<b>上珠</b>拨下（+5），再在<b>下珠</b>中去掉要加的数的“<b>小伙伴</b>”。</string>
+    <string name="guide_add_little_5">为了更容易理解，我们回到刚才的问题吧！</string>
+    <string name="guide_add_little_6">现在算盘上有4颗下珠靠梁，我们想再加3。下珠已经不够拨了，所以抬头看看上珠有没有用过。</string>
+    <string name="guide_add_17">上珠还没用过，所以把上珠拨下（+5）。</string>
+    <string name="guide_add_18">接着去掉要加的数的“<b>小伙伴</b>”。3的小伙伴是2，所以再拨下2颗下珠（+3 = (+5) − 2）。</string>
+    <string name="guide_add_19">为了更好理解，我们再做一个例子：3 + 4！</string>
+    <string name="guide_add_20">首先，拨出第一个数3。</string>
+    <string name="guide_add_21">接着加4。但个位只剩1颗下珠，不够，所以借用<b>上珠</b>（5）：请把<b>上珠</b>拨下。</string>
+    <string name="guide_add_22">很好！不过你还记得吗，4的小伙伴是1，所以现在要在下珠中去掉1（+4 = (+5) − 1）。</string>
+    <string name="guide_add_23">请拨下1颗<b>下珠</b>（−1）。</string>
+    <string name="guide_add_24">太棒了！这样你就学会了档上下珠不够时的加法！</string>
+    <string name="guide_add_25">脑袋有点晕乎乎的了！</string>
+    <string name="guide_add_26">可是这个方法只能在结果小于10的时候用吧？</string>
+    <string name="guide_add_27">要是遇到更大的题，一档解决不了，该怎么办呢？</string>
+    <string name="guide_add_28">这时就要请左边那一档帮忙，它还有个更亲切的名字：<b>大伙伴（凑十）</b>！</string>
+    <string name="guide_add_big_1">在珠算中，相加等于10的两个数互为“<b>大伙伴</b>”。</string>
+    <string name="guide_add_big_2"><b>大伙伴</b>有这几对：（1 - 9）、（2 - 8）、（3 - 7）、（4 - 6）和（5 - 5）。</string>
+    <string name="guide_add_big_3">当这一档的珠子不够拨（加起来超过9）时，就只能向左边一档（相邻的高一位）借10。</string>
+    <string name="guide_add_big_4">加的时候：把左边一档拨上1颗珠（+10），再在这一档去掉要加的数的“<b>大伙伴</b>”。</string>
+    <string name="guide_add_29">例如9 + 6：算盘上是9，个位没有空间再加6，</string>
+    <string name="guide_add_30">所以把左边一档（十位）的下珠拨上1颗（+10）。</string>
+    <string name="guide_add_31">6的<b>大伙伴</b>是4。</string>
+    <string name="guide_add_33">接着在这一档去掉4颗珠（+6 = (+10) − 4）。</string>
+    <string name="guide_add_34">现在再试一道吧！</string>
+    <string name="guide_add_35">算盘上是8，请自己加上7吧！</string>
+    <string name="guide_add_36">完成！你已经掌握了加法的3种基本方法：直接加、凑五（小伙伴）和凑十（大伙伴）。</string>
+    <string name="guide_sub_1">欢迎来到减法！现在一起来学习怎样在算盘上做减法吧！</string>
+    <string name="guide_sub_2">减法就是加法反过来：要减去，就把珠子拨离横梁，同样从左往右（先高位，后个位）。</string>
+    <string name="guide_sub_3">和加法反过来？那就是下珠往下拨，上珠往上拨，对吗？</string>
+    <string name="guide_sub_4">没错！你反应真快！为了更容易理解，我们一起来做个例子吧！</string>
+    <string name="guide_sub_5">来算算36 − 15吧！</string>
+    <string name="guide_sub_6">首先，我们拨出36。</string>
+    <string name="guide_sub_7">接着，减去15。</string>
+    <string name="guide_sub_8">第一步：把十位的1颗下珠拨下（−10）。</string>
+    <string name="guide_sub_9">下一步：在个位减5：把上珠拨上（−5）。</string>
+    <string name="guide_sub_10">这样就得到了这道题的结果：21。</string>
+    <string name="guide_sub_11">原来减法和加法一样简单！每一档都有珠子可以去掉。</string>
+    <string name="guide_sub_12">可是如果那一档的下珠不够减，该怎么办呢？</string>
+    <string name="guide_sub_13">嘿嘿！我就知道你会问！我们来看7 − 3这个例子吧！</string>
+    <string name="guide_sub_14">首先，在算盘上拨出7。</string>
+    <string name="guide_sub_15">接下来要减3，但个位只有2颗下珠。</string>
+    <string name="guide_sub_16">这时又轮到<b>小伙伴（凑五）</b>出场了！其实，上一课讲的用法还不是<b>小伙伴</b>的全部本领！</string>
+    <string name="guide_sub_little_1">讲解之前，先简单复习一下上一课吧！</string>
+    <string name="guide_sub_little_2">在珠算中，相加等于5的两个数互为“<b>小伙伴</b>”。</string>
+    <string name="guide_sub_little_3">小伙伴有这几对：（2 - 3）和（1 - 4）。</string>
+    <string name="guide_sub_little_4">当想在某一档上加<b>或减</b>（1到4的数），而<b>下珠</b>不够直接拨时，就请<b>上珠</b>帮忙：加的时候上珠必须空着，减的时候上珠必须正在使用（已拨下靠梁）。</string>
+    <string name="guide_sub_little_5">减的时候：把<b>上珠</b>拨上（−5），再在<b>下珠</b>中加上要减的数的“<b>小伙伴</b>”。</string>
+    <string name="guide_sub_little_6">为了更容易理解，我们回到刚才的例子吧！</string>
+    <string name="guide_sub_little_7">现在算盘上是7（1颗上珠和2颗下珠）。我们想减3，但只有2颗下珠，不够减。所以抬头看看上珠是不是正在使用。</string>
+    <string name="guide_sub_17"><b>上珠</b>正在使用（已经拨下），所以把上珠拨上（−5）。</string>
+    <string name="guide_sub_18">接着加上要减的数的“<b>小伙伴</b>”。3的小伙伴是2，所以再拨上2颗下珠（−3 = (−5) + 2）。</string>
+    <string name="guide_sub_19">看！很简单吧？</string>
+    <string name="guide_sub_20">啊！和加法一模一样，只是符号反过来了！</string>
+    <string name="guide_sub_21">现在轮到你了：算盘上是6，请自己减去2吧！</string>
+    <string name="guide_sub_hint_5">提示：−2 = −5 + 3</string>
+    <string name="guide_sub_22">完全正确！这样你就学会了下珠不够时的减法！</string>
+    <string name="guide_sub_23">那157 − 71呢？十位只有5，怎么减得了7！</string>
+    <string name="guide_sub_24">这时就要请左边那一档帮忙，也就是<b>大伙伴（凑十）</b>！</string>
+    <string name="guide_sub_big_1">和<b>小伙伴</b>一样，<b>大伙伴</b>的真正本领马上就要揭晓了！</string>
+    <string name="guide_sub_big_2">顺便也简单复习一下上一课吧！</string>
+    <string name="guide_sub_big_3">在珠算中，相加等于10的两个数互为“<b>大伙伴</b>”。</string>
+    <string name="guide_sub_big_4"><b>大伙伴</b>有这几对：（1 - 9）、（2 - 8）、（3 - 7）、（4 - 6）和（5 - 5）。</string>
+    <string name="guide_sub_big_5">当这一档的珠子不够拨（加起来超过9，或者不够减）时，就只能向左边一档（相邻的高一位）借10。</string>
+    <string name="guide_sub_big_6">减的时候：在左边一档去掉1颗珠，再在这一档加上要减的数的“<b>大伙伴</b>”。</string>
+    <string name="guide_sub_big_7">马上从157 − 71这个例子开始吧！</string>
+    <string name="guide_sub_big_8">71没有百位数字（看作0），所以百位保持1不变。</string>
+    <string name="guide_sub_big_9">接着是十位：5 − 7。这时这一档<b>已经不够减了</b>。正是<b>大伙伴</b>出场的时候！</string>
+    <string name="guide_sub_25">把百位的1颗下珠拨下（−100），</string>
+    <string name="guide_sub_26">7的大伙伴是3，所以在十位加上3（+30）。</string>
+    <string name="guide_sub_27">最后是个位：7 − 1。这一档下珠够用，只要拨下1颗下珠就行（−1）。完成！</string>
+    <string name="guide_sub_28">你觉得怎么样？好懂吧？</string>
+    <string name="guide_sub_more">再来做一个例子吧！</string>
+    <string name="guide_sub_29">算盘上是12，请自己减去4吧！</string>
+    <string name="guide_sub_hint_10">提示：−4 = −10 + 6</string>
+    <string name="guide_sub_30">我懂了！减法就是把加法反过来做而已！</string>
+    <string name="guide_sub_yes">没错！</string>
+    <string name="guide_sub_31">这样你就掌握了减法的3种基本方法：直接减、凑五（小伙伴）和凑十（大伙伴），和加法正好完全相反。</string>
+    <string name="guide_mul_1">欢迎来到乘法！一起来学习怎样用算盘做乘法吧！</string>
+    <string name="guide_mul_2">我来！我来！第一步还是和平常一样，先把第一个数拨上去，对吧？！嘿嘿，我就知道！</string>
+    <string name="guide_mul_3">你复习得真好！不过今天有点不一样哦：做乘法时算盘保持空着，<b>不拨题目</b>，而是直接<b>把每个部分积累加</b>上去。</string>
+    <string name="guide_mul_4">哦，那结果要拨在哪一档呢？</string>
+    <string name="guide_mul_5">来看例子34\u00A0×\u00A04！首先数一数一共几位：34是2位，4是1位，加起来是3位。</string>
+    <string name="guide_mul_6">所以积从<b>右数第3档</b>开始。</string>
+    <string name="guide_mul_7">每一轮乘出一个两位的部分积。我们把它放进这个<b>两格的亮框</b>：十位放左格，个位放右格。</string>
+    <string name="guide_mul_8">从左往右乘：3\u00A0×\u00A04\u00A0=\u00A012。在左格拨1，右格拨2。</string>
+    <string name="guide_mul_9">第一轮完成！算盘上的珠子保持不动，框向右移一档。</string>
+    <string name="guide_mul_10">4\u00A0×\u00A04\u00A0=\u00A016：左格加1，右格加6。</string>
+    <string name="guide_mul_11">完全正确！你做得很好！</string>
+    <string name="guide_mul_12">原来如此！只要一位一位地乘，再加进框里就行！</string>
+    <string name="guide_mul_13">可是如果积只有一位，比如2\u00A0×\u00A04\u00A0=\u00A08，要拨在哪一格呢？</string>
+    <string name="guide_mul_14">问得好！来看例子23\u00A0×\u00A04吧！</string>
+    <string name="guide_mul_15">小于10的积总是看作两位，<b>前面补0</b>：2\u00A0×\u00A04\u00A0=\u00A008。</string>
+    <string name="guide_mul_16">左格保持0，右格拨8。</string>
+    <string name="guide_mul_17">框向右移一档。3\u00A0×\u00A04\u00A0=\u00A012：左格加1，右格加2。</string>
+    <string name="guide_mul_18">太棒了！多亏前面补了0，8才落在正确的位置。</string>
+    <string name="guide_mul_19">啊！补上0就不会拨错档了！</string>
+    <string name="guide_mul_20">现在轮到你了：42\u00A0×\u00A03！一共3位，所以框从第3档开始。自己算出第一轮（4\u00A0×\u00A03），拨进框里吧！</string>
+    <string name="guide_mul_hint_1">提示：4\u00A0×\u00A03\u00A0=\u00A012</string>
+    <string name="guide_mul_21">框已经向右移了一档。继续自己算第二轮（2\u00A0×\u00A03），加到算盘上吧！</string>
+    <string name="guide_mul_hint_2">提示：2\u00A0×\u00A03\u00A0=\u00A006（左格保持0，右格拨6）</string>
+    <string name="guide_mul_22">你真厉害！乘法没有我想的那么难嘛！</string>
+    <string name="guide_mul_23">完成！你已经掌握了一位数乘法的3个步骤：按总位数定位，小于10的积前面补0，把框向右移来累加。</string>
+    <string name="guide_div_1">欢迎来到除法！这是四则运算的最后一种了，一起加油吧！</string>
+    <string name="guide_div_2">我知道！和乘法一样，算盘保持空着，对吧？！</string>
+    <string name="guide_div_3">这次正好相反哦！除法就像<b>分糖果</b>：先要有糖果才能分。所以我们<b>先把糖果数</b>（被除数）拨在右边的档上，左边的档用来写<b>每人分到几颗</b>（商）。</string>
+    <string name="guide_div_4">每一轮都记住4拍口诀：<b>除 – 写 – 乘 – 减！</b></string>
+    <string name="guide_div_5">先来个简单的：松鼠有8颗糖，平分给4个朋友。在最右边的档拨出8。</string>
+    <string name="guide_div_6">每人分到2颗！可是2要写在哪一档呢？</string>
+    <string name="guide_div_7">只要记住<b>一条规则</b>：商总是放在正在除的部分最后一位的<b>左边第2档</b>。红色箭头（写商）总是和棕色箭头正好相隔2档。</string>
+    <string name="guide_div_8"><b>除 – 写</b>：8\u00A0÷\u00A04\u00A0=\u00A02，在红色箭头的档拨2。</string>
+    <string name="guide_div_9"><b>乘 – 减</b>：4个朋友每人2颗，一共分出去2\u00A0×\u00A04\u00A0=\u00A08颗。在棕色箭头的档减去8。</string>
+    <string name="guide_div_10">糖果分完啦！在左边读商：每人分到2颗。</string>
+    <string name="guide_div_11">除 – 写 – 乘 – 减！好简单！</string>
+    <string name="guide_div_12">现在松鼠有84颗糖，还是分给4个朋友。在右边2档拨出84。</string>
+    <string name="guide_div_13">先除十位。8已经够除以4了，所以<b>从8往左数2档</b>。</string>
+    <string name="guide_div_15"><b>乘 – 减</b>：2\u00A0×\u00A04\u00A0=\u00A08，在棕色箭头的档减去8。</string>
+    <string name="guide_div_16">那剩下的4颗呢？</string>
+    <string name="guide_div_17">一样的做法！正在除的是4，所以<b>从4往左数2档</b>。</string>
+    <string name="guide_div_18"><b>除 – 写</b>：4\u00A0÷\u00A04\u00A0=\u00A01，在红色箭头的档拨1。</string>
+    <string name="guide_div_19"><b>乘 – 减</b>：1\u00A0×\u00A04\u00A0=\u00A04，在棕色箭头的档减去4。</string>
+    <string name="guide_div_20">完全正确！每人分到21颗。</string>
+    <string name="guide_div_21">可是如果有156颗糖分给3个朋友，首位只是1怎么办？1颗分给3个人可分不了啊！</string>
+    <string name="guide_div_22">问得好！先在右边3档拨出156吧。</string>
+    <string name="guide_div_23">1不够除以3，所以要<b>连同下一位</b>合成15。现在正在除的部分最后一位是5，所以<b>从5往左数2档</b>。</string>
+    <string name="guide_div_24"><b>除 – 写</b>：15\u00A0÷\u00A03\u00A0=\u00A05，在红色箭头的档拨5。</string>
+    <string name="guide_div_25"><b>乘 – 减</b>：5\u00A0×\u00A03\u00A0=\u00A015，减去15。</string>
+    <string name="guide_div_26">我来！还剩6：6直接就能除以3，从6往左数2档！</string>
+    <string name="guide_div_27">完全正确！<b>除 – 写</b>：6\u00A0÷\u00A03\u00A0=\u00A02。</string>
+    <string name="guide_div_28"><b>乘 – 减</b>：2\u00A0×\u00A03\u00A0=\u00A06，减去6。</string>
+    <string name="guide_div_29">太棒了！每人分到52颗。</string>
+    <string name="guide_div_30">小窍门：每次减完，<b>剩下的数一定要比除数小</b>。如果还大于或等于除数，说明商估小了！</string>
+    <string name="guide_div_31">现在轮到你了：741\u00A0÷\u00A03！在右边3档拨出741，然后跟着口诀自己做吧！</string>
+    <string name="guide_div_est" formatted="true"><b>除 – 写</b>：%s</string>
+    <string name="guide_div_back" formatted="true"><b>乘 – 减</b>：%s</string>
+    <string name="guide_div_hint_1">提示：7够除以3，从7往左数2档；7\u00A0÷\u00A03\u00A0=\u00A02</string>
+    <string name="guide_div_hint_2">提示：2\u00A0×\u00A03\u00A0=\u00A06，减去6（剩1，比3小就对了）</string>
+    <string name="guide_div_hint_3">提示：1不够除，连同4合成14，从4往左数2档；14\u00A0÷\u00A03\u00A0=\u00A04</string>
+    <string name="guide_div_hint_4">提示：4\u00A0×\u00A03\u00A0=\u00A012，从14减去12（剩2）</string>
+    <string name="guide_div_hint_5">提示：2不够除，连同1合成21，从1往左数2档；21\u00A0÷\u00A03\u00A0=\u00A07</string>
+    <string name="guide_div_hint_6">提示：7\u00A0×\u00A03\u00A0=\u00A021，减去21</string>
+    <string name="guide_div_32">你真厉害！这样分糖果，我分一整天都行！</string>
+    <string name="guide_div_33">完成！记住：<b>除 – 写 – 乘 – 减</b>，商总是放在正在除的部分最后一位的<b>左边第2档</b>。</string>
+    <string name="guide_mul2_1">欢迎回到乘法！今天我们来试试乘以两位数吧！</string>
+    <string name="guide_mul2_2">两位数？那要拨的部分积就更多了，对吗？</string>
+    <string name="guide_mul2_3">没错！不过做法和之前一样：算盘保持空着，一对一对地乘，再<b>累加进两格的框里</b>。</string>
+    <string name="guide_mul2_4">来算23\u00A0×\u00A012！数一数一共几位：23是2位，12是2位，加起来是4位。</string>
+    <string name="guide_mul2_5">所以积从<b>右数第4档</b>开始。</string>
+    <string name="guide_mul2_6"><b>第1轮</b>：取23的数字2，依次乘以12的每一位（先1后2）。</string>
+    <string name="guide_mul2_7">2\u00A0×\u00A01\u00A0=\u00A002：左格保持0，右格拨2。</string>
+    <string name="guide_mul2_8">框向右移一档。2\u00A0×\u00A02\u00A0=\u00A004：左格保持0，右格拨4。</string>
+    <string name="guide_mul2_9">第2轮取数字3，框要放在哪里呢？又回到第4档吗？</string>
+    <string name="guide_mul2_10">不是哦！数字3在数字2后面一位，所以<b>第2轮比第1轮往右移一档开始</b>。</string>
+    <string name="guide_mul2_11">3\u00A0×\u00A01\u00A0=\u00A003：左格保持0，右格加3（4\u00A0+\u00A03：请小伙伴帮忙，+5\u00A0−2）。</string>
+    <string name="guide_mul2_12">框向右移一档。3\u00A0×\u00A02\u00A0=\u00A006：左格保持0，右格拨6。</string>
+    <string name="guide_mul2_13">完全正确！你做得很好！</string>
+    <string name="guide_mul2_14">原来如此！每一轮往右移一档，部分积就自己累加起来了！</string>
+    <string name="guide_mul2_15">现在轮到你了：32\u00A0×\u00A013！一共4位，所以框从第4档开始。</string>
+    <string name="guide_mul2_add" formatted="true">算出<b>%s</b>，再累加进框里！</string>
+    <string name="guide_mul2_hint_1">提示：3\u00A0×\u00A01\u00A0=\u00A003</string>
+    <string name="guide_mul2_hint_2">提示：3\u00A0×\u00A03\u00A0=\u00A009</string>
+    <string name="guide_mul2_hint_3">提示：2\u00A0×\u00A01\u00A0=\u00A002（右格是9，加2要请大伙伴帮忙）</string>
+    <string name="guide_mul2_hint_4">提示：2\u00A0×\u00A03\u00A0=\u00A006</string>
+    <string name="guide_mul2_16">你真厉害！两位数乘法没有我想的那么难嘛！</string>
+    <string name="guide_mul2_17">完成！记住：每一对数字得出一个部分积；换到第一个数的下一位时，框往右移一档。</string>
+    <string name="guide_div2_1">欢迎回到除法！今天我们来试试除以两位数吧！</string>
+    <string name="guide_div2_2">两位数？还是除 – 写 – 乘 – 减吗？</string>
+    <string name="guide_div2_3">还是那句口诀！只有<b>3个小不同</b>，我们一个一个来看。</string>
+    <string name="guide_div2_4">假如松鼠有768颗糖要装进盒子里，每盒32颗。那么能装几盒呢？先在右边3档拨出768吧。</string>
+    <string name="guide_div2_5">7颗还不够装一盒32颗！</string>
+    <string name="guide_div2_6">没错，所以连同下一位合成76。</string>
+    <string name="guide_div2_7">这里出现了<b>第一个不同</b>：除数是两位数，所以商从正在除的部分最后一位（也就是6）往<b>左数3档</b>（不是2档）。为什么是3档？等一下你自己就会发现！</string>
+    <string name="guide_div2_8">76除以32……光想想就头晕眼花了……！</string>
+    <string name="guide_div2_9"><b>第二个不同</b>：不用除整个数！只<b>看两边的首位</b>：7\u00A0÷\u00A03\u00A0=\u00A02。</string>
+    <string name="guide_div2_10"><b>除 – 写</b>：在红色箭头的档拨2。</string>
+    <string name="guide_div2_11">那乘 – 减呢？2\u00A0×\u00A032我可算不出来！</string>
+    <string name="guide_div2_12"><b>第三个不同</b>：不用算整个数！用32的<b>每一位</b>分别去乘，再像乘法那样用<b>两格的框</b>来减。框从商的右边紧挨着开始。</string>
+    <string name="guide_div2_13"><b>乘 – 减</b>：2\u00A0×\u00A03\u00A0=\u00A006，在框里减：左格0，右格6。</string>
+    <string name="guide_div2_14"><b>乘 – 减</b>：框向右移一档。2\u00A0×\u00A02\u00A0=\u00A004，减去04。</string>
+    <string name="guide_div2_15">啊！我明白为什么要往左数3档了！框走了2轮（因为32有2位），正好碰到6！</string>
+    <string name="guide_div2_16">完全正确！除以一位数时框只走1轮，所以是2档。除数每多1位，就多数1档。</string>
+    <string name="guide_div2_17">76减完还剩12，比32小就对了。还记得上一课的检查窍门吗？</string>
+    <string name="guide_div2_18">我来！12不够一盒，连同8合成128，从8往左数3档。看首位：12\u00A0÷\u00A03\u00A0=\u00A04！</string>
+    <string name="guide_div2_19">完全正确！<b>除 – 写</b>：在红色箭头的档拨4。</string>
+    <string name="guide_div2_20"><b>乘 – 减</b>：4\u00A0×\u00A03\u00A0=\u00A012，在框里减。</string>
+    <string name="guide_div2_21"><b>乘 – 减</b>：框向右移。4\u00A0×\u00A02\u00A0=\u00A008，减去08。</string>
+    <string name="guide_div2_22">糖装完啦！在左边读商：24盒。</string>
+    <string name="guide_div2_23">只看首位的话，会不会估错呢？</string>
+    <string name="guide_div2_24">会的，但<b>只会估大，不会估小</b>。来看116\u00A0÷\u00A029吧。在右边3档拨出116。</string>
+    <string name="guide_div2_25">11不够一盒29颗，取116，从6往左数3档。看首位：11\u00A0÷\u00A02\u00A0=\u00A05。</string>
+    <string name="guide_div2_26"><b>除 – 写</b>：拨5。</string>
+    <string name="guide_div2_27"><b>乘 – 减</b>：5\u00A0×\u00A02\u00A0=\u00A010，在框里减。</string>
+    <string name="guide_div2_28"><b>乘 – 减</b>：框向右移。5\u00A0×\u00A09\u00A0=\u00A045……</string>
+    <string name="guide_div2_29">咦！框里只剩16，不够减45啊！</string>
+    <string name="guide_div2_30">别担心！这说明我们<b>估大了</b>。用<b>还商</b>的招数：商减1（5变成4）……</string>
+    <string name="guide_div2_31">……再把那一盒多减的还回去：1\u00A0×\u00A02\u00A0=\u00A002，加回第一个框：右格加2。</string>
+    <string name="guide_div2_32"><b>乘 – 减</b>：现在用新的商再乘：4\u00A0×\u00A09\u00A0=\u00A036，减去36。</string>
+    <string name="guide_div2_33">太棒了！116\u00A0÷\u00A029\u00A0=\u00A04盒。直接在珠子上改，不用从头再来！</string>
+    <string name="guide_div2_34">小窍门：除数末位是<b>7、8、9</b>（比如29、38）时，商很容易估大，要多留意哦！</string>
+    <string name="guide_div2_35">现在轮到你了：672\u00A0÷\u00A021！在右边3档拨出672吧。</string>
+    <string name="guide_div2_hint_1">提示：67够除，从7往左数3档；看首位：6\u00A0÷\u00A02\u00A0=\u00A03</string>
+    <string name="guide_div2_hint_2">提示：3\u00A0×\u00A02\u00A0=\u00A006，在紧挨商右边的框里减去06</string>
+    <string name="guide_div2_hint_3">提示：框向右移一档；3\u00A0×\u00A01\u00A0=\u00A003，减去03（剩42）</string>
+    <string name="guide_div2_hint_4">提示：4不够，取42，从2往左数3档；看首位：4\u00A0÷\u00A02\u00A0=\u00A02</string>
+    <string name="guide_div2_hint_5">提示：2\u00A0×\u00A02\u00A0=\u00A004，在紧挨商右边的框里减去04</string>
+    <string name="guide_div2_hint_6">提示：框向右移；2\u00A0×\u00A01\u00A0=\u00A002，减去02</string>
+    <string name="guide_div2_36">你真厉害！这样装糖果盒，我也会了！</string>
+    <string name="guide_div2_37">完成！记住3件事：<b>往左数3档</b>；<b>看首位来估商</b>；<b>不够减就还商</b>。</string>
+    <!-- Mục lục trong bài Hướng dẫn (nút ☰): tên các đoạn -->
+    <string name="guide_toc">目录</string>
+    <string name="guide_sec_add">直接加</string>
+    <string name="guide_sec_sub">直接减</string>
+    <string name="guide_sec_little">小伙伴（凑五）</string>
+    <string name="guide_sec_big">大伙伴（凑十）</string>
+    <string name="guide_sec_mul">积放在哪里</string>
+    <string name="guide_sec_mul_zero">小于10的部分积</string>
+    <string name="guide_sec_div">除 – 写 – 乘 – 减</string>
+    <string name="guide_sec_div_more">不够除就连同下一位</string>
+    <string name="guide_sec_div2">往左数3档，看首位</string>
+    <string name="guide_sec_div2_back">估大了就还商</string>
+
+    <!-- Đổi tên -->
+
+    <!-- Trang cấp độ -->
+    <string name="share">分享</string>
+    <string name="share_text">一起用 %s 练习心算吧！</string>
+    <string name="answer_soroban">算盘</string>
+    <string name="play">开始</string>
+    <string name="chart">图表</string>
+    <string name="no_results">暂无成绩</string>
+    <string name="best_scores_title">你的纪录</string>
+
+    <!-- Biểu đồ -->
+    <string name="chart_empty_line1">暂无数据。</string>
+    <string name="chart_empty_line2">先玩几局吧！</string>
+    <string name="chart_best">我的纪录：%s</string>
+    <string name="chart_average">平均：%s</string>
+
+    <!-- Màn chơi -->
+    <string name="practice">练习</string>
+    <string name="write_answer">写答案</string>
+    <string name="key_delete">删除</string>
+    <string name="question_no">第 %d 题</string>
+    <string name="question_no_of">第 %1$d/%2$d 题</string>
+    <string name="question_no_correct">第 %1$d 题 · 答对：%2$d</string>
+    <string name="time_up_toast">时间到！</string>
+    <string name="feedback_correct">答对了！</string>
+    <string name="feedback_wrong">答错了…</string>
+    <string name="feedback_answer_is">答案是 %1$s</string>
+    <string name="feedback_retry">重做</string>
+    <string name="feedback_next">继续</string>
+    <string name="pause_title">已暂停</string>
+    <string name="pause_message">题目已隐藏，计时已停止。</string>
+    <string name="pause_resume">继续</string>
+    <string name="pause_quit">退出</string>
+
+    <!-- Kết quả -->
+    <string name="summary_done">完成！</string>
+    <string name="summary_result">结果</string>
+    <string name="summary_correct_answer">" (=%d)"</string>
+    <string name="mitori_correct_answer">(= %d)</string>
+
+    <!-- Trang chủ -->
+    <string name="home_abacus">自由算盘</string>
+    <string name="home_games">小游戏</string>
+    <string name="home_achievements">成就</string>
+    <string name="coming_soon">敬请期待！</string>
+    <string name="back">返回</string>
+    <string name="abacus_menu">选项</string>
+    <string name="abacus_columns">档数</string>
+    <string name="abacus_show_digits">显示数字</string>
+    <string name="abacus_clear">清空</string>
+    <string name="practice_abacus_answer">用算盘作答</string>
+    <string name="practice_abacus_answer_hint">算盘上的数会显示在答案框</string>
+    <string name="submit_answer">提交答案</string>
+    <string name="abacus_not_supported">不支持算盘</string>
+    <!-- Mini game Soi Bàn Tính (games/soi) -->
+    <string name="soi_title">算盘侦探</string>
+    <string name="game_soi_desc">看珠子猜数字，看数字找算盘。最适合刚接触算盘的新手。</string>
+    <string name="soi_new">新</string>
+    <string name="soi_mode_label">玩法</string>
+    <string name="soi_mode_read">读算盘</string>
+    <string name="soi_mode_read_desc">看算盘上的珠子，选出正确的数。</string>
+    <string name="soi_mode_find">找算盘</string>
+    <string name="soi_mode_find_desc">看数字，点出显示这个数的算盘。</string>
+    <string name="soi_mode_mixed">两种混合</string>
+    <string name="soi_mode_mixed_desc">读5题、找5题，随机穿插。</string>
+    <string name="soi_columns_label">档数</string>
+    <string name="soi_range">%1$s 到 %2$s 的数 · 每局 %3$d 题</string>
+    <string name="soi_record_label">最佳纪录 · %1$s · %2$d 档</string>
+    <string name="soi_record_value">答对 %1$d/%2$d · %3$s</string>
+    <string name="soi_record_none">还没有纪录，来玩一局吧！</string>
+    <string name="soi_start">开始</string>
+    <string name="soi_progress">第 %1$d / %2$d 题</string>
+    <string name="soi_read_prompt">算盘上是几？</string>
+    <string name="soi_find_prompt">点出显示这个数的算盘</string>
+    <string name="soi_next">下一题</string>
+    <string name="soi_exit">退出本局</string>
+    <string name="soi_choice_abacus">算盘 %1$d</string>
+    <string name="soi_you_picked">你选的算盘是 %1$s。</string>
+    <string name="soi_hint_count">上珠代表5，不是1哦！</string>
+    <string name="soi_hint_upper">仔细看上珠：碰到横梁才算5。</string>
+    <string name="soi_hint_idle">只数碰到横梁的珠子，离得远的不算。</string>
+    <string name="soi_hint_one">再数一数碰到横梁的下珠。</string>
+    <string name="soi_hint_other">从左到右逐档读。</string>
+    <string name="soi_done">完成！</string>
+    <string name="soi_score">%1$d / %2$d</string>
+    <string name="soi_correct">题答对</string>
+    <string name="soi_by_read">读 %1$d/%2$d</string>
+    <string name="soi_by_find">找 %1$d/%2$d</string>
+    <string name="soi_time">用时</string>
+    <string name="soi_best_streak">最长连对</string>
+    <string name="soi_focus">要多注意：%1$s（错了 %2$d 次）</string>
+    <string name="soi_focus_count">上珠 = 5</string>
+    <string name="soi_focus_upper">上珠</string>
+    <string name="soi_focus_idle">碰到横梁的珠子</string>
+    <string name="soi_focus_one">数下珠</string>
+    <string name="soi_focus_other">逐档读数</string>
+    <string name="soi_new_record">新纪录！</string>
+    <string name="soi_play_again">再玩一次</string>
+    <string name="soi_change_mode">换个玩法</string>
+    <string name="pairs_title">好朋友配对</string>
+    <string name="game_pairs_desc">练习五的补数和十的补数，做到一看就能反应过来。</string>
+    <string name="pairs_pick_label">选一种或两种都选</string>
+    <string name="pairs_small">五的补数</string>
+    <string name="pairs_small_desc">凑成5：−1 = −5 + …</string>
+    <string name="pairs_big">十的补数</string>
+    <string name="pairs_big_desc">凑成10：−4 = −10 + …</string>
+    <string name="pairs_both">两种都要</string>
+    <string name="pairs_range">每局 %1$d 题</string>
+    <string name="pairs_pick_one">至少选一种才能开始</string>
+    <string name="pairs_record_label">最佳 · %1$s</string>
+    <string name="pairs_hint">%1$s 和 %2$s 是一对：%1$s + %2$s = %3$s</string>
+    <string name="pairs_focus">需要多练的配对</string>
+    <string name="game_flash_desc">数字一个接一个闪现。用脑中想象的算盘把它们加起来。</string>
+    <string name="flash_ladder">日本级段</string>
+    <string name="flash_ladder_desc">参照日本闪电心算检定，从20级到8段共28级。10题答对7题即合格。</string>
+    <string name="flash_custom">自定义</string>
+    <string name="flash_custom_desc">自己设定位数、数字个数和速度。</string>
+    <string name="flash_level_label">级别</string>
+    <string name="flash_kyu">%1$d级</string>
+    <string name="flash_shodan">初段</string>
+    <string name="flash_dan">%1$d段</string>
+    <string name="flash_level_info">%1$d位数 · %2$d个数 · %3$s秒</string>
+    <string name="flash_status_none">尚未挑战</string>
+    <string name="flash_status_passed">已合格 · 最佳 %1$d/%2$d</string>
+    <string name="flash_status_tried">最佳 %1$d/%2$d · 需 %3$d 题合格</string>
+    <string name="flash_prev_level">上一级</string>
+    <string name="flash_next_level">下一级</string>
+    <string name="flash_digits_label">每个数的位数</string>
+    <string name="flash_terms_label">每题的数字个数</string>
+    <string name="flash_time_label">总时间</string>
+    <string name="flash_seconds">%1$s秒</string>
+    <string name="flash_per_number">每个数 %1$s秒</string>
+    <string name="flash_ops_label">运算</string>
+    <string name="flash_add_only">只有加法</string>
+    <string name="flash_add_sub">加法和减法</string>
+    <string name="flash_less">减少</string>
+    <string name="flash_more">增加</string>
+    <string name="flash_note">每局 %1$d 题。看着闪现的数字，在脑中相加，然后输入总和。</string>
+    <string name="flash_right">答对了！</string>
+    <string name="flash_answer_was">答案：%1$s</string>
+    <string name="flash_replay">再看一遍</string>
+    <string name="flash_pass">合格！</string>
+    <string name="flash_near">差一点</string>
+    <string name="flash_fail">继续练习</string>
+    <string name="flash_pass_detail">你通过了%1$s。</string>
+    <string name="flash_near_detail">需答对 %1$d/%2$d 题才合格。再试一次！</string>
+    <string name="flash_fail_detail">试试简单一点的级别，或者再练一遍这一级。</string>
+    <string name="flash_go_next">前往%1$s</string>
+    <string name="flash_countdown_start">开始！</string>
+    <string name="flash_custom_detail">%1$d位数 · %2$d个数 · %3$s秒</string>
+    <string name="flash_change">更改设置</string>
+    <string name="guide_replay">↻ 重看</string>
+    <string name="guide_reset">↺ 重来</string>
+    <string name="guide_intro_title">简介</string>
+    <string name="guide_intro_desc">珠算是什么，和平常的算法有什么不同</string>
+    <string name="guide_sec_intro_origin">日本算盘的由来</string>
+    <string name="guide_sec_intro_diff">和平常的算法有什么不同</string>
+    <string name="guide_sec_intro_anzan">珠心算与大脑训练</string>
+    <string name="guide_intro_1">你好！欢迎来到我的森林！这里有超级有趣的计算秘密正等着你来发--</string>
+    <string name="guide_intro_2">哎！这不是松鼠吗！你在干什么呀？</string>
+    <string name="guide_intro_3">嗯？你手里拿的是什么？吃的吗？</string>
+    <string name="guide_intro_4">原来是刺猬啊。不是你眼前的所有东西都是吃的！这是日本的算盘，叫Soroban。</string>
+    <string name="guide_intro_5">它源自中国的算盘，后来日本人把它简化了，变得更轻巧、更好用。</string>
+    <string name="guide_intro_6">简化了？仔细一看，中国算盘的珠子确实比日本算盘多呢！</string>
+    <string name="guide_intro_7">你是不是偷偷藏了几颗珠子当存粮？</string>
+    <string name="guide_intro_8">真的是简化了！日本人去掉了多余的珠子，从上2颗、下5颗减到现在的上1颗、下4颗。</string>
+    <string name="guide_intro_9">我再说一遍：这不是吃的！</string>
+    <string name="guide_intro_10">不是吃的，那你拿它干什么？</string>
+    <string name="guide_intro_11">嘿嘿，想知道吗？这次特别告诉你：我用这把算盘来计算，还用它练习超快的心算！</string>
+    <string name="guide_intro_12">都什么年代了，谁还有空坐着噼里啪啦拨珠子？连我都知道拿出计算器按两下，答案就出来了！</string>
+    <string name="guide_intro_13">再说，平时算个数谁会带着这么笨重的算盘？顶多拿根树枝在地上写算式就行了！</string>
+    <string name="guide_intro_14">好啦，你就说实话吧，我保证不跟你抢珠子吃！</string>
+    <string name="guide_intro_15">你这家伙就知道吃！我来让你看看，用Soroban计算和平常的算法到底有多不一样！</string>
+    <string name="guide_intro_key">不过先教你怎么读算盘：上珠代表5，每颗下珠代表1，只有碰到横梁的珠子才算数。这里的个位档是5 + 3 = 8。十位档有3颗下珠，就是3。所以算盘上是38。</string>
+    <string name="guide_intro_16">第一个不同：平常把加法、减法或乘法写在纸上或地上时，你是从右往左算的，对吧？</string>
+    <string name="guide_intro_17">没错！先算个位，再算十位、百位。</string>
+    <string name="guide_intro_18">可是在Soroban上正好相反！不管是加减还是乘除，我们都从左往右算——和眼睛读的方向一样！</string>
+    <string name="guide_intro_19">嗯……不过只要答案对，从右往左算又有什么关系？</string>
+    <string name="guide_intro_20">想想别人给你念题的时候：“三十八加二十五”。你先听到的是十位，对吧？</string>
+    <string name="guide_intro_21">从左边开始算，就能一边听一边拨珠，不用等整个数念完再回到个位。</string>
+    <string name="guide_intro_22">而且还没算完，就大概知道答案是多少了！</string>
+    <string name="guide_intro_23">那用Soroban就能直接从左往右算，这么简单？</string>
+    <string name="guide_intro_24">没错！听到的数是什么顺序，就按什么顺序拨珠，完全不用颠倒！</string>
+    <string name="guide_intro_25">简直不敢相信！</string>
+    <string name="guide_intro_26">但这还不是全部！</string>
+    <string name="guide_intro_27">第二，平常的算法要你的大脑把进位和退位记在脑子里：进1、借1。</string>
+    <string name="guide_intro_28">对呀！就像刚才的38 + 25：8 + 5 = 13，写3进1。然后3 + 2 = 5，加上进的1是6，结果是63。</string>
+    <string name="guide_intro_29">所以正是因为要记住这些中间数，平常的算法才只能从右往左算？</string>
+    <string name="guide_intro_30">说得对！在纸上，写下的数字很难再改，所以要先算小的数位，才知道有没有进位。</string>
+    <string name="guide_intro_31">那Soroban上就没有进位了？刚才算38 + 25，我看到十位档从5跳到了6！</string>
+    <string name="guide_intro_32">眼真尖！进位还是有的，但要进1时，我直接在左边一档拨上1颗珠子就行。<b>珠子替我记着</b>，脑子什么都不用记！</string>
+    <string name="guide_intro_33">还有，Soroban上的每一次加法都是一个<b>固定的手部动作</b>。这一档是8，要加5？手早就知道了：左边一档加1颗，这一档去掉上珠。根本不用想8 + 5等于几！</string>
+    <string name="guide_intro_34">就像盲打键盘：手指自己就能找到字母，不用看键盘。</string>
+    <string name="guide_intro_35">怎么会有这么“旁门左道”的算法！</string>
+    <string name="guide_intro_36">那不就是不用绞尽脑汁记中间数，只要拨对动作，答案就出来了！</string>
+    <string name="guide_intro_37">没错！多位数的算式有时甚至比一位数还简单。13 + 31只要一口气把珠子拨上去……</string>
+    <string name="guide_intro_38">而4 + 6，个位档已经没有足够的珠子加6了，得靠一个小窍门，加法课会教你！</string>
+    <string name="guide_intro_39">啧啧，听起来不错，但还有一个问题！就算你不想依赖计算器……</string>
+    <string name="guide_intro_40">……可就像我刚才说的：你总不能为了算几道题，走到哪都带着这么笨重的东西吧？</string>
+    <string name="guide_intro_41">你正好说到点子上了！</string>
+    <string name="guide_intro_42">这就是Soroban最有趣的地方：ANZAN——用想象中的算盘心算！</string>
+    <string name="guide_intro_43">拨熟了以后，大脑会把算盘“拍”进脑子里。心算时，你只要想象珠子在脑海中跳舞就行了！</string>
+    <string name="guide_intro_44">所以我学Soroban主要不是为了代替计算器，而是把它当成大脑的“健身房”！</string>
+    <string name="guide_intro_45">很多坚持练习的人发现，自己能专注更久、能用画面记住数字，对数字的反应也快多了。</string>
+    <string name="guide_intro_46">听起来好有趣！想象一下，对方还没掏出计算器，我已经心算完了，太酷了！嘿嘿嘿！</string>
+    <string name="guide_intro_47">松鼠！现在就教我怎么用这把算盘！</string>
+    <string name="guide_intro_48">准备好了吗？我们的路线是：基础 → 加法、减法 → 乘法、除法 → 心算练习。从基础开始吧！</string>
+</resources>

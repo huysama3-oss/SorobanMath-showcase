@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một ô trong mục Format của dialog Cài đặt (ModeFragment.showSettingsDialog):
+     tên mục ở trên, mẫu theo kiểu đang chọn ở dưới. Bấm vào để chuyển sang kiểu kế tiếp -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_format_option"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:minHeight="64dp"
+    android:orientation="vertical"
+    android:paddingTop="6dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tv_format_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:textColor="#8B5A2B"
+        android:textSize="11sp"/>
+
+    <TextView
+        android:id="@+id/tv_format_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="#4A2F1A"
+        android:textSize="16sp"/>
+</LinearLayout>

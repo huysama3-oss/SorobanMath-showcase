@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút Chơi ở thanh đáy trang cấp độ: tròn xanh lá đặc (màu thanh trên), sẫm lại khi bấm -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#557F3C" />
+            <stroke android:width="3dp" android:color="#3F5F2C" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#6A994E" />
+            <stroke android:width="3dp" android:color="#557F3C" />
+        </shape>
+    </item>
+</selector>

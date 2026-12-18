@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soi Bàn Tính: sao ở màn kết quả (tô màu bằng tint: vàng = đạt, kem = chưa) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="42dp"
+    android:height="42dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2.5l2.9,6 6.6,0.8 -4.9,4.5 1.3,6.5L12,17l-5.9,3.3 1.3,-6.5 -4.9,-4.5 6.6,-0.8z" />
+</vector>

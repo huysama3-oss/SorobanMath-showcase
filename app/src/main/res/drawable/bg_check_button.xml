@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút tích xanh tròn cạnh ô đáp án; sẫm lại khi bấm -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#4F7A38"/>
+            <stroke android:width="3dp" android:color="#2B1D14"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#6A994E"/>
+            <stroke android:width="3dp" android:color="#2B1D14"/>
+        </shape>
+    </item>
+</selector>

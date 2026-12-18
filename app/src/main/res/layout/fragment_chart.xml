@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Biểu đồ tiến bộ (nút btn_chart ở trang cấp độ): thanh trên dùng chung (layout_sub_top_bar) có tiêu đề + nút Đóng;
+     bên dưới là khung giấy img_8 (kéo giãn vừa vùng), phép toán / cấp độ và biểu đồ nằm trong tờ giấy.
+     Các guideline theo tỉ lệ vị trí tờ giấy trong ảnh (572×1024): giấy từ x 7%–93%, y 15%–93%,
+     thú ở dưới bắt đầu từ khoảng 80% nên biểu đồ dừng ở 78% -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFDF5"
+    android:orientation="vertical">
+
+    <!-- Thanh trên dùng chung với các trang khác: tên trang + nút Đóng, gán bằng SubPageTopBar.setup -->
+    <include
+        layout="@layout/layout_sub_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:scaleType="fitXY"
+            android:src="@drawable/img_8"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_paper_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.09"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_paper_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.91"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_paper_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.16"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_paper_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.78"/>
+
+        <!-- Phép toán · cấp độ -->
+        <TextView
+            android:id="@+id/tv_chart_operator"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/op_add"
+            android:textColor="#5A3A1E"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/tv_chart_level"
+            app:layout_constraintStart_toStartOf="@id/guide_paper_left"
+            app:layout_constraintTop_toTopOf="@id/guide_paper_top"/>
+
+        <TextView
+            android:id="@+id/tv_chart_level"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/level_beginner"
+            android:textColor="#5A3A1E"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/guide_paper_right"
+            app:layout_constraintTop_toTopOf="@id/guide_paper_top"/>
+
+        <!-- Nền trong suốt để thấy tờ giấy phía sau -->
+        <com.nguyenvanhuy.sorobanmath.chart.ProgressChartView
+            android:id="@+id/chart_progress"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintBottom_toBottomOf="@id/guide_paper_bottom"
+            app:layout_constraintEnd_toEndOf="@id/guide_paper_right"
+            app:layout_constraintStart_toStartOf="@id/guide_paper_left"
+            app:layout_constraintTop_toBottomOf="@id/tv_chart_operator"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

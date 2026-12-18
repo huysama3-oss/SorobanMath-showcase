@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nút tròn phụ ở thanh đáy trang cấp độ (Cài đặt, Biểu đồ): nền kem viền gỗ, sẫm lại khi bấm -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#F1E4C8" />
+            <stroke android:width="2dp" android:color="#8B5A2B" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FFFBF0" />
+            <stroke android:width="2dp" android:color="#C9A97A" />
+        </shape>
+    </item>
+</selector>

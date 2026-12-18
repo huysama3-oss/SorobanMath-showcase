@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Khung tên app ở trang chủ: nền xanh lá, viền gỗ -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#6A994E"/>
+    <corners android:radius="20dp"/>
+    <stroke android:width="3dp" android:color="#4A2F1A"/>
+</shape>
